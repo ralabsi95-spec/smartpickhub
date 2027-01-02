@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 8462,
+    "productCount": 8502,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -46491,10 +46491,10 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 24 US and UK document scanner records (including four historical models) and 10 exact optional carrier sheets or owner consumables by feeder, flatbed, portable format, workflow and model compatibility.",
+      "summary": "Compare 32 documented scanner models (including four historical examples) and ten named accessories by sheet-feed or flatbed format, feeder rating, duplex support, control panel and connector labels.",
       "seoTitle": "Best Document Scanners US & UK | Duplex, OCR & ADF",
-      "seoDescription": "Compare US and UK document scanners by feeder, flatbed, portable format and local workflow, plus exact compatible carrier sheets, pickup rollers and owner consumables.",
-      "introduction": "A scan finishes when the file is searchable, correctly named and saved in the right place—not when the paper exits the machine. Choose the feeder size and software workflow first. These 24 scanner records (including four discontinued model references) use manufacturer-rated test conditions, not observed throughput or OCR accuracy. Ten separately purchased accessories and consumables compare exact regional hosts and part numbers; no service or scan outcome is implied. We separate region-specific Epson and Canon models rather than assuming different versions match.",
+      "seoDescription": "Compare US and UK document scanners and compatible accessories by flatbed versus ADF, nominal feeder size, duplex support and documented connection types.",
+      "introduction": "A scan finishes when the file is searchable, correctly named and saved in the right place—not when the paper exits the machine. Choose the feeder size and software workflow first. These 32 scanner records (including four discontinued model references) use manufacturer-rated test conditions, not observed throughput or OCR accuracy. Ten separately purchased accessories and consumables compare exact regional hosts and part numbers; no service or scan outcome is implied. We separate region-specific Epson and Canon models rather than assuming different versions match.",
       "buyingChecklist": ["Decide how many loose sheets you scan per session. Compare automatic document feeder (ADF) capacity by paper weight and document type.","Compare duplex ability and rated ppm/ipm at the manufacturer’s stated resolution and interface. Real job duration includes preparation, OCR and saving.","Check operating system and software support, TWAIN if required, searchable PDF export and output location.","For sensitive records, prefer approved local storage or organisation-authorised cloud services, appropriate access controls and retention.","Do not force fragile originals, books or damaged paper through a sheet feeder; choose appropriate flatbed or supported carrier options.","Verify regional model, compatible replacement rollers, power supply and support terms."],
       "showDecisionSections": true,
       "decisionSections": [
@@ -46586,6 +46586,24 @@
           "reference": {
             "label": "Brother desktop scanner model-specific consumables",
             "url": "https://support.brother.com/g/s/id/htmldoc/ads/cv_ads4300n/uke/html/GUID-2D9E7C9C-827E-42FC-8CE8-30DBABDD9652_1.html"
+          }
+        },
+        {
+          "heading": "Separate flatbed and feeder formats",
+          "body": "The DS-1760WN adds a nominal 60-sheet feeder to a separate flatbed. The DS-71000WN is an A3 flatbed model with a nominal 150-sheet feeder, distinct from the guide’s DS-51000WN flatbed-only model.",
+          "points": ["Automatic duplex refers to the feeder rather than both sides on the glass bed.","Compare media and physical size separately for the glass and automatic feeder.","Regional model codes and seller evidence are not interchangeable."],
+          "reference": {
+            "label": "Epson DS-71000WN US specification",
+            "url": "https://epson.com/For-Work/Scanners/Document-Scanners/DS-71000WN-A3-Network-High-Performance-Document-Scanner/p/B11B284201"
+          }
+        },
+        {
+          "heading": "Feeder capacity and network interfaces",
+          "body": "Epson’s DS-730N and DS-790WN each list a 100-sheet feeder, but the former lists Ethernet and USB with a 1.44-inch LCD and the latter offers Wi-Fi and a 4.3-inch touchscreen. The Brother ADS-4700W has a nominal 80-sheet ADF and 4.3-inch touchscreen.",
+          "points": ["Rated feeder sheet counts refer to the manufacturer’s specified paper type; they are not guarantees for every medium.","The compact DS-C330 and US DS-C480W are nominal 20-sheet choices; the latter adds documented wireless connectivity and a touchscreen.","Canon DR-C350 lists a USB Type-C connection, not a network feature. Check exact host documentation independently."],
+          "reference": {
+            "label": "Epson DS-730N UK specification",
+            "url": "https://www.epson.co.uk/en_GB/products/scanners/workforce-ds-730n/p/29508?pid=29508"
           }
         }
       ],
@@ -46994,6 +47012,102 @@
           "sourceNote": "Exact manufacturer or regional product evidence. US: manufacturer https://www.pfu.ricoh.com/global/scanners/scansnap/ix2500/ | independent seller https://www.bhphotovideo.com/c/product/1904591-REG/ricoh_pa03860_0001_pick_and_brake_roller.html. US maker datasheet https://www.pfu-us.ricoh.com/-/media/project/scanners/files/products/datasheets/r_datasheet_ix2500.pdf#page=5 and official parts listing https://store.pfu-us.ricoh.com/parts-consumables/scansnap/ix2500/. UK 3860-200K kit not assumed interchangeable.",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "Ricoh ScanSnap PA03860-0001 pick and brake roller set US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Brother ADS-4700W document scanner",
+          "bestFor": "Network sheet-fed scanner with 80-sheet nominal feeder and touchscreen",
+          "pros": ["80-sheet nominal ADF; US rating based on 20 lb paper","Automatic two-sided sheet-feed format; 4.3-inch touchscreen","USB 3.0, USB host, Ethernet and wireless connectivity listed"],
+          "cons": ["Sheet-feed design rather than separate flatbed","ADF sheet count depends on paper specifications"],
+          "verdict": "Network sheet-fed scanner with 80-sheet nominal feeder and touchscreen. Sheet-feed design rather than separate flatbed.",
+          "source": "https://www.brother-usa.com/p/ADS4700W",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Brother official exact ADS4700W direct Add to Cart https://www.brother-usa.com/p/ADS4700W. UK exact Brother model ADS4700WZU1 https://store.brother.co.uk/devices/scanners/ads/ads4700w ; exact current UK order https://business.morecoco.co.uk/a?pid=ADS4700WZU1%3E%3EBrother and https://www.bos4you.co.uk/product/9876420/brother-ads4700w-professional-wireless-document-scanner-ads4700wzu1. Prior HuntOffice redirected; not relied on. Stock/price can change.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Brother ADS-4700W document scanner ADS4700W US",
+          "uk_identifier": "Brother ADS-4700W document scanner ADS4700WZU1 UK"
+        },
+        {
+          "name": "Epson DS-1760WN document scanner",
+          "bestFor": "Network hybrid flatbed and 60-sheet automatic feeder",
+          "pros": ["Separate letter/A4-class flatbed plus 60-sheet rated ADF","Two-sided scanning is an ADF feature, not a duplex glass bed","USB 2.0, Ethernet and Wi-Fi listed"],
+          "cons": ["Different physical format from the DS-1730 USB model","Feeder and glass-bed media specifications differ"],
+          "verdict": "Network hybrid flatbed and 60-sheet automatic feeder. Different physical format from the DS-1730 USB model.",
+          "source": "https://epson.com/For-Work/Scanners/Document-Scanners/Epson-DS-1760WN-Network-Flatbed-Color-Duplex-Document-Scanner-with-Wireless-Ethernet-Connectivity-and-Auto-Document-Feeder/p/B11B274201",
+          "sourceNote": "Exact manufacturer or regional product evidence. US B&H exact B11B274201 in stock and Add to Cart https://www.bhphotovideo.com/c/product/1915404-REG/epson_b11b274201_ds_1760wn_flatbed_network_scanner.html/overview ; UK direct manufacturer B11B274401BY Buy https://www.epson.co.uk/en_GB/products/scanners/document-scanner/workforce-ds-1760wn-compact-flatbed-scanner,-with-integrated-network-connectivity-and-wi-fi,-for-small-businesses-and-home-offices-/p/52263 .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Epson DS-1760WN document scanner B11B274201 US",
+          "uk_identifier": "Epson DS-1760WN document scanner B11B274401BY UK"
+        },
+        {
+          "name": "Epson DS-71000WN A3 document scanner",
+          "bestFor": "Large A3 flatbed plus integrated 150-sheet feeder",
+          "pros": ["Manufacturer A3 flatbed (US glass-bed maximum listed 11.7 × 17 inches)","150-sheet nominal ADF with duplex sheet feed","4.3-inch touchscreen; USB, Ethernet and Wi-Fi listed"],
+          "cons": ["Distinct from the existing DS-51000WN flatbed model","Glass-bed size and ADF media limits require separate comparison"],
+          "verdict": "Large A3 flatbed plus integrated 150-sheet feeder. Distinct from the existing DS-51000WN flatbed model.",
+          "source": "https://epson.com/For-Work/Scanners/Document-Scanners/DS-71000WN-A3-Network-High-Performance-Document-Scanner/p/B11B284201",
+          "sourceNote": "Exact manufacturer or regional product evidence. US exact Dell order https://www.dell.com/en-us/shop/scanners/apd/ad916346/printers-ink-toner ; UK maker B11B284401BY direct Last one/Buy https://www.epson.co.uk/en_GB/products/scanners/document-scanner/workforce-ds-71000wn-networked-and-open-platform-compatible-a3-flatbed-scanner%2C-with-150-page-automatic-document-feeder-%28adf%29/p/52305 . No speed or large-media throughput asserted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Epson DS-71000WN A3 document scanner B11B284201 US",
+          "uk_identifier": "Epson DS-71000WN A3 document scanner B11B284401BY UK"
+        },
+        {
+          "name": "Epson DS-730N document scanner",
+          "bestFor": "100-sheet nominal ADF with wired Ethernet and small LCD",
+          "pros": ["100-sheet nominal automatic document feeder","Duplex sheet-fed design and 1.44-inch colour LCD","USB 2.0 and wired Ethernet listed"],
+          "cons": ["No Wi-Fi listed on this model specification","No separate flatbed glass"],
+          "verdict": "100-sheet nominal ADF with wired Ethernet and small LCD. No Wi-Fi listed on this model specification.",
+          "source": "https://epson.com/For-Work/Scanners/Document-Scanners/Epson-DS-730N-Network-Color-Document-Scanner/p/B11B259201",
+          "sourceNote": "Exact manufacturer or regional product evidence. US B&H exact B11B259201 order https://www.bhphotovideo.com/c/product/1601977-REG/epson_b11b259201_ds_730n_document_scanner.html/overview ; UK official exact B11B259401BY Last one and Buy https://www.epson.co.uk/en_GB/products/scanners/workforce-ds-730n/p/29508?pid=29508 .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Epson DS-730N document scanner B11B259201 US",
+          "uk_identifier": "Epson DS-730N document scanner B11B259401BY UK"
+        },
+        {
+          "name": "Epson DS-790WN document scanner",
+          "bestFor": "100-sheet sheet-fed model with Wi-Fi and larger touchscreen",
+          "pros": ["100-sheet nominal ADF and automatic duplex","4.3-inch touchscreen","USB, wired network and Wi-Fi listed"],
+          "cons": ["No separate flatbed glass","Do not infer interface versions from other DS-series models"],
+          "verdict": "100-sheet sheet-fed model with Wi-Fi and larger touchscreen. No separate flatbed glass.",
+          "source": "https://epson.com/For-Work/Scanners/Document-Scanners/Epson-DS-790WN-Wireless-Network-Color-Document-Scanner/p/B11B265201",
+          "sourceNote": "Exact manufacturer or regional product evidence. US B&H exact model and In Stock https://www.bhphotovideo.com/c/product/1680323-REG/epson_b11b265201_workforce_network_scanner_wifi.html/overview ; UK official exact SKU https://www.epson.co.uk/en_GB/products/scanners/document-scanner/workforce-ds-790wn/p/32136 and exact Sumillion UK stock https://shop.sumillion.com/scanning-equipment/scanners/epson-workforce-ds-790wn-sheet-fed-scanner-600-x-600-dpi-a4-black-white-b11b265401by.html . UK maker scanner itself OOS, retailer listing active; no stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Epson DS-790WN document scanner B11B265201 US",
+          "uk_identifier": "Epson DS-790WN document scanner B11B265401BY UK"
+        },
+        {
+          "name": "Epson DS-C330 compact document scanner",
+          "bestFor": "Compact wired sheet-feed model with two documented paper path arrangements",
+          "pros": ["20-sheet nominal ADF at 80 g/m² as documented","U-turn and straight paper paths described by manufacturer","USB 2.0; duplex sheet feed"],
+          "cons": ["No Wi-Fi listed","Not a separate flatbed; media limits differ by path"],
+          "verdict": "Compact wired sheet-feed model with two documented paper path arrangements. No Wi-Fi listed.",
+          "source": "https://epson.com/For-Work/Scanners/Document-Scanners/Epson-DS-C330-Compact-Desktop-Document-Scanner-with-Auto-Document-Feeder/p/B11B272201",
+          "sourceNote": "Exact manufacturer or regional product evidence. US B&H current compact listing https://www.bhphotovideo.com/c/buy/epson-compact-desktop-scanners/ci/60565 and exact model page https://www.bhphotovideo.com/c/product/1780308-REG/epson_b11b272201_ds_c330_compact_desktop_document.html/specs ; UK maker exact https://www.epson.co.uk/en_GB/products/scanners/document-scanner/ds-c330/p/40555 and exact B11B272401BY direct UK seller dpsb In Stock https://www.dpsb.co.uk/product/epson-ds-c330/ . Exact UK order corroboration https://www.ers-online.co.uk/o32146/b11b272401by-epson-workforce-ds-c330-a4-document-scanner.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Epson DS-C330 compact document scanner B11B272201 US",
+          "uk_identifier": "Epson DS-C330 compact document scanner B11B272401BY UK"
+        },
+        {
+          "name": "Epson DS-C480W compact document scanner",
+          "bestFor": "Small wireless sheet feeder with 2.4-inch screen",
+          "pros": ["20 sheets of 80 g/m² paper nominal ADF","Automatic duplex sheet feed","2.4-inch touchscreen, USB and Wi-Fi listed"],
+          "cons": ["Different connectivity from DS-C330","Capacity label is for the stated paper weight, not every media type"],
+          "verdict": "Small wireless sheet feeder with 2.4-inch screen. Different connectivity from DS-C330.",
+          "source": "https://epson.com/For-Work/Scanners/Document-Scanners/Epson-DS-C480W-Wireless-Compact-Desktop-Document-Scanner-with-Auto-Document-Feeder/p/B11B269202",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker exact B11B269202 and current exact B&H In Stock https://www.bhphotovideo.com/c/product/1780306-REG/epson_b11b269202_ds_c480w_compact_desktop_document.html/overview ; maker paper-capacity terms https://files.support.epson.com/docid/cpd6/cpd63368/source/spcs/source/scanners/source/specifications/references/dsc480w/spex_general_scanner_dsc480w.html . No UK SKU extrapolation.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Epson DS-C480W compact document scanner B11B269202 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Canon imageFORMULA DR-C350 document scanner",
+          "bestFor": "USB-C sheet-fed design with 100-sheet nominal feeder",
+          "pros": ["100-sheet nominal ADF","Automatic duplex sheet-feed format","USB 2.0 Type-C connector documented"],
+          "cons": ["No separate flatbed glass","USB-C connector shape alone does not establish host support"],
+          "verdict": "USB-C sheet-fed design with 100-sheet nominal feeder. No separate flatbed glass.",
+          "source": "https://www.usa.canon.com/shop/p/imageformula-dr-c350-office-document-scanner",
+          "sourceNote": "Exact manufacturer or regional product evidence. Canon US exact model; US B&H MFR 7290C002 current model category and exact In Stock https://www.bhphotovideo.com/c/product/1935045-REG/canon_7290c002_imageformula_dr_c350_office_document.html . No UK commercial SKU claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Canon imageFORMULA DR-C350 document scanner 7290C002 US",
           "marketOnly": "us"
         }
       ],
@@ -49413,10 +49527,10 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 14 US food dehydrator machines and nine separately named NESCO owner accessories by tray layout, materials, controls, cleaning and exact compatibility.",
+      "summary": "Compare 17 US food dehydrator machines and 13 exact owner accessories by tray count, stated area, tray material, control labels, door form and model-specific removable parts.",
       "seoTitle": "Best Food Dehydrators US | Trays, Thermostat & Safety",
-      "seoDescription": "Compare US COSORI, NESCO and Excalibur dehydrators and exact round or square NESCO tray, mesh and solid insert choices.",
-      "introduction": "Compare the usable drying area and tray layout before selecting a dehydrator. A modular stackable model and a cabinet with sliding trays have different storage and cleaning routines. These US products are manufacturer-specification comparisons, not tests of drying evenness, noise, energy use or food safety. Correct food-specific preparation, drying and storage are essential; an appliance alone cannot guarantee preservation.",
+      "seoDescription": "Compare 17 US food dehydrator models and 13 named owner accessories by tray layout, stated area, cabinet form, materials, controls and exact compatible part identities.",
+      "introduction": "Compare 17 documented US food dehydrator machine records and 13 separately identified owner accessories. Tray count, manufacturer-stated tray area, cabinet form and exact removable part identity are distinct buying decisions. A label or physical specification is not a tested preparation, food safety, drying time or shelf-life outcome. Confirm the complete US model, current seller and manufacturer guidance before choosing. These are research-led summaries, not hands-on test results.",
       "buyingChecklist": ["Compare tray count, usable area and tray materials, including compatible inserts for small or sticky ingredients.","Choose stackable or cabinet format based on worktop area, required clearance and loading style.","Check model-specific temperature settings, timer and shutoff behavior; do not assume setting equals food temperature.","Follow validated food-preservation guidance for each ingredient, particularly meat and poultry. Do not improvise jerky from raw meat or assume safe shelf storage.","Confirm cleaning instructions, replacement trays, recall notices by model/date and approved US power supply.","Follow manufacturer placement and monitoring requirements; a timer or overheat feature is not permission to leave a device unattended."],
       "showDecisionSections": true,
       "decisionSections": [
@@ -49490,6 +49604,24 @@
           "reference": {
             "label": "NESCO FD-80 exact model and manufacturer accessory family",
             "url": "https://www.nesco.com/product/fd-80-snackmaster-square-food-dehydrator/"
+          }
+        },
+        {
+          "heading": "Hamilton Beach 32100: choose the separate removable part by code",
+          "body": "The official US 32100 host lists lid 990201200, regular tray 990201220, distinctly named top tray 990201236 and solid sheet 990201240 as separate purchase choices. The manual identifies the tray types separately.",
+          "points": ["The lid and top tray are different parts.","The regular tray and top tray have distinct codes, not interchangeable accessories.","The solid sheet is a separate accessory, not a full tray or mesh screen. Confirm the exact host and maker documentation rather than assuming cross-model fit."],
+          "reference": {
+            "label": "Hamilton Beach exact 32100 owner accessory list",
+            "url": "https://hamiltonbeach.com/food-dehydrator-32100"
+          }
+        },
+        {
+          "heading": "Tray count, tray area and door form are different buying decisions",
+          "body": "Excalibur DH05SCBK13 has five chrome trays and 3 sq ft stated area, DH08SCSS13 has eight chrome trays and 7.2 sq ft, and DH06SSSS13 has six stainless trays and 9.6 sq ft. Their drop-down, French-door and hideaway-door arrangements also differ.",
+          "points": ["Compare exact tray material and included accessories.","Compare nominal tray area separately from count.","Documented control labels and door form do not establish drying performance, food outcome or counter fit."],
+          "reference": {
+            "label": "Excalibur Performance DH06SSSS13 model documentation",
+            "url": "https://excaliburdehydrator.com/products/excalibur-performance-digital-dehydrator-6-tray"
           }
         }
       ],
@@ -49746,6 +49878,83 @@
           "sourceNote": "Exact manufacturer or regional product evidence. Independent regional retailer evidence: https://www.everythingkitchens.com/nesco-american-harvest-clean-a-screen-sqm-2-6.html; https://www.acehardware.com/departments/home-and-decor/small-appliances/food-dehydrators/6026050. Exact maker accessory https://www.nesco.com/product/square-clean-a-screen-fd-80-fd-85-set-of-2/ distinguishes pair and model family. Exact independent US Pleasant Hill Grain https://pleasanthillgrain.com/fd-80-dehydrator-mesh-sheets; maker direct SQM-2 identifies pair.",
           "availabilityNote": "Exact tagged regional Amazon model/part search, not a confirmed direct listing, current seller, stock or price. Confirm the exact model, revision, part and seller before purchase.",
           "us_identifier": "NESCO SQM-2-6 FD-80 square Clean-A-Screen pair US"
+        },
+        {
+          "name": "Hamilton Beach 32100 990201200 replacement dehydrator lid",
+          "bestFor": "Separate lid only for named Hamilton Beach 32100",
+          "pros": ["Exact OEM lid code 990201200 linked on US 32100 accessory section","Distinct removable top cover rather than the marked top tray"],
+          "cons": ["Does not include a tray or complete machine; check exact model","No tested drying or cooking result."],
+          "verdict": "Separate lid only for named Hamilton Beach 32100. Does not include a tray or complete machine; check exact model.",
+          "source": "https://hamiltonbeach.com/lid-990201200",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US evidence https://hamiltonbeach.com/food-dehydrator-32100. Direct US maker exact quantity selector and Add to cart. Host model manual https://useandcares.hamiltonbeach.com/files/840252502.pdf.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Hamilton Beach 32100 990201200 replacement dehydrator lid US"
+        },
+        {
+          "name": "Hamilton Beach 32100 990201220 regular dehydrator tray",
+          "bestFor": "Separate regular tray rather than marked top tray",
+          "pros": ["Exact OEM regular tray code 990201220 linked on 32100 host","Maker manual distinguishes regular tray from top tray"],
+          "cons": ["Not the separate marked top tray or lid; no expansion or cross-model claim","No tested drying or cooking result."],
+          "verdict": "Separate regular tray rather than marked top tray. Not the separate marked top tray or lid; no expansion or cross-model claim.",
+          "source": "https://hamiltonbeach.com/tray-990201220",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US evidence https://hamiltonbeach.com/food-dehydrator-32100. Direct US maker exact current cart. Host model manual https://useandcares.hamiltonbeach.com/files/840252502.pdf.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Hamilton Beach 32100 990201220 regular dehydrator tray US"
+        },
+        {
+          "name": "Hamilton Beach 32100 990201236 top dehydrator tray",
+          "bestFor": "Separate marked top tray replacement",
+          "pros": ["Exact OEM top-tray code 990201236 listed on 32100 host","Maker diagram identifies top tray separately from regular trays"],
+          "cons": ["Not a regular tray or cover; no interchangeable-stack recommendation","No tested drying or cooking result."],
+          "verdict": "Separate marked top tray replacement. Not a regular tray or cover; no interchangeable-stack recommendation.",
+          "source": "https://hamiltonbeach.com/top-tray-990201236",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US evidence https://hamiltonbeach.com/food-dehydrator-32100. Direct US maker exact current cart. Host model manual https://useandcares.hamiltonbeach.com/files/840252502.pdf.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Hamilton Beach 32100 990201236 top dehydrator tray US"
+        },
+        {
+          "name": "Hamilton Beach 32100 990201240 solid fruit roll sheet",
+          "bestFor": "Separate solid sheet rather than mesh or a full tray",
+          "pros": ["Exact OEM sheet code 990201240 linked to 32100 host","Maker describes a solid sheet accessory separate from mesh screen"],
+          "cons": ["Not a full tray or the mesh component; no preparation or food outcome inferred","No tested drying or cooking result."],
+          "verdict": "Separate solid sheet rather than mesh or a full tray. Not a full tray or the mesh component; no preparation or food outcome inferred.",
+          "source": "https://hamiltonbeach.com/fruit-roll-sheet-990201240",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US evidence https://hamiltonbeach.com/food-dehydrator-32100. Direct US maker exact current cart. Host model manual https://useandcares.hamiltonbeach.com/files/840252502.pdf.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Hamilton Beach 32100 990201240 solid fruit roll sheet US"
+        },
+        {
+          "name": "Excalibur DH05SCBK13 Select 5 tray digital food dehydrator",
+          "bestFor": "Five chrome-plated trays and drop-down glass door",
+          "pros": ["Manufacturer states five chrome-plated mesh trays and 3 sq ft nominal tray area","Drop-down glass door, digital control panel and supplied polyscreen/crumb tray"],
+          "cons": ["Smaller stated tray area than the compared larger models; not a measured usable load","No tested drying or cooking result."],
+          "verdict": "Five chrome-plated trays and drop-down glass door. Smaller stated tray area than the compared larger models; not a measured usable load.",
+          "source": "https://excaliburdehydrator.com/products/excalibur-5-tray-select-digital-dehydrator",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US evidence https://www.homedepot.com/b/Appliances-Small-Kitchen-Appliances-Food-Processing-Food-Preservation-Dehydrators/Excalibur/Residential/5-tray/N-5yc1vZc68cZc0lZ1z1b18sZ1z1xgby. Exact current US Home Depot category code DH05SCBK13 Add to Cart.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Excalibur DH05SCBK13 Select 5 tray digital food dehydrator US"
+        },
+        {
+          "name": "Excalibur DH08SCSS13 Select 8 tray digital food dehydrator",
+          "bestFor": "Eight chrome trays and French-door cabinet",
+          "pros": ["Manufacturer specifies eight chrome trays and 7.2 sq ft nominal tray area","Glass French doors, LED control panel and supplied mesh tray and crumb tray"],
+          "cons": ["Different physical tray count and area from the six-tray Performance model; no measured batch outcome","No tested drying or cooking result."],
+          "verdict": "Eight chrome trays and French-door cabinet. Different physical tray count and area from the six-tray Performance model; no measured batch outcome.",
+          "source": "https://excaliburdehydrator.com/products/excalibur-8-tray-select-digital-dehydrator-stainless-steel",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US evidence https://www.homedepot.com/p/341595260. Exact Home Depot model and current regional category cart https://www.homedepot.com/b/Appliances-Small-Kitchen-Appliances-Food-Processing-Food-Preservation-Dehydrators/Grey/Free-Ship-To-Store/80-hrs/N-5yc1vZc68cZ25egxeZ1z1ab0qZ1z25xhq; Walmart out of stock, not used.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Excalibur DH08SCSS13 Select 8 tray digital food dehydrator US"
+        },
+        {
+          "name": "Excalibur DH06SSSS13 Performance 6 tray digital food dehydrator",
+          "bestFor": "Six stainless trays with hideaway door and top viewing window",
+          "pros": ["Maker specifies six stainless trays and 9.6 sq ft nominal tray area","Top viewing window, hideaway door, LED progress indicator and two-phase control label"],
+          "cons": ["Distinct from six-tray Select chrome-tray model; no cooking or performance outcome","No tested drying or cooking result."],
+          "verdict": "Six stainless trays with hideaway door and top viewing window. Distinct from six-tray Select chrome-tray model; no cooking or performance outcome.",
+          "source": "https://excaliburdehydrator.com/products/excalibur-performance-digital-dehydrator-6-tray",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US evidence https://thechefstore.com/products/excalibur-dh06ss-6-tray-performance-digital-dehydrator-in-stainless-steel-dh06ssss13. Exact Chef Store in stock Add to Cart; corroborated exact KaTom https://www.katom.com/672-DH06SSSS13.html and HD https://www.homedepot.com/p/341595269 with current category cart https://www.homedepot.com/b/Appliances-Small-Kitchen-Appliances-Food-Processing-Food-Preservation-Dehydrators/Grey/Free-Ship-To-Store/80-hrs/N-5yc1vZc68cZ25egxeZ1z1ab0qZ1z25xhq. Walmart unavailable and one seller discontinuation note; no blanket product lifecycle or stock claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Excalibur DH06SSSS13 Performance 6 tray digital food dehydrator US"
         }
       ],
       "faqs": [
@@ -64078,9 +64287,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 14 US work laptop backpacks by documented laptop compartment dimensions, convertible or dedicated carry, standable designs and separate organiser layouts.",
+      "summary": "Compare 23 US work laptop backpacks by documented device compartment dimensions, nominal volume, opening and separate organiser layouts. Check exact laptop dimensions independently.",
       "seoTitle": "Laptop Backpacks US: Slim Commutes or Room for Work Gear",
-      "seoDescription": "Compare US laptop backpacks by documented compartment dimensions, work organisation, carry design and model-specific features.",
+      "seoDescription": "Compare US laptop backpacks by documented compartment dimensions, nominal volume, opening, work organisation and model-specific features.",
       "introduction": "For a laptop and cables on a packed bus, start with the 17 L Cypress Slim. Add paper files and the Hero makes more sense. A separate charger pocket favors the Subterra 2, while a large, thin computer points to the Accent. Measure before deciding.",
       "buyingChecklist": ["Measure the closed computer with its feet and any snap-on cover.","Lay out lunch, files and your largest charger alongside the laptop.","Check that a packed bag closes without pressing a plug against the screen.","Keep liquids separate and use a dry liner for exposed walks."],
       "showDecisionSections": true,
@@ -64128,6 +64337,42 @@
           "reference": {
             "label": "Targus Terra exact US model and compartment",
             "url": "https://us.targus.com/products/15-16-terra-ecosmart-backpack-black"
+          }
+        },
+        {
+          "heading": "Compare the same laptop compartment across two different capacities",
+          "body": "EnRoute 26L Black 3205507 and 30L Black 3205512 both list the same 15.75 × 10.25 × 0.75 in laptop compartment. The 26L has a wide-mouth opening and the 30L opens on two sides with a mesh-divided compartment and a separate exterior-access shoe pocket. Nominal overall volume differs, but the published laptop compartment does not.",
+          "points": ["Compare actual opening and device chassis, not simply the bag capacity.","The larger bag is not evidence of a larger laptop compartment."],
+          "reference": {
+            "label": "Thule EnRoute 30L exact US maker",
+            "url": "https://www.thule.com/en-us/bags/backpacks/laptop-backpacks/thule-enroute-backpack-30l-_-3205512"
+          }
+        },
+        {
+          "heading": "Dividers, removable pouch or separate paper file area",
+          "body": "Corporate Traveler CUCT02B includes a file compartment divider and removable accessory pouch; Pro-Tek TBB663GL has hook-and-loop dividers in its clamshell main compartment; Intellect Advanced TSB968GL separates file storage within an 18L design. Mobile Elite TBB617GL instead has two zipped side pockets and a front workstation.",
+          "points": ["Compare the divider arrangement rather than assuming an organiser is included across all models.","Compare the capacity label and pocket count independently."],
+          "reference": {
+            "label": "Targus Pro-Tek exact US maker",
+            "url": "https://us.targus.com/products/16-inch-pro-tek-tech-backpack-tbb663gl"
+          }
+        },
+        {
+          "heading": "Two manufacturer-listed bag exteriors, different access layouts",
+          "body": "tomtoc Navigator-T71 T71M2D1 24L lists 17.72 × 11.81 × 6.69 in (H × W × D), two front zip pockets and a dedicated tablet sleeve. UrbanEX-T70 T70M1D1 26L lists 19.49 × 12.2 × 7.68 in in the same order and a separate fleece-lined laptop compartment with a vertical side-access pocket.",
+          "points": ["Neither set of outside measurements is a laptop compartment measurement.","Ask the seller for the exact compartment opening where no internal dimensions are documented."],
+          "reference": {
+            "label": "tomtoc UrbanEX-T70 exact US maker",
+            "url": "https://www.tomtoc.com/products/urbanex-t70-laptop-backpack-26l"
+          }
+        },
+        {
+          "heading": "Compare stated laptop width and height before thickness",
+          "body": "Targus Corporate Traveler CUCT02B lists 10.20 × 15.10 in (W × H); Pro-Tek TBB663GL lists 10.24 × 15.20 in; Spruce TBB019US lists 11.42 × 15.55 in. None of these three values includes a stated third dimension. The Intellect Advanced maker table has an ambiguous axis label; a numerical fit decision is not warranted from that table.",
+          "points": ["Check a laptop with any fitted case and compare the actual opening.","A maker screen diagonal is not a physical fit guarantee."],
+          "reference": {
+            "label": "Targus Spruce exact US maker",
+            "url": "https://us.targus.com/collections/spruce/products/spruce-ecosmart-checkpoint-friendly-17-inch-laptop-backpack-tbb019us"
           }
         }
       ],
@@ -64285,6 +64530,105 @@
           "sourceNote": "Exact manufacturer or regional product evidence. Maker https://us.targus.com/collections/laptop-backpacks/products/citysmart-eva-pro-15-6-inch-laptop-backpack-tsb895; independent regional seller https://www.bestbuy.com/product/targus-15-6-citysmart-eva-pro-backpack-black/J7QXPFV9R3/sku/6079605; Exact Best Buy first-party TSB895 SKU6079605 and alternate exact BrandsMart https://www.brandsmartusa.com/products/electronics-computers-tablets-and-home-office-computer-accessories-15-6-citysmart-eva-pro-backpack. Gray/black seller labels not counted separately; two-dimensional laptop specification only.",
           "availabilityNote": "Exact tagged regional Amazon model search only, not a confirmed direct listing, seller, stock or price. Verify exact code and internal compartment specification before buying.",
           "us_identifier": "Targus TSB895 CitySmart EVA Pro laptop backpack US"
+        },
+        {
+          "name": "Thule EnRoute 26L Black TEBP5316 3205507 laptop backpack",
+          "bestFor": "Wide-mouth main opening and separate secondary compartment",
+          "pros": ["26L nominal capacity","Maker laptop compartment 15.75 × 10.25 × 0.75 in","Stretch front pocket and two mesh side pockets"],
+          "cons": ["Same listed laptop dimensions as the larger 30L sibling","Compare actual opening and closed device dimensions"],
+          "verdict": "Wide-mouth main opening and separate secondary compartment. Same listed laptop dimensions as the larger 30L sibling.",
+          "source": "https://www.thule.com/en-us/backpacks/backpacking-travel-backpacks/thule-enroute-backpack-26l-_-3205507",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US Connection 3205507 current Add and stock: https://www.connection.com/product/enroute-backpack-26l/3205507/42090710. Maker lists TEBP5316, black.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Thule EnRoute 26L Black TEBP5316 3205507 laptop backpack US"
+        },
+        {
+          "name": "Thule EnRoute 30L Black TEBP5416 3205512 laptop backpack",
+          "bestFor": "Two-sided full opening and separate exterior-access shoe pocket",
+          "pros": ["30L nominal capacity","Maker laptop compartment 15.75 × 10.25 × 0.75 in","Full opening with a zipped mesh panel and a separate shoe pocket"],
+          "cons": ["Larger listed exterior than 26L","Same stated laptop compartment dimensions as 26L"],
+          "verdict": "Two-sided full opening and separate exterior-access shoe pocket. Larger listed exterior than 26L.",
+          "source": "https://www.thule.com/en-us/bags/backpacks/laptop-backpacks/thule-enroute-backpack-30l-_-3205512",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US seller Autoplicity 3205512 current stock/Add: https://autoplicity.com/21475361-thule-3205512-enroute-bp-30l-black. Seller screen-size descriptors differ from maker; use only maker actual compartment dimensions, not the diagonal labels.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Thule EnRoute 30L Black TEBP5416 3205512 laptop backpack US"
+        },
+        {
+          "name": "Targus Corporate Traveler CUCT02B 28L laptop backpack",
+          "bestFor": "File divider and removable accessory pouch",
+          "pros": ["28L labelled capacity","Maker laptop compartment 10.20 × 15.10 in (W × H)","Zip-down workstation, dedicated file compartment with divider and removable accessory pouch"],
+          "cons": ["No compartment depth listed","Separate pouch is part of the named backpack package, not another backpack"],
+          "verdict": "File divider and removable accessory pouch. No compartment depth listed.",
+          "source": "https://us.targus.com/collections/laptop-bags-cases/products/corporate-traveler-checkpoint-friendly-16-inch-laptop-backpack-cuct02b",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker page exact CUCT02B UPC 092636237080, Add to cart and product JSON available:true. Lay-flat construction is physical only; no screening claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Targus Corporate Traveler CUCT02B 28L laptop backpack US"
+        },
+        {
+          "name": "Targus Mobile Elite TBB617GL 26L laptop backpack",
+          "bestFor": "Lay-flat opening with zipped side pockets",
+          "pros": ["26L nominal capacity","Maker laptop compartment dimensions listed 15.20 × 10.25 × 0.80 in","Two zipped side pockets and front workstation with key fob"],
+          "cons": ["Maker dimension header omits a third axis; do not infer orientation solely from header","Not the separate Corporate Traveler model"],
+          "verdict": "Lay-flat opening with zipped side pockets. Maker dimension header omits a third axis; do not infer orientation solely from header.",
+          "source": "https://us.targus.com/collections/mens-laptop-bags/products/15-16-mobile-elite-checkpoint-friendly-backpack-15-16-inch-mobile-elite-checkpoint-friendly-backpack-tbb617gl",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US maker TBB617GL UPC 092636355067, current Add and product JSON available:true.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Targus Mobile Elite TBB617GL 26L laptop backpack US"
+        },
+        {
+          "name": "Targus Pro-Tek Tech TBB663GL 26L laptop backpack",
+          "bestFor": "Clamshell main compartment with adjustable internal dividers",
+          "pros": ["26L nominal capacity","Maker laptop compartment 10.24 × 15.20 in (W × H)","Main compartment has an adjustable hook-and-loop divider system; top and side grab handles"],
+          "cons": ["Laptop compartment depth not listed","No inferred fit for any device shape"],
+          "verdict": "Clamshell main compartment with adjustable internal dividers. Laptop compartment depth not listed.",
+          "source": "https://us.targus.com/products/16-inch-pro-tek-tech-backpack-tbb663gl",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US maker SKU TBB663GL UPC 092636371630 current Add and product JSON available:true.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Targus Pro-Tek Tech TBB663GL 26L laptop backpack US"
+        },
+        {
+          "name": "Targus Spruce EcoSmart TBB019US 27L laptop backpack",
+          "bestFor": "Wider declared laptop compartment and dedicated tablet pocket",
+          "pros": ["27L nominal capacity","Maker laptop compartment 11.42 × 15.55 in (W × H)","Maker tablet compartment 10 × 11 in; single bottle pocket"],
+          "cons": ["No laptop compartment thickness listed","Nominal screen class is not physical fit evidence"],
+          "verdict": "Wider declared laptop compartment and dedicated tablet pocket. No laptop compartment thickness listed.",
+          "source": "https://us.targus.com/collections/spruce/products/spruce-ecosmart-checkpoint-friendly-17-inch-laptop-backpack-tbb019us",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US maker TBB019US UPC 092636250744 current Add and product JSON available:true.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Targus Spruce EcoSmart TBB019US 27L laptop backpack US"
+        },
+        {
+          "name": "Targus Intellect Advanced TSB968GL 18L laptop backpack",
+          "bestFor": "Small nominal-volume bag with separate file compartment",
+          "pros": ["18L labelled capacity","Dedicated laptop compartment and secondary file compartment","Front accessory workstation and two bottle pockets"],
+          "cons": ["Maker laptop compartment dimensions are ambiguous; confirm with seller","Different model from Intellect Essentials TSB966GL"],
+          "verdict": "Small nominal-volume bag with separate file compartment. Maker laptop compartment dimensions are ambiguous; confirm with seller.",
+          "source": "https://us.targus.com/collections/laptop-bags-cases/products/intellect-advanced-15-6-inch-laptop-backpack-black-tsb968gl",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US maker TSB968GL UPC 092636336271 current Add and product JSON available:true; maker table reports 14.75 × 1.53 in (H × W), likely omitted or mislabelled axis, so not used.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Targus Intellect Advanced TSB968GL 18L laptop backpack US"
+        },
+        {
+          "name": "tomtoc Navigator-T71 T71M2D1 24L laptop backpack",
+          "bestFor": "Dedicated laptop and tablet layout with two front zip pockets",
+          "pros": ["24L nominal capacity","Maker exterior 17.72 H × 11.81 W × 6.69 D in","Dedicated tablet sleeve and rear sleeve with zipped mesh pocket"],
+          "cons": ["Exact compartment dimensions not stated in numeric format here","Exterior measurements are not interior compartment dimensions"],
+          "verdict": "Dedicated laptop and tablet layout with two front zip pockets. Exact compartment dimensions not stated in numeric format here.",
+          "source": "https://www.tomtoc.com/products/navigator-t71-laptop-backpack-m",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact SKU T71M2D1 maker direct US dollar listing, current Add and product JSON available:true.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "tomtoc Navigator-T71 T71M2D1 24L laptop backpack US"
+        },
+        {
+          "name": "tomtoc UrbanEX-T70 T70M1D1 26L laptop backpack",
+          "bestFor": "Separate fleece-lined laptop compartment with side-access vertical pocket",
+          "pros": ["26L nominal capacity","Maker exterior 19.49 H × 12.2 W × 7.68 D in","Separate laptop compartment and vertical side-access pocket"],
+          "cons": ["Exterior size does not establish interior fit","Different layout from Navigator-T71 24L"],
+          "verdict": "Separate fleece-lined laptop compartment with side-access vertical pocket. Exterior size does not establish interior fit.",
+          "source": "https://www.tomtoc.com/products/urbanex-t70-laptop-backpack-26l",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact SKU T70M1D1 maker direct US dollar listing, current Add and product JSON available:true.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "tomtoc UrbanEX-T70 T70M1D1 26L laptop backpack US"
         }
       ],
       "faqs": [
@@ -101680,9 +102024,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 18 documented US and UK memory-card readers by native card format, slots, host links and compatibility limits, including SD, microSD, CompactFlash, CFast, CFexpress A/B and documented XQD.",
+      "summary": "Compare 25 documented US and UK memory-card readers by native card format, slots, internal or external body, host connector and package contents, including SD, microSD, CompactFlash, CFast, CFexpress A/B and documented XQD.",
       "seoTitle": "Best Memory Card Readers US & UK: SD, microSD & CFexpress",
-      "seoDescription": "Compare 18 US/UK memory card readers by SD, microSD, CompactFlash, CFast, CFexpress and documented XQD support, slot layout and host interface.",
+      "seoDescription": "Compare US and UK memory card readers by exact card formats, native slots, USB host connectors, internal or external form and supplied cables.",
       "introduction": "A card reader is a small but consequential purchase for photographers, action-camera owners and anyone moving files from removable media. Buy the reader that matches the physical card and its protocol first, then the actual host port and destination drive. A connector that fits does not guarantee a compatible card or full transfer rate. This comparison is based on manufacturer specifications, not hands-on measured transfer speeds.",
       "buyingChecklist": ["Read the card label: full SD vs microSD; UHS-I/II; CFexpress Type A or B. Do not assume physical resemblance to XQD means protocol compatibility.","Check the host port, USB interface generation and cable, including USB-A versus USB-C. A Type-C shape alone does not establish USB4 or 10Gbps.","Pick one native slot or a dual-slot reader based on actual media; verify simultaneous slot and host support.","Compare published transfer ceilings under matched conditions; card speed, host, cable, disk and file mix can constrain results.","Verify copies and retain an independent backup before formatting or deleting media. Eject according to the host instructions."],
       "showDecisionSections": true,
@@ -101730,6 +102074,24 @@
           "reference": {
             "label": "ProGrade exact PG02 card format",
             "url": "https://shop.progradedigital.com/collections/card-and-readers/products/cfast-sd-uhs-ii-dual-slot-memory-card-reader-usb-3-2-pg02"
+          }
+        },
+        {
+          "heading": "One or more native card slots, or a named docking module?",
+          "body": "The Angelbird PKT SD and CFexpress B models each have one native slot of a different format. Lexar LPWF720N-4ANGL instead has two full-size SD slots and a stated Workflow docking family designation. US Sabrent CR-C4PM lists four native formats in a single body: Type B, CFast 2.0, SD and microSD.",
+          "points": ["Compare the actual native slot type and count, not the number of formats a separate adapter might support.","The reader is not a storage drive; a dock or memory card is a separate purchase unless explicitly in the package.","No assumption about simultaneous access or transfer results."],
+          "reference": {
+            "label": "Sabrent CR-C4PM exact format and integrated cable",
+            "url": "https://sabrent.com/products/cr-c4pm"
+          }
+        },
+        {
+          "heading": "Internal desktop model versus external tethered and detachable designs",
+          "body": "StarTech 35FCREADBU3 is designed for a nominal 3.5-inch internal drive bay with a 20-pin internal header, unlike the external CFASTRWU3C which lists an attached USB-C host lead and one CFast slot. Angelbird PKT and Delkin DDREADER-60 use separately supplied USB-C cables.",
+          "points": ["A nominal bay specification is not a fit or installation guarantee; have chassis and component requirements checked by a qualified technician.","Delkin lists separate storage for one Type B card in addition to the live slot; not a dual-slot reader.","Read the actual package and host documentation before purchase; no data recovery or device support is implied."],
+          "reference": {
+            "label": "StarTech exact internal reader and package",
+            "url": "https://www.startech.com/en-us/products/35fcreadbu3"
           }
         }
       ],
@@ -101949,6 +102311,90 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Angelbird PKT CFXACRPKT CFexpress Type A reader UK",
           "marketOnly": "uk"
+        },
+        {
+          "name": "Angelbird PKT CFXBCRPKT CFexpress Type B card reader",
+          "bestFor": "Single Type B native slot with included detachable USB-C cable and coloured cap",
+          "pros": ["One native CFexpress Type B slot","Recessed USB-C host receptacle","32 cm USB-C cable and PKT cap listed"],
+          "cons": ["Type A and SD versions are distinct devices","Not the USB4 Performance CFXBCRP model; no transfer rate inferred from cable"],
+          "verdict": "Single Type B native slot with included detachable USB-C cable and coloured cap. Type A and SD versions are distinct devices.",
+          "source": "https://www.angelbird.com/prod/cfexpress-b-card-reader-pkt-3427/",
+          "sourceNote": "Exact manufacturer or regional product evidence. US exact regional order https://www.bhphotovideo.com/c/product/1862605-REG/angelbird_cfxbcrpkt_cfexpress_2_0_type_b.html/overview; UK exact regional order https://rentaraid.co.uk/buy/angelbird-card-reader-pkt-cfexpress-b/. US B&H and UK Rentaraid both exact CFXBCRPKT In Stock/Add on current pages. Manufacturer labels CFexpress Type B; XQD excluded by local exact listing. No security or recording claims.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Angelbird PKT CFXBCRPKT CFexpress Type B card reader US",
+          "uk_identifier": "Angelbird PKT CFXBCRPKT CFexpress Type B card reader UK"
+        },
+        {
+          "name": "Angelbird PKT SDCRPKT SD card reader",
+          "bestFor": "Native full-size SD slot and detachable USB-C cable with separate cap",
+          "pros": ["Single native SD slot with UHS-I and UHS-II designations","Recessed USB-C host receptacle","32 cm USB-C cable and separate PKT cap included"],
+          "cons": ["Native SD slot is not a native microSD slot","Do not infer unsupported card or host functions"],
+          "verdict": "Native full-size SD slot and detachable USB-C cable with separate cap. Native SD slot is not a native microSD slot.",
+          "source": "https://www.angelbird.com/prod/sd-card-reader-pkt-3436/",
+          "sourceNote": "Exact manufacturer or regional product evidence. US exact regional order https://www.bhphotovideo.com/c/product/1862606-REG/angelbird_sdcrpkt_pkt_uhs_ii_sdxc_card.html/overview; UK exact regional order https://3dbroadcastsales.com/products/angelbird-sdcrpkt-card-reader-pkt-sd-ab-sdcrpkt. US B&H SDCRPKT current In Stock; UK 3D Broadcast exact AB-SDCRPKT current In Stock/Add; check exact regional model. Manufacturer card not included.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Angelbird PKT SDCRPKT SD card reader US",
+          "uk_identifier": "Angelbird PKT SDCRPKT SD card reader UK"
+        },
+        {
+          "name": "Lexar Professional Workflow LPWF720N-4ANGL dual SD card reader",
+          "bestFor": "Two native full-size SD slots with Workflow docking family designation",
+          "pros": ["Two full-size SD slots labelled UHS-II","USB-C to USB-C cable and USB-A adapter included","Manufacturer lists Professional Workflow docking station"],
+          "cons": ["Not the mixed SD/microSD Workflow model","US active order not confirmed; dock not part of the listed reader package"],
+          "verdict": "Two native full-size SD slots with Workflow docking family designation. Not the mixed SD/microSD Workflow model.",
+          "source": "https://americas.lexar.com/product/lexar-professional-workflow-dual-slot-sd-uhs-ii-card-reader/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact regional order https://www.wexphotovideo.com/lexar-workflow-reader-sd-dual-slot-uhs-ii-usb-3-2-gen2-3231089/. UK Wex exact named dual SD model current In Stock; exact manufacturer code in maker page and Scan listing https://www.scan.co.uk/products/lexar-professional-workflow-dual-slot-sd-uhs-ii-card-reader-usb-32-gen2. Maker setup sheet https://resources.lexar.com/download/1731/documents/12257/lexar-setup-workflow-dualslot-sd-reader-2.pdf. US seller results contradictory; not credited.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Lexar Professional Workflow LPWF720N-4ANGL dual SD card reader UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "StarTech 35FCREADBU3 internal multi-card reader",
+          "bestFor": "Internal 3.5-inch desktop drive-bay format rather than external portable reader",
+          "pros": ["Manufacturer specifies nominal 3.5-inch bay and 20-pin internal host header","Native SD, microSD, CompactFlash and Memory Stick categories; front USB-A port","Reader package lists four mounting screws"],
+          "cons": ["Not a portable external USB-C reader","Check manufacturer and chassis documentation with qualified technician; no fit or installation advice"],
+          "verdict": "Internal 3.5-inch desktop drive-bay format rather than external portable reader. Not a portable external USB-C reader.",
+          "source": "https://www.startech.com/en-us/products/35fcreadbu3",
+          "sourceNote": "Exact manufacturer or regional product evidence. US exact regional order https://www.startech.com/en-us/products/35fcreadbu3; UK exact regional order https://www.startech.com/en-gb/products/35fcreadbu3. Both exact regional manufacturer shops current In Stock/Add. Some supported card variants require adapters; no blanket media-family compatibility. No installation directions.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech 35FCREADBU3 internal multi-card reader US",
+          "uk_identifier": "StarTech 35FCREADBU3 internal multi-card reader UK"
+        },
+        {
+          "name": "StarTech CFASTRWU3C CFast card reader",
+          "bestFor": "Single native CFast slot with attached USB-C lead",
+          "pros": ["Maker lists CFast 2.0 and 1.0 for one slot","Attached 8-inch USB-C cable","One reader and quick-start guide in package"],
+          "cons": ["Not CompactFlash or CFexpress","No separate host adapter listed"],
+          "verdict": "Single native CFast slot with attached USB-C lead. Not CompactFlash or CFexpress.",
+          "source": "https://www.startech.com/en-us/products/cfastrwu3c",
+          "sourceNote": "Exact manufacturer or regional product evidence. US exact regional order https://www.startech.com/en-us/products/cfastrwu3c; UK exact regional order https://uk.farnell.com/startech/cfastrwu3c/card-reader-writer-cfast-2-0-card/dp/4291991. US direct current In Stock/Add; UK manufacturer out of stock, UK Farnell exact order listing In Stock/Add and alternative Comms Express UK exact stock offer https://www.comms-express.com/products/startech-cfastrwu3c-cfast-2-0-card-reader-writer-usb-c-usb-3-0/. No operation advice. Exact current UK Comms Express https://www.comms-express.com/products/startech-cfastrwu3c-cfast-2-0-card-reader-writer-usb-c-usb-3-0/ and DigiKey exact https://www.digikey.co.uk/en/products/detail/startech-com/CFASTRWU3C/22160404.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech CFASTRWU3C CFast card reader US",
+          "uk_identifier": "StarTech CFASTRWU3C CFast card reader UK"
+        },
+        {
+          "name": "Sabrent CR-C4PM four-format USB-C card reader",
+          "bestFor": "Four native slot types with fixed USB-C tether",
+          "pros": ["Native CFexpress Type B, CFast 2.0, full-size SD and microSD slots","Integrated 6-inch USB-C cable","Manufacturer specifies UHS-II for SD and microSD"],
+          "cons": ["No native XQD slot or CompactFlash slot","UK exact regional active seller not established; no simultaneous transfer promise"],
+          "verdict": "Four native slot types with fixed USB-C tether. No native XQD slot or CompactFlash slot.",
+          "source": "https://sabrent.com/products/cr-c4pm",
+          "sourceNote": "Exact manufacturer or regional product evidence. US exact regional order https://www.bhphotovideo.com/c/product/1785753-REG/sabrent_cr_c4pm_usb_c_multi_card_reader.html/overview. US Sabrent exact current direct In Stock/Add and B&H exact current regional listing. Distributor Ingram Micro may not restock, but actual maker active; no future availability promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sabrent CR-C4PM four-format USB-C card reader US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Delkin Devices DDREADER-60 USB4 CFexpress Type B card reader",
+          "bestFor": "Single Type B slot with separate internal card storage and rubber end cover",
+          "pros": ["One native CFexpress Type B slot; separate internal storage for one card","USB-C receptacle labelled USB4 by maker","USB-C to USB-C cable and rubber end cover included"],
+          "cons": ["Manufacturer excludes native Type A, XQD, CFast 2.0 and CompactFlash","Not the existing DDREADER-54 or separately sold adapter kit; UK offer unconfirmed"],
+          "verdict": "Single Type B slot with separate internal card storage and rubber end cover. Manufacturer excludes native Type A, XQD, CFast 2.0 and CompactFlash.",
+          "source": "https://shopdelkin.com/products/usb-4-0-thunderbolt-cfexpress-type-b-memory-card-reader",
+          "sourceNote": "Exact manufacturer or regional product evidence. US exact regional order https://www.bhphotovideo.com/c/product/1856486-REG/delkin_devices_ddreader_60_usb4_cfexpress_type_b.html/overview. US B&H exact card-reader-only DDREADER-60 current In Stock/Add. Separate bundle with Type A adapter not counted. Maker lists internal storage and rubber cover; no protection or data safety outcome.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Delkin Devices DDREADER-60 USB4 CFexpress Type B card reader US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -139499,9 +139945,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 14 documented lens cap choices: six nominal front sizes, one dedicated front cap and seven rear mount families, with exact manufacturer identifiers and regional sellers.",
+      "summary": "Compare 23 documented lens caps, including 13 nominal front sizes, two dedicated front caps and eight rear mount families, by exact manufacturer identifiers and regional sellers.",
       "seoTitle": "Camera Lens Caps US & UK: Front Size and Rear Mount Guide",
-      "seoDescription": "Compare 14 original camera lens caps by front diameter, exact dedicated lens or rear mount: Canon, Nikon, Sony and Fujifilm models for US and UK buyers.",
+      "seoDescription": "Compare US and UK replacement camera lens caps by exact front diameter, named dedicated hood cap and separate rear-mount part identifiers.",
       "introduction": "Replacing a lost cap starts with identifying which end of a removable camera lens needs a cover. For a front cap, the manufacturer’s specified cap model and front filter diameter matter; for a rear cap, the lens mount and exact part model matter. This guide covers seven original manual caps, not filters, hoods, lens cases, body covers or cleaning products. We have not performed physical fit or optical tests and do not claim damage or weather protection.",
       "buyingChecklist": ["Identify front of lens, mount end or camera body; these require different parts.","Read the entire lens model, including mount and generation suffix.","Use the manufacturer’s exact cap specification and diameter for front caps, not focal length.","Use the mount-end accessory code for rear caps, not the front filter size.","Check the original cap code, actual lens package contents, additional filter/hood arrangement and current local seller."],
       "showDecisionSections": true,
@@ -139558,6 +140004,24 @@
           "reference": {
             "label": "Fujifilm XF8–16mm exact accessory and filter specifications",
             "url": "https://www.fujifilm-x.com/en-gb/products/lenses/xf8-16mmf28-r-lm-wr/specifications/"
+          }
+        },
+        {
+          "heading": "Compare seven additional nominal front cap diameters",
+          "body": "Replacement caps have an exact nominal diameter and manufacturer part. A lens focal length is not the front cap diameter. These examples extend the already listed 43, 46, 55, 62, 77 and 95mm sizes without substituting an unrelated rear or body cap.",
+          "points": ["Sony ALC-F405S, ALC-F49S and ALC-F67S identify 40.5, 49 and 67mm respectively.","Canon E-52 II 6315B001, E-72 II 6555B001 and E-82 II 5672B001 identify 52, 72 and 82mm respectively.","Nikon LC-58 identifies 58mm; check the manufacturer code and dimensions for the actual lens."],
+          "reference": {
+            "label": "Sony ALC-F405S exact manufacturer part",
+            "url": "https://www.sony.com/electronics/support/camera-camcorder-accessories-other-camera-accessories/alc-f405s"
+          }
+        },
+        {
+          "heading": "Distinguish a dedicated front hood cap from a rear mount cap",
+          "body": "Not every front cap is a nominal diameter model. Nikon LC-K104 is named for the HB-97 hood associated with NIKKOR Z 14-24mm f/2.8 S. Sigma LCR-TL III is a rear-cap version labeled L-Mount. Neither is a universal front or rear cap.",
+          "points": ["Nikon LC-K104 is a separate hood-cap record, not the previously documented HB-97 hood itself.","Sigma makes LCR III variants for distinct mounts; the L-Mount SKU is not the E, RF, Z or X version.","Verify exact manufacturer identification and retailer product type without inferring a universal fit."],
+          "reference": {
+            "label": "Nikon LC-K104 manufacturer hood/cap scope",
+            "url": "https://www.nikon.co.uk/en_GB/product/accessories/lens-accessories/lens-cap-lc-k104-JMD01001"
           }
         }
       ],
@@ -139729,6 +140193,114 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "Nikon LC-95 95mm snap-on front lens cap US",
           "uk_identifier": "Nikon LC-95 95mm snap-on front lens cap UK"
+        },
+        {
+          "name": "Sony ALC-F405S 40.5mm front lens cap",
+          "bestFor": "40.5mm nominal front cap with exact Sony part ALC-F405S",
+          "pros": ["40.5mm nominal front diameter","Centre-pinch snap-on design documented","Separate front-cap replacement"],
+          "cons": ["Not a rear lens cap or camera body cap","Confirm exact manufacturer part for the actual lens"],
+          "verdict": "40.5mm nominal front cap with exact Sony part ALC-F405S. Not a rear lens cap or camera body cap.",
+          "source": "https://www.sony.com/electronics/support/camera-camcorder-accessories-other-camera-accessories/alc-f405s",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional product/order evidence: https://www.bhphotovideo.com/c/product/925700-REG/sony_alc_f405s_front_lens_cap_for.html/qa | https://harrisoncameras.co.uk/products/sony-40-5mm-front-lens-cap-alc-f405s. Exact manufacturer part/size only; no hands-on testing.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sony ALC-F405S 40.5mm front lens cap US",
+          "uk_identifier": "Sony ALC-F405S 40.5mm front lens cap UK"
+        },
+        {
+          "name": "Sony ALC-F49S 49mm front lens cap",
+          "bestFor": "49mm nominal front cap with exact Sony part ALC-F49S",
+          "pros": ["49mm nominal front diameter","Centre-pinch snap-on design documented","Separate front-cap replacement"],
+          "cons": ["Not a rear lens cap or camera body cap","Confirm exact manufacturer part for the actual lens"],
+          "verdict": "49mm nominal front cap with exact Sony part ALC-F49S. Not a rear lens cap or camera body cap.",
+          "source": "https://electronics.sony.com/imaging/lenses/lens-accessories/p/alcf49s",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional product/order evidence: https://www.bhphotovideo.com/c/product/850518-REG/Sony_ALC_F49S_ALC_F49S_49mm_Front_Lens.html/specs | https://www.lcegroup.co.uk/New/Sony-ALC-F49S-%27Sony%27-49mm-Front-Lens-Cap_2738.html. Exact manufacturer part/size only; no hands-on testing. Exact UK corroboration https://www.ukdigital.co.uk/sony-alc-f49s-49mm-front-lens-cap.html and https://www.cameracentreuk.com/sony-genuine-49mm-lens-cap-alc-f49s.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sony ALC-F49S 49mm front lens cap US",
+          "uk_identifier": "Sony ALC-F49S 49mm front lens cap UK"
+        },
+        {
+          "name": "Canon E-52 II 6315B001 52mm front lens cap",
+          "bestFor": "52mm nominal front cap with exact Canon part 6315B001",
+          "pros": ["52mm nominal front diameter","II generation centre-pinch cap","Separate front-cap replacement"],
+          "cons": ["Not a rear lens cap or camera body cap","Confirm exact manufacturer part for the actual lens"],
+          "verdict": "52mm nominal front cap with exact Canon part 6315B001. Not a rear lens cap or camera body cap.",
+          "source": "https://www.canon.co.uk/store/canon-e-52ii-lens-cap/6315B001/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional product/order evidence: https://www.bhphotovideo.com/c/product/883410-REG/Canon_6315b001_E_52_II_Lens_Cap.html/overview | https://www.canon.co.uk/store/canon-e-52ii-lens-cap/6315B001/. Exact manufacturer part/size only; no hands-on testing.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Canon E-52 II 6315B001 52mm front lens cap US",
+          "uk_identifier": "Canon E-52 II 6315B001 52mm front lens cap UK"
+        },
+        {
+          "name": "Nikon LC-58 58mm snap-on front lens cap",
+          "bestFor": "58mm nominal front cap with exact regional Nikon part",
+          "pros": ["58mm nominal diameter","Snap-on front format","Nikon US 4747 and UK JAD10201 codes"],
+          "cons": ["Not LC-62B or different nominal diameter","Check current seller for exact regional part"],
+          "verdict": "58mm nominal front cap with exact regional Nikon part. Not LC-62B or different nominal diameter.",
+          "source": "https://www.nikonusa.com/p/lc-58-snap-on-front-lens-cap-58mm/4747/overview",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional product/order evidence: https://www.bhphotovideo.com/c/product/155743-REG/Nikon_4747_58mm_Snap_On_Lens_Cap.html/overview | https://www.nikon.co.uk/en_GB/product/accessories/lens-accessories/lens-cap-lc-58-JAD10201. Exact manufacturer part/size only; no hands-on testing.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Nikon LC-58 4747 58mm front lens cap US",
+          "uk_identifier": "Nikon LC-58 JAD10201 58mm front lens cap UK"
+        },
+        {
+          "name": "Sony ALC-F67S 67mm front lens cap",
+          "bestFor": "67mm nominal front cap with exact Sony part ALC-F67S",
+          "pros": ["67mm nominal front diameter","Snap-on front format documented","Separate front-cap replacement"],
+          "cons": ["Not a rear lens cap or camera body cap","Confirm exact manufacturer part for the actual lens"],
+          "verdict": "67mm nominal front cap with exact Sony part ALC-F67S. Not a rear lens cap or camera body cap.",
+          "source": "https://www.sony.com/electronics/support/camera-camcorder-accessories-other-camera-accessories/alc-f67s",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional product/order evidence: https://www.bhphotovideo.com/c/product/850512-REG/Sony_ALC_F67S_ALC_F67S_67mm_Front_Lens.html/specs | https://www.wexphotovideo.com/sony-alc-f67s-67mm-front-lens-cap-1537034/. Exact manufacturer part/size only; no hands-on testing.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sony ALC-F67S 67mm front lens cap US",
+          "uk_identifier": "Sony ALC-F67S 67mm front lens cap UK"
+        },
+        {
+          "name": "Canon E-72 II 6555B001 72mm front lens cap",
+          "bestFor": "72mm nominal front cap with exact Canon part 6555B001",
+          "pros": ["72mm nominal front diameter","II generation centre-pinch cap","Separate front-cap replacement"],
+          "cons": ["Not a rear lens cap or camera body cap","Confirm exact manufacturer part for the actual lens"],
+          "verdict": "72mm nominal front cap with exact Canon part 6555B001. Not a rear lens cap or camera body cap.",
+          "source": "https://www.canon.co.uk/store/canon-e-72ii-lens-cap/6555B001/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional product/order evidence: https://www.bhphotovideo.com/c/product/899352-REG/canon_6555b001_lens_cap_for_72mm.html/ask-question | https://www.castlecameras.co.uk/canon-lens-cap-e-72ii/p23900. Exact manufacturer part/size only; no hands-on testing.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Canon E-72 II 6555B001 72mm front lens cap US",
+          "uk_identifier": "Canon E-72 II 6555B001 72mm front lens cap UK"
+        },
+        {
+          "name": "Canon E-82 II 5672B001 82mm front lens cap",
+          "bestFor": "82mm nominal front cap with exact Canon part 5672B001",
+          "pros": ["82mm nominal front diameter","II generation centre-pinch cap","Separate front-cap replacement"],
+          "cons": ["Not a rear lens cap or camera body cap","Confirm exact manufacturer part for the actual lens"],
+          "verdict": "82mm nominal front cap with exact Canon part 5672B001. Not a rear lens cap or camera body cap.",
+          "source": "https://www.canon.co.uk/store/canon-e-82ii-lens-cap/5672B001/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional product/order evidence: https://www.bhphotovideo.com/c/product/899350-REG/canon_5672b001_lens_cap_for_82mm.html/ask-question | https://theflashcentre.com/collections/clearance/products/canon-lens-cap-e-82ii. Exact manufacturer part/size only; no hands-on testing.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Canon E-82 II 5672B001 82mm front lens cap US",
+          "uk_identifier": "Canon E-82 II 5672B001 82mm front lens cap UK"
+        },
+        {
+          "name": "Nikon LC-K104 dedicated hood front lens cap",
+          "bestFor": "Named dedicated hood cap for a specific camera lens system",
+          "pros": ["Maker identifies HB-97 hood and NIKKOR Z 14-24mm f/2.8 S","Snap-on front hood cap","Regional codes 4249 US and JMD01001 UK"],
+          "cons": ["A hood cap is not a generic filter-thread cap","Hood and lens are separate items; no universal fit inferred"],
+          "verdict": "Named dedicated hood cap for a specific camera lens system. A hood cap is not a generic filter-thread cap.",
+          "source": "https://www.nikon.co.uk/en_GB/product/accessories/lens-accessories/lens-cap-lc-k104-JMD01001",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional product/order evidence: https://www.nikonusa.com/p/lc-k104-lens-cap-front-cap/4249/overview | https://www.bhphotovideo.com/c/product/1595074-REG/nikon_4249_lc_k104_front_lens_cap.html/specs. Exact manufacturer part/size only; no hands-on testing.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Nikon LC-K104 4249 HB-97 front lens cap US",
+          "uk_identifier": "Nikon LC-K104 JMD01001 HB-97 front lens cap UK"
+        },
+        {
+          "name": "Sigma LCR-TL III L-Mount rear lens cap",
+          "bestFor": "Dedicated L-Mount rear lens cap generation III",
+          "pros": ["L-Mount regional variant identified","Rear cap, not front cap or camera body cap","Maker code 00-85126-94162-8 stated for L-Mount LCR III"],
+          "cons": ["Other LCR III mount variants are separate","No current exact UK LCR-TL III offer verified"],
+          "verdict": "Dedicated L-Mount rear lens cap generation III. Other LCR III mount variants are separate.",
+          "source": "https://www.sigma-global.com/en/lenses/a023_14_14_re/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional product/order evidence: https://www.bhphotovideo.com/c/product/1881875-REG/sigma_lcr_tl_iii_rear_cap.html | https://www.sigmaphoto.com/rear-cap-iii. Exact manufacturer part/size only; no hands-on testing.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sigma LCR-TL III L-Mount rear lens cap US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -150403,6 +150975,15 @@
           "reference": {
             "label": "SD Association bus/interface definitions",
             "url": "https://www.sdcard.org/developers/sd-standard-overview/bus-speed-default-speed-high-speed-uhs-sd-express/"
+          }
+        },
+        {
+          "heading": "Save the memory-card format and package decision map",
+          "body": "Check the device documentation for physical card format and capacity class before choosing. An SD adapter package does not establish device compatibility. Maker label examples are not measured speed, recording or retention claims. Original schematic outlines are not to scale; no hands-on testing.",
+          "points": ["Full-size SanDisk Extreme PRO SDSDXXO-032G-GN4IN 32GB is labeled SDHC UHS-I/V30; SDSDXXD-128G-GN4IN 128GB is labeled SDXC UHS-I/V30.","Kingston SDCG4/128GBSP is a microSDXC package without adapter (US/UK); Samsung MB-MD256SA/EU PRO Plus 256GB has an adapter included (UK exact offer).","SanDisk SDSQXFN-256G-GN4NN 256GB microSD Express card identifies PCIe/NVMe and UHS-I labels. Verify the exact host; interface labels alone do not assure any recording or transfer outcome."],
+          "reference": {
+            "url": "https://smartpickhub.net/resources/buyer-checklists/sd-microsd-memory-cards-us-uk-checklist.png",
+            "label": "Open/save original checklist (PNG, 1000×1500)"
           }
         }
       ],
