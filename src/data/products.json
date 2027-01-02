@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 8196,
+    "productCount": 8233,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -13492,7 +13492,7 @@
       "editorialStatus": "Approved for publication",
       "seoTitle": "Portable Tyre Inflators UK: Cordless vs 12V Buying Guide",
       "seoDescription": "Compare UK tyre inflators by power source, pressure range, duty cycle, hose reach, auto-stop and valve fittings. Check exact model limits before buying.",
-      "summary": "A practical UK comparison of rechargeable and 12V vehicle-powered tyre inflators, with emphasis on exact model limits, safe operating intervals, power and cable reach, pressure settings and valve connections.",
+      "summary": "Compare 13 UK rechargeable and 12V vehicle-powered tyre inflator records by exact model or kit, published power and hose configuration, adapters and documented power bank features.",
       "introduction": "A portable tyre inflator is useful for checking and topping up a correctly serviceable tyre, but compact cordless pumps and 12V compressors have different operating limits. Compare the exact model code, power source, stated pressure range, current draw, hose and cable reach, valve connector and included adapters. Check the manual for the maximum run time and cooling instructions: the Ring RTC4000 manual illustrates a 15-minute ON/OFF operating cycle, while the Ring RTI130 manual specifies a maximum 15-minute operating period and shows a 15-minute cooling interval if the unit overheats. Do not assume either instruction applies to the other models in this guide; the reviewed RTC1600 and Halfords 514374 sources do not establish a model-specific duty cycle. Manufacturer inflation-time claims use particular tyre sizes and starting pressures, so they are not directly comparable unless the test conditions match. This is a specification-led guide, not an independent test of pressure accuracy, inflation speed or battery endurance.",
       "buyingChecklist": [
         "Check the vehicle handbook and tyre placard for the correct cold tyre pressure. The inflator's maximum pressure is not the recommended pressure for your vehicle.",
@@ -13622,9 +13622,42 @@
           "sourceNote": "Exact regional manufacturer model/specification. No independent accuracy, inflation-time or endurance comparison.",
           "availabilityNote": "Exact Amazon regional model search, not a confirmed direct listing, price or stock. Check local pack, battery/charger inclusion and exact model.",
           "uk_identifier": "Makita DMP180RT1J 18V LXT Inflator Kit UK"
+        },
+        {
+          "name": "Ring RTC2000 handheld rechargeable tyre inflator",
+          "bestFor": "Integrated power bank with short physical hose",
+          "pros": ["Built-in power bank and rechargeable battery","Manufacturer sheet lists 14.5 cm air line, body 70×70×170 mm and supplied 2-piece adapter kit"],
+          "cons": ["Do not confuse RTC2000 with RTC6000/RETC6000 recall model; verify exact label and current notices","No pressure accuracy or charging outcome claimed"],
+          "verdict": "Integrated power bank with short physical hose. Do not confuse RTC2000 with RTC6000/RETC6000 recall model; verify exact label and current notices.",
+          "source": "https://ringautomotive.com/en/product/RTC2000",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact Screwfix model 125KT with Add to basket; local stock varies. Regional offer: https://www.ringautomotive.com/files/mydocs/RTC2000_Spec.pdf | https://www.screwfix.com/p/ring-rtc2000-rechargeable-compact-cordless-handheld-tyre-inflator-3-7v/125kt",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Ring RTC2000 handheld rechargeable tyre inflator UK"
+        },
+        {
+          "name": "Michelin 27355 cordless tyre inflator and power bank",
+          "bestFor": "USB-C output and separate documented hose length",
+          "pros": ["Integrated nominal 2600 mAh battery, USB-C output maker-rated 12 W (5V/2.4A)","18 cm hose and included storage bag; dual display"],
+          "cons": ["General pressure display limit is not a vehicle pressure recommendation","Exact retailer code 452043; verify availability and charger package"],
+          "verdict": "USB-C output and separate documented hose length. General pressure display limit is not a vehicle pressure recommendation.",
+          "source": "https://michelinsupport.co.uk/shop/product?id=139",
+          "sourceNote": "Exact manufacturer or regional product evidence. Support-only maker catalogue cross-identifies Halfords 452043; current Halfords exact product with retail price/listing, and new exact UK offer on marketplace; no stock guarantee. Regional offer: https://www.halfords.com/tools/garage-equipment/tyre-inflators-and-pressure-gauges/michelin-tyre-inflator-power-bank-452043.html | https://www.ebay.co.uk/p/21094048390",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Michelin 27355 cordless tyre inflator and power bank UK"
+        },
+        {
+          "name": "Makita DMP181Z 18V LXT bare inflator",
+          "bestFor": "Bare-tool package rather than existing DMP180RT1J kit",
+          "pros": ["18 V LXT model, digital display, 650 mm hose; body-only DMP181Z","Exact DMP181Z tool-only package, without battery/charger."],
+          "cons": ["Battery and charger not included; verify exact purchased package","No tire-pressure selection, vehicle fit or performance claim."],
+          "verdict": "Bare-tool package rather than existing DMP180RT1J kit. Battery and charger not included; verify exact purchased package.",
+          "source": "https://webassets.odm.eu/en-gb/ts1/MAKDMP181Z/616de48f/inflator-lxt-18v-11-1-bar-161-psi.pdf",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker UK PDF distributed by retailer; current UK local Screwfix basket and PTC available. Regional offer: https://www.screwfix.com/p/makita-dmp181z-18v-li-ion-lxt-cordless-inflator-bare/849xj | https://www.ptctools.co.uk/Makita-DMP181Z-18V-LXT-Cordless-Tyre-Inflator-Air-Compressor-161-PSI-Body-Only/P692610",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Makita DMP181Z 18V LXT bare inflator UK"
         }
       ],
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "decisionSections": [
         {
           "heading": "Choose the power source around where and how you will use it",
@@ -13696,6 +13729,30 @@
           "reference": {
             "label": "UK Highway Code maintenance",
             "url": "https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security"
+          }
+        },
+        {
+          "heading": "Power bank feature is a distinct package decision",
+          "body": "Ring RTC2000 and Michelin 27355 have manufacturer-documented device charging functions, but different hose lengths: 14.5 cm and 18 cm respectively. Michelin identifies nominal USB-C output 12 W and its exact Halfords article 452043.",
+          "points": [
+            "Compare the published port and included accessories, not charging duration or inflation performance.",
+            "RTC6000/RETC6000 is a different model covered by an OPSS batch recall and is not added to this shortlist."
+          ],
+          "reference": {
+            "label": "OPSS exact RTC6000/RETC6000 recall",
+            "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-ring-automotive-cordless-tyre-inflator-2507-0008"
+          }
+        },
+        {
+          "heading": "Bare tool or included power package",
+          "body": "Makita UK DMP181Z is a named tool-only package in the 18 V LXT line, while existing DMP180RT1J is a kit with separate included equipment. Match the chosen model and package contents.",
+          "points": [
+            "No compatibility or tyre suitability guaranteed.",
+            "Compare exact regional model and power package before buying."
+          ],
+          "reference": {
+            "label": "Makita UK DMP181Z exact listing",
+            "url": "https://www.screwfix.com/p/makita-dmp181z-18v-li-ion-lxt-cordless-inflator-bare/849xj"
           }
         }
       ],
@@ -14929,8 +14986,8 @@
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "seoTitle": "Best Dehumidifiers UK: Choose the Right Type and Capacity",
-      "seoDescription": "Compare compressor and desiccant dehumidifiers for UK homes. Understand extraction rates, room temperature, noise, running costs, tank size and drainage before buying.",
-      "summary": "Compare 34 UK dehumidifiers and exact compatible accessories by conditioned extraction figures, operating limits, tank/drain layout, controls, weight and model-specific filters or spares.",
+      "seoDescription": "Compare UK compressor and desiccant dehumidifiers by stated operating limits, controls, tanks and exact compatible owner filters or spares.",
+      "summary": "Compare 39 UK dehumidifier and exact compatible accessory records by conditioned extraction ratings, operating limits, tank and control layout, model-specific filters and spares.",
       "introduction": "A dehumidifier can help manage excess indoor moisture, condensation and laundry drying, but the right choice depends on room temperature, moisture load and how often the appliance will run. A larger litres-per-day label is not automatically better: extraction changes with temperature and relative humidity, and a model suited to a heated living room may not be the best fit for a cold garage or spare room. This guide compares selected models using published manufacturer specifications, not hands-on testing. Check the current listing, warranty, included accessories and regional electrical details before ordering.",
       "buyingChecklist": [
         "Identify the room's typical temperature while the dehumidifier will run. Compare extraction figures at realistic temperature and relative humidity, not only the headline capacity.",
@@ -15323,6 +15380,61 @@
           "sourceNote": "Official manufacturer spare part fit list; confirm exact generation.",
           "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
           "uk_identifier": "EcoAir HOS-100007 dehumidifier drain hose"
+        },
+        {
+          "name": "Meaco DD8L Pro Replacement Dust Filter",
+          "bestFor": "A named DD8L Pro owner filter",
+          "pros": ["Maker lists the DD8L Pro only","Separate dust-filter accessory"],
+          "cons": ["Not the original DD8L or Junior by name","No filtration outcome or scheduled replacement guaranteed"],
+          "verdict": "Choose the DD8L Pro-specific filter only after checking the full host name against the maker listing.",
+          "source": "https://www.meaco.com/collections/dehumidifier-spares/products/meaco-dd8l-pro-dust-filter?variant=56631851483523",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker UK basket and named host; storefront variant 56631851483523.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Meaco DD8L Pro Replacement Dust Filter UK"
+        },
+        {
+          "name": "Meaco DD8L and DD8L Junior Replacement Dust Filter",
+          "bestFor": "Original DD8L or DD8L Junior owner filter",
+          "pros": ["One accessory explicitly listed for DD8L and DD8L Junior","Separate dust filter"],
+          "cons": ["Pro and Zambezi are separately listed parts","No filtration outcome or service interval inferred"],
+          "verdict": "Match the original DD8L or DD8L Junior rather than the Pro or Zambezi filter listing.",
+          "source": "https://www.meaco.com/collections/dehumidifier-spares/products/dd8lmk3filter-dust-filter-for-jy17-jy18-jy19-1?variant=34824267727007",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker UK basket; storefront variant 34824267727007, not a universal DD8L-family filter.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Meaco DD8L and DD8L Junior Replacement Dust Filter UK"
+        },
+        {
+          "name": "Meaco DD8L Zambezi Replacement Dust Filter",
+          "bestFor": "Zambezi-specific owner filter",
+          "pros": ["Manufacturer names DD8L Zambezi","Separately offered filter"],
+          "cons": ["Not an original DD8L or Pro substitute","No promised service life or filtration outcome"],
+          "verdict": "Check the Zambezi name on the appliance rather than ordering the visually similar original DD8L family filter.",
+          "source": "https://www.meaco.com/products/dd8lmk3filter-dust-filter-for-jy17-jy18-jy19",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact manufacturer UK basket and host designation; URL differs from original DD8L range accessory by trailing suffix.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Meaco DD8L Zambezi Replacement Dust Filter UK"
+        },
+        {
+          "name": "MeacoDry Arete 18L 20L 25L Replacement Water Tank",
+          "bestFor": "Larger Arete water-tank assembly",
+          "pros": ["Maker states 4.8 litre tank with handle","New pin and float included in the tank package"],
+          "cons": ["Not the separate 10L/12L Arete tank or 6L host","Confirm exact generation with Meaco; not an internal repair"],
+          "verdict": "Choose this separately listed larger Arete tank assembly after confirming the exact host and generation.",
+          "source": "https://www.meaco.com/collections/dehumidifier-filters/products/meacodry-arete-18l-20l-25l-water-tank?variant=67648880869767",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact manufacturer UK basket, variant 67648880869767. Separate listing for 18L/20L/25L; do not infer other generations or capacities.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "MeacoDry Arete 18L 20L 25L Replacement Water Tank UK"
+        },
+        {
+          "name": "Pro Breeze OmniDry 12L PB-D-18W-B-UK-1",
+          "bestFor": "Non-app OmniDry compressor with separate 2L tank",
+          "pros": ["Exact UK SKU PB-D-18W-B-UK-1 and EAN 5060596028876","2L tank, LED panel and 24-hour timer","Maker lists 25.5 x 22 x 44.7 cm (L x W x H)"],
+          "cons": ["No Wi-Fi/app in specification","Stated operating range 5–35°C; dimensions are appliance dimensions, not required clearance"],
+          "verdict": "Choose this non-app model for its documented physical controls and tank layout, not a promise about drying, noise, energy or room results.",
+          "source": "https://probreeze.com/products/omnidry-12l-quiet-dehumidifier-with-max-extraction",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK manufacturer active Add to Cart; separately specified from PB-D-18 app-labelled variant which was sold out and internally inconsistent on connectivity.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Pro Breeze OmniDry 12L PB-D-18W-B-UK-1 UK"
         }
       ],
       "updatedAt": "2027-01-02",
@@ -15549,6 +15661,44 @@
           "reference": {
             "label": "EcoAir official HOS-100006 exact part and fit list",
             "url": "https://spares.ecoairdirect.com/products/hos-100006"
+          }
+        },
+        {
+          "heading": "Match DD8L family replacement filters by the full model name",
+          "body": "The original DD8L and Junior share a listed dust-filter accessory. Meaco instead publishes separate products for DD8L Pro and Zambezi. Select the exact host on the rating label, not simply the common DD8L prefix.",
+          "points": [
+            "Original DD8L or Junior: named DD8L Range Dust Filter.",
+            "DD8L Pro: separate Pro filter.",
+            "Zambezi: distinct Zambezi listing. Do not infer replacement intervals or cross-model compatibility."
+          ],
+          "reference": {
+            "label": "Meaco DD8L Pro exact filter",
+            "url": "https://www.meaco.com/collections/dehumidifier-spares/products/meaco-dd8l-pro-dust-filter?variant=56631851483523"
+          }
+        },
+        {
+          "heading": "Replacement tank shape is specific to the model family and revision",
+          "body": "A separately sold water tank is an owner accessory specific to named model families. The Meaco 4.8L tank package names Arete 18L/20L/25L; confirm generation and full model.",
+          "points": [
+            "Maker lists the separate handle-equipped tank package; check exact generation.",
+            "Some manufacturer spares are limited to service centres; ask the maker rather than assume consumer availability."
+          ],
+          "reference": {
+            "label": "Meaco exact tank package",
+            "url": "https://www.meaco.com/collections/dehumidifier-filters/products/meacodry-arete-18l-20l-25l-water-tank?variant=67648880869767"
+          }
+        },
+        {
+          "heading": "A 2L tank and physical controls on an exact non-app compressor model",
+          "body": "Pro Breeze OmniDry PB-D-18W-B-UK-1 lists a 2L tank, 24-hour timer, LED panel and no Wi-Fi/app. Its listed operating temperature is 5–35°C, while cabinet dimensions exclude required installation and operating clearances.",
+          "points": [
+            "Confirm full SKU; the separately offered PB-D-18 app-labelled version is not identical.",
+            "Tank capacity is not litres extracted per day.",
+            "Refer to the exact manufacturer manual for operating restrictions; no room, drying, energy or noise result is promised."
+          ],
+          "reference": {
+            "label": "Pro Breeze OmniDry 12L UK specification",
+            "url": "https://probreeze.com/products/omnidry-12l-quiet-dehumidifier-with-max-extraction"
           }
         }
       ],
@@ -36006,10 +36156,10 @@
       "title": "Portable Tire Inflators US: Cordless vs 12V Compressors",
       "category": "Car Accessories",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 18 US tire inflators by power source, pressure-specific airflow, cooling interval, valve fit, preset and actual hose or cable reach.",
+      "summary": "Compare 21 distinct US tire inflator models and one separately identified complete kit by documented power source, display, hose or cable dimensions and exact package contents.",
       "seoTitle": "Portable Tire Inflators US: Cordless, 12V and Auto Stop",
       "seoDescription": "Compare seven US tire inflators, including cordless, 12V and RV-specific battery-clamp options, preset controls and safe pressure checks.",
       "introduction": "A tire inflator is a maintenance tool for a serviceable tire, not a repair for a puncture or structural damage. Choose power source and supported tire size first, then gauge, hose and cooling requirements. The five candidates below are compared using manufacturer specifications, not measured speed or pressure accuracy. The pressure on your vehicle placard when tires are cold is the target, not the maximum shown on a pump or tire sidewall.",
@@ -36136,6 +36286,30 @@
           "reference": {
             "label": "NHTSA tire safety guidance",
             "url": "https://www.nhtsa.gov/vehicle-safety/tires"
+          }
+        },
+        {
+          "heading": "Analog or digital display and box contents",
+          "body": "Slime 40050 has a mechanical dial and 12 V vehicle power; Slime 40089 has an integrated rechargeable battery, power bank and digital display. VIAIR 00088 is the analog-gauge 88P package, distinct from the digital EVC88P, and its manufacturer lists a 16 ft hose and 10 ft power lead.",
+          "points": [
+            "No manufacturer display range is interpreted as a recommended pressure.",
+            "Rely on exact code and published parts, not similar family names or reach assumptions."
+          ],
+          "reference": {
+            "label": "VIAIR exact 00088 package",
+            "url": "https://viaircorp.com/products/88p-portable-compressor"
+          }
+        },
+        {
+          "heading": "Complete 18 V kit versus bare tool",
+          "body": "RYOBI PCL001K1 contains the PCL001 tool, PBP006 2 Ah battery, PCG002 US-region charger and sports needle, Presta valve adaptor and pinch valve adaptor. Existing PCL001B is a distinct bare-tool offering rather than a second inflation mechanism.",
+          "points": [
+            "Compare in-box contents separately from performance.",
+            "No pressure-selection or operational advice."
+          ],
+          "reference": {
+            "label": "RYOBI exact US PCL001K1 kit",
+            "url": "https://www.ryobitools.com/products/33287222315"
           }
         }
       ],
@@ -36337,6 +36511,50 @@
           "source": "https://www.worx.com/en-us/20v-power-share-portable-inflator-wx092l",
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.worx.com/media/wysiwyg/pdp-pages/manuals/WX092LM.pdf.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "RYOBI PCL001K1 18V ONE+ digital inflator kit",
+          "bestFor": "Complete kit distinct from existing PCL001B bare-tool",
+          "pros": ["PCL001 tool, PBP006 18V 2Ah battery, PCG002 charger (120V 60Hz) and sports needle, Presta valve adaptor and pinch valve adaptor","Declared 24-inch hose"],
+          "cons": ["Not a separate new inflator design: package only; do not transfer US charger specification to UK"],
+          "verdict": "Complete kit distinct from existing PCL001B bare-tool. Not a separate new inflator design: package only; do not transfer US charger specification to UK.",
+          "source": "https://www.ryobitools.com/products/33287222315",
+          "sourceNote": "Exact manufacturer or regional product evidence. Current US exact manufacturer direct order and box list. Regional offer: https://www.ryobitools.com/products/33287222315",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "RYOBI PCL001K1 18V ONE+ digital inflator kit US"
+        },
+        {
+          "name": "Slime 40089 cordless 3-in-1 tire inflator",
+          "bestFor": "Integrated rechargeable power bank and digital display",
+          "pros": ["Two nominal 2000mAh rechargeable lithium-ion cells; USB-C input and cable included","Power bank and LED light listed as extra functions"],
+          "cons": ["Manufacturer indicates charging block not included; verify exact package","Do not infer battery runtime or pressure accuracy"],
+          "verdict": "Integrated rechargeable power bank and digital display. Manufacturer indicates charging block not included; verify exact package.",
+          "source": "https://slime.com/products/cordless-3-in-1-inflator",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact manufacturer Buy Now and US Advance exact 40089 local order delivery choices; distinguish retailer 40089W suffix. Regional offer: https://shop.advanceautoparts.com/p/slime-cordless-3-in-1-inflator-40089/50270035-P",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Slime 40089 cordless 3-in-1 tire inflator US"
+        },
+        {
+          "name": "Slime 40050 12V analog tire inflator",
+          "bestFor": "Corded analog gauge alternative to existing 40088 digital",
+          "pros": ["Manufacturer 12V vehicle-powered model with mechanical dial and ball/raft adapters","Exact part 40050"],
+          "cons": ["Some retailer listings conflict on dial range; no range asserted here","Not the same SKU as 40050W or digital 40088"],
+          "verdict": "Corded analog gauge alternative to existing 40088 digital. Some retailer listings conflict on dial range; no range asserted here.",
+          "source": "https://slime.com/products/12v-tire-inflator",
+          "sourceNote": "Exact manufacturer or regional product evidence. US current manufacturer Buy Now, JB Tools exact offered. Maker and AutoZone show 60 PSI gauge, alternate sellers 100; numerical gauge range omitted. Regional offer: https://www.jbtools.com/slime-12v-tire-inflator-40050/ | https://www.autozone.com/p/slime-tire-pump-40050/491905",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Slime 40050 12V analog tire inflator US"
+        },
+        {
+          "name": "VIAIR EVC 88P analog portable compressor 00088",
+          "bestFor": "Analog-gauge package with manufacturer-listed physical leads",
+          "pros": ["12 V nominal, 16 ft hose, 10 ft power lead and manufacturer-listed analog gauge","Dual battery clamps and twist-on chuck in maker box configuration; separate tips kit and bag"],
+          "cons": ["Distinct from existing digital EVC88P; confirm exact current revision and maker documentation","Not a vehicle fit, pressure outcome or cable-reach guarantee"],
+          "verdict": "Analog-gauge package with manufacturer-listed physical leads. Distinct from existing digital EVC88P; confirm exact current revision and maker documentation.",
+          "source": "https://viaircorp.com/products/88p-portable-compressor",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US manufacturer Add to Cart Part 00088. No connection or operating instructions. Manufacturer current dimensions prevail over older seller descriptions. Regional offer: https://www.tirerack.com/accessories/viair-88p-compressor-kit Digital comparison exact maker https://viaircorp.com/products/evc88p-digital-portable-compressor.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "VIAIR EVC 88P analog portable compressor 00088 US"
         }
       ],
       "faqs": [
@@ -58391,9 +58609,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 35 documented standalone and integrated freezer records by chest or upright layout, under-counter or tall cabinet format, drawer and door type, capacity and declared energy label.",
+      "summary": "Compare 41 documented standalone and integrated freezer records by chest or upright layout, tabletop, under-counter or tall cabinet format, basket, drawer and door type, capacity and declared energy label.",
       "seoTitle": "Best Freezers UK | Chest, Upright & Garage Fit",
-      "seoDescription": "Compare 35 UK freezers by chest, upright, under-counter and integrated format, drawer layout, defrost type, capacity and declared annual energy label.",
+      "seoDescription": "Compare 41 UK freezer records by chest, tabletop, under-counter or tall formats, basket and drawer layouts, declared capacity and energy label.",
       "introduction": "A separate freezer can be useful for batch cooking or additional storage without replacing the refrigerator. Chest designs favour deep storage and need overhead access; upright designs use shelves or drawers, and fitted under-counter models need the correct cabinetry. Choose the exact placement and ambient specification before choosing a size. These are manufacturer-specification comparisons, not independent freezing or energy tests.",
       "buyingChecklist": [
         "Measure the body and required clearance, lid/door access, delivery route and suitable floor.",
@@ -58555,6 +58773,33 @@
           "reference": {
             "label": "IceKing exact UK product specification",
             "url": "https://www.ice-king.co.uk/product/iceking-ik90tnfwh-frost-free-under-counter-freezer-in-white/"
+          }
+        },
+        {
+          "heading": "Count the actual storage parts: basket, drawer, flap or shelf",
+          "body": "A compartment count is not necessarily a drawer count. A chest freezer basket hangs in a top-opening cabinet and is not equivalent to a drawer in an upright model.",
+          "points": [
+            "IceKing CF501EW: 500 L chest and three baskets.",
+            "IceKing RZ109EW: 60 L upright with three drawers.",
+            "Beko UFS4584W: 95 L, three compartments and one drawer listed.",
+            "Russell Hobbs RHTTFZ0E1B: 31 L tabletop with single removable wire shelf."
+          ],
+          "reference": {
+            "label": "IceKing CF501EW maker specification",
+            "url": "https://www.ice-king.co.uk/product/iceking-chest-freezer-500l-white/"
+          }
+        },
+        {
+          "heading": "Compare exact appliance type and listed defrost format",
+          "body": "The declared volume and defrost designation describe different product features. Do not infer how often an appliance will need attention, its cooling performance, costs or suitability for any location.",
+          "points": [
+            "Beko UFS4584W: manual defrost, 95 L.",
+            "Hotpoint H55Z1 112W UK: Low Frost designation, 95 L, mechanical control.",
+            "Hotpoint HPMFF 1292 W4UK: automatic defrost on supplier technical sheet, 256 L and two freezing flaps on the product page; drawer count not inferred."
+          ],
+          "reference": {
+            "label": "Hotpoint H55Z1 112W UK maker specification",
+            "url": "https://www.hotpoint.co.uk/hotpoint-h55z1-112w-uk-under-counter-larder-freezer-white-869991700270/p"
           }
         }
       ],
@@ -58943,6 +59188,72 @@
           "sourceNote": "Exact manufacturer or regional product evidence. UK maker exact material 12519380/EAN4002516779322 in stock, delivery 1–3 days; technical product sheet https://media.miele.com/downloads/n-/gb/FS_12519380_GBE_GB-en-GB.pdf.",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Miele FNUS 7040 D 74L built-under NoFrost freezer UK"
+        },
+        {
+          "name": "IceKing CF501EW 500L chest freezer",
+          "bestFor": "Large 500 L chest with three separate baskets",
+          "pros": ["500 L declared capacity","858 × 1445 × 746 mm H × W × D","Three baskets","E class label"],
+          "cons": ["Baskets are not drawers","Check the full lid opening area and maker requirements"],
+          "verdict": "Large 500 L chest with three separate baskets. Baskets are not drawers.",
+          "source": "https://www.ice-king.co.uk/product/iceking-chest-freezer-500l-white/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK DR Electrical current order listing, stock unconfirmed https://drelectrical.co.uk/product/500-litre-chest-freezer-3x-baskets-outbuilding-safe/. Earlier Electrocare prefix and backorder not used.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "IceKing CF501EW 500L chest freezer UK"
+        },
+        {
+          "name": "Russell Hobbs RHTTFZ0E1B 31L tabletop freezer",
+          "bestFor": "Tabletop front-opening format with one removable wire shelf",
+          "pros": ["31 L volume","492 × 472 × 450 mm H × W × D","Manual defrost and single removable wire shelf","Reversible door listed"],
+          "cons": ["Small compartment capacity; no fit promise for specific items","No automatic defrost stated"],
+          "verdict": "Tabletop front-opening format with one removable wire shelf. Small compartment capacity; no fit promise for specific items.",
+          "source": "https://currysprod.a.bigcontent.io/v1/static/energyfiche10260748-67388.pdf",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK retailer: https://www.currys.co.uk/products/russell-hobbs-rhttfz0e1b-mini-freezer-black-10260748.html . Manufacturer-declared Product Care Group label; exact current Currys UK approved third-party delivery listing. Shelf detail confirmed Argos https://www.argos.co.uk/product/9582835.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Russell Hobbs RHTTFZ0E1B 31L tabletop freezer UK"
+        },
+        {
+          "name": "IceKing RZ109EW 60L undercounter freezer",
+          "bestFor": "60 L narrow front-opening freezer with three drawers",
+          "pros": ["60 L volume and three drawers","Maker headline nominal dimensions 85 × 48 × 45 cm H × W × D","Static defrost type","E class on maker page"],
+          "cons": ["Some seller width figures are 47.5 cm rather than maker nominal 48 cm; confirm drawing","Static rather than automatic defrost"],
+          "verdict": "60 L narrow front-opening freezer with three drawers. Some seller width figures are 47.5 cm rather than maker nominal 48 cm; confirm drawing.",
+          "source": "https://www.ice-king.co.uk/product/iceking-rz109ew-undercounter-freezer/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK DR Electrical current order https://drelectrical.co.uk/product/50cm-undercounter-freezer/; one listed at review, stock can change. Maker nominal dimensions and label, conflicting seller width/class not assumed.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "IceKing RZ109EW 60L undercounter freezer UK"
+        },
+        {
+          "name": "Beko UFS4584W 95L undercounter freezer",
+          "bestFor": "95 L upright manual-defrost model with three compartments, not three drawers",
+          "pros": ["840 × 540 × 590 mm H × W × D","95 L capacity","Maker lists three freezer compartments, one freezer drawer and no storage basket","E label; manual defrost per product fiche"],
+          "cons": ["Only one listed drawer, distinct from compartment count","No automatic defrost"],
+          "verdict": "95 L upright manual-defrost model with three compartments, not three drawers. Only one listed drawer, distinct from compartment count.",
+          "source": "https://www.beko.co.uk/appliances/refrigerators/freezers/product/freezer-ufs4584-white",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK retailer: https://www.currys.co.uk/products/beko-ufs4584w-undercounter-freezer-white-10252809.html . Currys exact model available for delivery. Supplier energy fiche https://eprel.ec.europa.eu/fiches/refrigeratingappliances2019/Fiche_1543206_EN.pdf; UFS distinct from UFF frost-free model already on site. Maker generic Auto field conflicts with exact freezer-specific Manual field; supplier EPREL 1543206 manual and Currys manual corroborate, no automatic claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Beko UFS4584W 95L undercounter freezer UK"
+        },
+        {
+          "name": "Hotpoint H55Z1 112W UK 95L undercounter freezer",
+          "bestFor": "95 L Low Frost cabinet with two listed drawers or baskets",
+          "pros": ["95 L volume","840 × 540 × 590 mm H × W × D","Low Frost label; mechanical control","Maker lists two drawers/baskets; reversible door listed"],
+          "cons": ["Low Frost does not mean automatic defrost","Compare actual internal layout and maker drawing"],
+          "verdict": "95 L Low Frost cabinet with two listed drawers or baskets. Low Frost does not mean automatic defrost.",
+          "source": "https://www.hotpoint.co.uk/hotpoint-h55z1-112w-uk-under-counter-larder-freezer-white-869991700270/p",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK retailer: https://www.currys.co.uk/products/hotpoint-h55z1-112w-uk-undercounter-freezer-white-10279179.html . Currys exact model currently available on UK category and product pages.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Hotpoint H55Z1 112W UK 95L undercounter freezer UK"
+        },
+        {
+          "name": "Hotpoint HPMFF 1292 W4UK 256L tall freezer",
+          "bestFor": "256 L upright automatic-defrost cabinet with two maker-listed freezing flaps",
+          "pros": ["1714 × 595 × 700 mm H × W × D","256 L declared volume","Automatic defrost per supplier technical sheet; two freezing flaps per model page","E class, 240 kWh/year and 38 dB declared"],
+          "cons": ["Do not infer drawer count: supplier data sheet lists zero drawers/baskets","Maker direct temporarily out of stock; verify regional retailer current offer"],
+          "verdict": "256 L upright automatic-defrost cabinet with two maker-listed freezing flaps. Do not infer drawer count: supplier data sheet lists zero drawers/baskets.",
+          "source": "https://www.hotpoint.co.uk/hotpoint-frost-free-tall-freezer-white-869991737710/p",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Currys exact available delivery listing https://www.currys.co.uk/products/hotpoint-frost-free-hpmff-1292-w4uk-tall-freezer-white-10302430.html; manufacturer direct unavailable, contradictory Paul Davies excluded. Maker fiche https://digitalassets-cdn.thron.com/api/v1/content-delivery/shares/xoxl70/contents/do-96a7688d-aed7-4545-929a-c9f40396fa79/pdf/doc.pdf.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Hotpoint HPMFF 1292 W4UK 256L tall freezer UK"
         }
       ],
       "faqs": [
@@ -58980,9 +59291,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 18 UK 230 V UPS models by VA and watts, waveform, socket formats, rack or tower design, manufacturer runtime information and exact NAS compatibility-list examples.",
+      "summary": "Compare 24 UK 230 V UPS models by manufacturer VA and watt ratings, waveform, UK and IEC outlet formats, package contents, rack or tower layout and documented model-list examples.",
       "seoTitle": "Best UPS UK | Battery Backup, Watts & Runtime",
-      "seoDescription": "Compare UK 230V UPS models by VA/watts, UK or IEC outlets, rack versus tower format and exact Synology model-list examples. No shutdown guarantee.",
+      "seoDescription": "Compare 24 UK UPS options by VA and watt ratings, UK versus IEC sockets, waveform, tower or rack format, and exact regional package.",
       "introduction": "A UPS provides time to keep compatible equipment running briefly or shut it down safely during a power interruption. The first decision is the actual electrical load, the second is the required runtime and socket compatibility. These are manufacturer-specification comparisons, not independent runtime or safety tests; a consumer UPS is not intended as a life-safety supply.",
       "buyingChecklist": [
         "Confirm a UK 230 V model and approved plugs and connectors; never substitute a US 120 V unit or improvise adapters.",
@@ -59081,6 +59392,31 @@
           "reference": {
             "label": "QNAP UK general guidance",
             "url": "https://www.qnap.com/en-uk/reference/does-a-nas-need-a-ups-qnap-setup-guide-buying-tips"
+          }
+        },
+        {
+          "heading": "UK-format outlets versus IEC outlet banks",
+          "body": "Eaton 3S550B lists 550 VA / 330 W, three battery-backed UK sockets and three surge-only UK sockets. APC BE1050G2-UK lists 1050 VA / 600 W and eight UK sockets; six are battery-backed. CyberPower BR700ELCD-UK lists 700 VA / 420 W and six UK-format outlets.",
+          "points": [
+            "Count the battery-backed group separately from the total where explicitly documented.",
+            "The BR700ELCD global listing describes Schuko outlets; use the UK regional specification."
+          ],
+          "reference": {
+            "label": "Eaton UK 3S550B exact specification",
+            "url": "https://www.eaton.com/gb/en-gb/skuPage.3S550B.html"
+          }
+        },
+        {
+          "heading": "Equal VA ratings and different watt ratings or outlet formats",
+          "body": "APC SMT750IC is a 750 VA / 500 W tower with six IEC C13 outlets and a documented SmartSlot. Eaton 5SC750IBS is a 750 VA / 525 W tower with six IEC C13 outlets and a separately identified British input-cord package.",
+          "points": [
+            "The Eaton factory-supplied British input cord is a package distinction, not British outputs.",
+            "APC BR1600SI lists 1600 VA / 960 W and eight IEC C13 outlets; do not conflate it with other Pro models.",
+            "Declared ratings and waveform do not establish suitability for a specific device or runtime."
+          ],
+          "reference": {
+            "label": "Eaton exact 5SC750IBS UK package",
+            "url": "https://www.eaton.com/gb/en-gb/skuPage.5SC750IBS.html"
           }
         }
       ],
@@ -59282,6 +59618,72 @@
           "sourceNote": "Exact manufacturer or regional product evidence. QNAP UK general example https://www.qnap.com/en-uk/reference/does-a-nas-need-a-ups-qnap-setup-guide-buying-tips; exact UK Comms Express in stock https://www.comms-express.com/products/apc-smx1500rmi2u-smart-ups-x-1500va/",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "APC Smart-UPS X SMX1500RMI2U UK"
+        },
+        {
+          "name": "CyberPower BR700ELCD-UK UPS",
+          "bestFor": "700 VA / 420 W BRICs model with six UK sockets",
+          "pros": ["Manufacturer UK page lists 700 VA / 420 W, 230 VAC output rating ±10%.","Six UK-format outlets on regional specification; not eight Schuko outlets on global variant.","Maker lists three battery-and-surge plus three surge-only UK outlets."],
+          "cons": ["Manufacturer nominal ratings and socket count do not establish equipment compatibility, runtime or suitability.","Confirm exact regional model and current manufacturer package before ordering."],
+          "verdict": "700 VA / 420 W BRICs model with six UK sockets. Manufacturer nominal ratings and socket count do not establish equipment compatibility, runtime or suitability.",
+          "source": "https://www.cyberpower.com/uk/en/product/sku/br700elcd",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller listing in stock: https://www.comms-express.com/products/cyberpower-br700elcd-uk-700va-420w-brics-lcd-series-ups/ | UK product specification and exact UK-suffix manufacturer page https://www.cyberpower.com/eu/en/product/sku/br700elcd-uk .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "CyberPower BR700ELCD-UK UPS UK"
+        },
+        {
+          "name": "APC Back-UPS Pro BR1600SI",
+          "bestFor": "1600 VA / 960 W IEC tower with eight outlets and sine waveform",
+          "pros": ["Maker lists 230 V AC input/output and 1600 VA / 960 W rating.","Eight IEC C13 outlets, sine waveform and LCD; distinct from 1200SI and non-SI models.","Maker lists six battery-and-surge and two surge-only IEC outlets."],
+          "cons": ["Manufacturer nominal ratings and socket count do not establish equipment compatibility, runtime or suitability.","Confirm exact regional model and current manufacturer package before ordering."],
+          "verdict": "1600 VA / 960 W IEC tower with eight outlets and sine waveform. Manufacturer nominal ratings and socket count do not establish equipment compatibility, runtime or suitability.",
+          "source": "https://www.se.com/uk/en/product/BR1600SI/apc-backups-pro-1600va-960w-tower-230v-8x-iec-c13-outlets-sine-wave-avr-usb-type-a-%2B-c-ports-lcd-user-replaceable-battery/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller listing in stock: https://transparent-uk.com/product/back-ups-pro-br-1600va/ | Latest manufacturer data sheet https://download.se.com/files?p_Doc_Ref=BR1600SI_DATASHEET&p_File_Name=BR1600SI_DATASHEET_GB_en-GB.pdf&p_enDocType=Product+Data+Sheet .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "APC Back-UPS Pro BR1600SI UK"
+        },
+        {
+          "name": "APC Smart-UPS SMT750IC",
+          "bestFor": "750 VA / 500 W tower with six IEC outlets and named SmartSlot",
+          "pros": ["Maker lists nominal 230 V, 750 VA / 500 W, and six IEC C13 output sockets.","Line-interactive tower SKU; SmartConnect and SmartSlot documented, without assuming optional module included."],
+          "cons": ["Manufacturer nominal ratings and socket count do not establish equipment compatibility, runtime or suitability.","Confirm exact regional model and current manufacturer package before ordering."],
+          "verdict": "750 VA / 500 W tower with six IEC outlets and named SmartSlot. Manufacturer nominal ratings and socket count do not establish equipment compatibility, runtime or suitability.",
+          "source": "https://www.se.com/uk/en/product/SMT750IC/apc-smartups-line-interactive-750va-tower-230v-6x-iec-c13-outlets-smartconnect-port%2Bsmartslot-avr-lcd/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller listing in stock: https://www.comms-express.com/products/apc-smt750ic-smart-ups-750va-lcd-230v-with-smartconnect/ | Maker datasheet https://download.se.com/files?p_Doc_Ref=SMT750IC_DATASHEET&p_File_Name=SMT750IC_DATASHEET_GB_en-GB.pdf&p_enDocType=Product+Data+Sheet . Optional network card not included or guaranteed.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "APC Smart-UPS SMT750IC UK"
+        },
+        {
+          "name": "Eaton 5SC750IBS UPS",
+          "bestFor": "750 VA / 525 W tower package with BS input cord and IEC outlet bank",
+          "pros": ["Manufacturer lists 230 V default (220/230/240 V selectable), 750 VA / 525 W.","Six IEC C13 outputs, C14 input and BS input cord included in exact IBS package."],
+          "cons": ["Manufacturer nominal ratings and socket count do not establish equipment compatibility, runtime or suitability.","Confirm exact regional model and current manufacturer package before ordering."],
+          "verdict": "750 VA / 525 W tower package with BS input cord and IEC outlet bank. Manufacturer nominal ratings and socket count do not establish equipment compatibility, runtime or suitability.",
+          "source": "https://www.eaton.com/gb/en-gb/skuPage.5SC750IBS.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller listing in stock: https://www.vps-ups.co.uk/eaton-5sc750ibs-750va-ups.html | Exact IBS UK seller also https://www.lambda-tek.com/Eaton-5SC750IBS-sh/B45890324 ; RS listing inconsistent 8 outlets not used.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Eaton 5SC750IBS UPS UK"
+        },
+        {
+          "name": "Eaton 3S Gen2 3S550B UPS",
+          "bestFor": "550 VA / 330 W BS socket format with three battery-backed and three surge-only",
+          "pros": ["Maker lists 230 V default (220/230/240 V) and 550 VA / 330 W.","Six British-format outputs; three battery-backed and three surge-only. Exact 3S550B rather than IEC/US variants."],
+          "cons": ["Manufacturer nominal ratings and socket count do not establish equipment compatibility, runtime or suitability.","Confirm exact regional model and current manufacturer package before ordering."],
+          "verdict": "550 VA / 330 W BS socket format with three battery-backed and three surge-only. Manufacturer nominal ratings and socket count do not establish equipment compatibility, runtime or suitability.",
+          "source": "https://www.eaton.com/gb/en-gb/skuPage.3S550B.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller listing in stock: https://www.vps-ups.co.uk/eaton-3sgen2-550va-bs-sockets.html | Exact Comms Express alternative https://www.comms-express.com/products/eaton-3s550b-3s-gen2-desktop-ups/ ; manufacturer UK Gen2 not US older 3S EOL.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Eaton 3S Gen2 3S550B UPS UK"
+        },
+        {
+          "name": "APC Back-UPS BE1050G2-UK",
+          "bestFor": "1050 VA / 600 W floor/wall format with eight British BS1363A sockets",
+          "pros": ["Manufacturer lists 230 V, 1050 VA / 600 W and eight British BS1363A output sockets.","Maker lists six battery-backed and two surge-only output positions; physical USB-A and USB-C ports."],
+          "cons": ["Manufacturer nominal ratings and socket count do not establish equipment compatibility, runtime or suitability.","Confirm exact regional model and current manufacturer package before ordering."],
+          "verdict": "1050 VA / 600 W floor/wall format with eight British BS1363A sockets. Manufacturer nominal ratings and socket count do not establish equipment compatibility, runtime or suitability.",
+          "source": "https://www.se.com/uk/en/product/BE1050G2-UK/apc-backups-1050va-600w-floor-wall-mount-230v-8x-british-bs1363a-outlets-usb-type-a%2Bc-port-user-replaceable-battery/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller listing in stock: https://online.qual.co.uk/catalog/product/view/id/8263975/s/apc-back-ups-1050va-600w-floor-wall-mount-230v-8x-british-bs1363a-outlets-usb-type-a-c-port-user-replaceable-battery-apc-be1050g2-uk/category/42211/ | Exact UK Equipment HQ alternative https://www.equipment-hq.co.uk/product/apc-back-ups-1050va-600w-floor-wall-mount-230v-8x-british-bs1363a-outlets-usb-type-ac-port-user-replaceable-battery/ .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "APC Back-UPS BE1050G2-UK"
         }
       ],
       "faqs": [
@@ -95886,9 +96288,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare thirteen UK upright carpet washers and three exact replacement accessories by whole-room format, tanks, model-specific tool packages and owner-parts choices.",
+      "summary": "Compare fifteen UK upright carpet washers and eight exact replacement accessory records by whole-room format, tank volumes, model-specific tool packages and owner-parts choices.",
       "seoTitle": "Best Upright Carpet Cleaners UK: Compact and Full-Room Washers",
-      "seoDescription": "Compare 13 UK upright carpet washers and three exact replacement accessories by tank volumes, hose, supplied tools and carpet restrictions.",
+      "seoDescription": "Compare 15 UK upright carpet washers and eight exact owner accessories. Check tank volumes, tool packages, part numbers and maker carpet restrictions.",
       "introduction": "For whole-room carpet washing, compare upright extraction machines separately from portable spot cleaners and hard-floor wet/dry cleaners. A compact upright may suit smaller carpeted spaces; a larger dual-tank washer can reduce refills but adds handling weight. Carpet construction and treatment restrictions matter more than a promising stain or drying claim. Manufacturer specifications, not hands-on tests, underpin this comparison.",
       "buyingChecklist": [
         "Check carpet or rug supplier’s care label and exact appliance manual before purchase.",
@@ -95997,6 +96399,32 @@
           "reference": {
             "label": "Shark EX300UK manufacturer package and regional formula compatibility",
             "url": "https://www.sharkninja.co.uk/shark-carpetxpert-hairpro-pet-deep-carpet-cleaner-with-built-in-stainstriker/EX300UK.html"
+          }
+        },
+        {
+          "heading": "Compare SmartWash Classic and standard tool packages",
+          "body": "VAX lists two separate UK SmartWash commercial models: Classic CDCW-SWXC (1-1-143617) and standard CDCW-SWXS (1-1-142257). Both list a 2.5 m hose, but their accessory lists differ. The Classic lists a single upholstery tool, while the standard lists two hand tool types and an accessory bag. Compare the Pet-Design CDCW-SWXP separately.",
+          "points": [
+            "Classic lists 3.5 L clean and 1.9 L dirty tank capacity, 8.5 kg and 7 m cord.",
+            "Standard lists 8.6 kg, SpinScrub hand tool and a two-in-one tool. No comparative cleaning or drying result inferred.",
+            "Confirm the exact machine code and bundle contents, and check carpet and maker documentation rather than inferring material suitability."
+          ],
+          "reference": {
+            "label": "VAX Classic exact UK product and package",
+            "url": "https://www.vax.co.uk/carpet-cleaners-and-washers/carpet-cleaners-with-tools/platinum-smartwash-classic-carpet-cleaner"
+          }
+        },
+        {
+          "heading": "Choose the recovery tank, lid or removable nozzle separately",
+          "body": "The original 1-3-142415 recovery tank and 1-3-142416 lid appear as distinct purchases. Both source pages list CDCW-SWXS/SWXSRB and CDCW-SWXP/SWXPRB. The 1-3-142419 front nozzle also names those four models, but its listing explicitly makes compatibility version dependent. The individual pages do not identify the Classic CDCW-SWXC as a compatible model.",
+          "points": [
+            "Confirm the part number and package contents rather than assuming the lid is included with a tank.",
+            "Obtain version confirmation from VAX for front nozzle orders.",
+            "1-7-142103 storage bag is listed in the Pet-Design spares catalogue; 1-9-142101 Spin Scrub hand tool is listed for specific models including standard SmartWash, Pet-Design and Platinum Power Max."
+          ],
+          "reference": {
+            "label": "VAX exact recovery tank part",
+            "url": "https://www.vax.co.uk/dirty-water-tank-1-3-142415"
           }
         }
       ],
@@ -96176,6 +96604,83 @@
           "sourceNote": "Exact manufacturer or regional product evidence. Exact UK maker and package, John Lewis current Add to basket https://www.johnlewis.com/shark-ex300uk-carpetxpert-hairpro-pet-vacuum-cleaner-charcoal-fuchsia/p112561799 . Manufacturer dust-cup capacity and seller dirty tank volume differ, so omitted tank figures; product height may describe unassembled machine, omitted. Retailer cable/weight conflict omitted except maker-specific published cord length.",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Shark CarpetXpert HairPro Pet StainStriker EX300UK upright carpet cleaner UK"
+        },
+        {
+          "name": "VAX Platinum SmartWash Classic CDCW-SWXC 1-1-143617 carpet cleaner",
+          "bestFor": "Upright package with 2.5 m hose and one upholstery tool",
+          "pros": ["Separate nominal 3.5 L clean and 1.9 L dirty tank capacities","Manufacturer lists 8.5 kg and a 7 m cord","Package lists a 2.5 m hose and upholstery tool"],
+          "cons": ["Check the exact Classic SKU and its own accessory list","Do not assume standard or Pet-Design tools are supplied"],
+          "verdict": "Upright package with 2.5 m hose and one upholstery tool. Check the exact Classic SKU and its own accessory list.",
+          "source": "https://www.vax.co.uk/carpet-cleaners-and-washers/carpet-cleaners-with-tools/platinum-smartwash-classic-carpet-cleaner",
+          "sourceNote": "Exact manufacturer or regional product evidence. Current exact UK direct manufacturer product page, Buy Now or Add to basket observed. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "VAX Platinum SmartWash Classic CDCW-SWXC 1-1-143617 carpet cleaner UK"
+        },
+        {
+          "name": "VAX Platinum SmartWash CDCW-SWXS 1-1-142257 carpet cleaner",
+          "bestFor": "Standard upright package including a SpinScrub hand tool and accessory bag",
+          "pros": ["Manufacturer box list includes 2.5 m hose, SpinScrub and a separate two-in-one tool","Accessory bag included","Manufacturer lists 8.6 kg"],
+          "cons": ["Different commercial code and included tools from the Classic and Pet-Design models","No comparative cleaning, dry-time or material suitability claims"],
+          "verdict": "Standard upright package including a SpinScrub hand tool and accessory bag. Different commercial code and included tools from the Classic and Pet-Design models.",
+          "source": "https://www.vax.co.uk/vax-platinum-smartwash-carpet-cleaner",
+          "sourceNote": "Exact manufacturer or regional product evidence. Current exact UK direct manufacturer product page, Buy Now or Add to basket observed. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "VAX Platinum SmartWash CDCW-SWXS 1-1-142257 carpet cleaner UK"
+        },
+        {
+          "name": "VAX Platinum SmartWash dirty water tank 1-3-142415",
+          "bestFor": "Separate recovery tank body for the named SmartWash and Pet-Design models",
+          "pros": ["Original manufacturer part code 1-3-142415","Maker lists CDCW-SWXS, CDCW-SWXSRB, CDCW-SWXP, CDCW-SWXPRB"],
+          "cons": ["Not the separately listed tank lid 1-3-142416; confirm supplied contents","CDCW-SWXC Classic is not named on the individual part page"],
+          "verdict": "Separate recovery tank body for the named SmartWash and Pet-Design models. Not the separately listed tank lid 1-3-142416; confirm supplied contents.",
+          "source": "https://www.vax.co.uk/dirty-water-tank-1-3-142415",
+          "sourceNote": "Exact manufacturer or regional product evidence. Current exact UK direct manufacturer product page, Buy Now or Add to basket observed. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "VAX Platinum SmartWash dirty water tank 1-3-142415 UK"
+        },
+        {
+          "name": "VAX Platinum SmartWash dirty water tank lid 1-3-142416",
+          "bestFor": "Separately sold recovery tank lid",
+          "pros": ["Original manufacturer lid code 1-3-142416","Maker lists CDCW-SWXS, CDCW-SWXSRB, CDCW-SWXP, CDCW-SWXPRB"],
+          "cons": ["Separate from tank body and clean-water tank","CDCW-SWXC Classic is not named on individual part page"],
+          "verdict": "Separately sold recovery tank lid. Separate from tank body and clean-water tank.",
+          "source": "https://www.vax.co.uk/dirty-water-tank-lid-1-3-142416",
+          "sourceNote": "Exact manufacturer or regional product evidence. Current exact UK direct manufacturer product page, Buy Now or Add to basket observed. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "VAX Platinum SmartWash dirty water tank lid 1-3-142416 UK"
+        },
+        {
+          "name": "VAX Platinum SmartWash replacement front nozzle 1-3-142419",
+          "bestFor": "Version-dependent front nozzle accessory for exact existing SmartWash model",
+          "pros": ["Maker names CDCW-SWXS, CDCW-SWXSRB, CDCW-SWXP and CDCW-SWXPRB","Exact separately sold manufacturer code"],
+          "cons": ["Manufacturer says compatibility is version dependent; obtain confirmation of the exact existing part/version before purchase","Do not assume Classic or other series fit"],
+          "verdict": "Version-dependent front nozzle accessory for exact existing SmartWash model. Manufacturer says compatibility is version dependent; obtain confirmation of the exact existing part/version before purchase.",
+          "source": "https://www.vax.co.uk/vax-smartwash-front-cover-nozzle-replacement",
+          "sourceNote": "Exact manufacturer or regional product evidence. Current exact UK direct manufacturer product page, Buy Now or Add to basket observed. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "VAX Platinum SmartWash replacement front nozzle 1-3-142419 UK"
+        },
+        {
+          "name": "VAX Platinum SmartWash Pet-Design accessory bag 1-7-142103",
+          "bestFor": "Separate accessory storage bag for the named Pet-Design",
+          "pros": ["Official spares catalogue lists in CDCW-SWXP and CDCW-SWXPRB Pet-Design family","Item is separately sold with code 1-7-142103"],
+          "cons": ["A storage bag, not a machine or collection of tools","No dimensions or protective rating claimed"],
+          "verdict": "Separate accessory storage bag for the named Pet-Design. A storage bag, not a machine or collection of tools.",
+          "source": "https://www.vax.co.uk/accessory-bag-3",
+          "sourceNote": "Exact manufacturer or regional product evidence. Current exact UK direct manufacturer product page, Buy Now or Add to basket observed. Named model-family support listing: https://support.vax.co.uk/carpet-and-hard-floor-cleaners/all-carpet-cleaners/carpet-cleaners/platinum/platinum-smartwash-pet-design-series",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "VAX Platinum SmartWash Pet-Design accessory bag 1-7-142103 UK"
+        },
+        {
+          "name": "VAX Spin Scrub hand tool 1-9-142101",
+          "bestFor": "Separate named hand tool for exact compatible upright models",
+          "pros": ["Maker lists CDCW-SWXS, CDCW-SWXP, CDCW-RPXR and CDCW-PMXP among supported models","Separate original tool code 1-9-142101"],
+          "cons": ["Check full model list; Classic CDCW-SWXC not named","Not a universal tool, no cleaning outcome claimed"],
+          "verdict": "Separate named hand tool for exact compatible upright models. Check full model list; Classic CDCW-SWXC not named.",
+          "source": "https://www.vax.co.uk/spin-scrub-hand-tool",
+          "sourceNote": "Exact manufacturer or regional product evidence. Current exact UK direct manufacturer product page, Buy Now or Add to basket observed. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "VAX Spin Scrub hand tool 1-9-142101 UK"
         }
       ],
       "faqs": [
@@ -108808,9 +109313,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare ten UK and US garden shredder and wood chipper machines and two exact UK owner collection accessories by documented mechanism, power source and bag or box package.",
+      "summary": "Compare 15 UK and US garden shredder and wood chipper machines and three exact regional collection accessories by supplied collector, catalogue weight and documented package differences.",
       "seoTitle": "Garden Shredders & Electric Wood Chippers US & UK: Buying Guide",
-      "seoDescription": "Compare regional household garden shredders and wood chippers by documented drum, blade or turbine mechanism, power source, supplied collector and exact UK replacement bags.",
+      "seoDescription": "Compare regional household garden shredders and wood chippers by supplied bag or box, catalogue weight and regional model; three exact replacement collection bags.",
       "introduction": "A household garden shredder is not a leaf vacuum or a professional tree-service chipper. Choose one for the type and diameter of material permitted in its exact instructions, local power and storage requirements. These are specification-based comparisons of domestic machines, not recommendations to process oversized branches or undertake tree work. The published maximum diameter is an upper limit rather than a promise of continuous performance.",
       "buyingChecklist": [
         "Compare permitted material, stated branch diameter, weight and storage access; oversized or uncertain material needs an appropriate professional disposal option.",
@@ -108893,6 +109398,20 @@
           "reference": {
             "label": "Bosch exact optional collection bag",
             "url": "https://www.bosch-diy.com/gb/en/p/collection-bag-f016800690"
+          }
+        },
+        {
+          "heading": "Compare supplied collectors and catalogue weight",
+          "body": "A collector is a separate package choice from the machine itself. Compare the stated nominal volume and listed weight, not a predicted collection load, suitability or work output.",
+          "points": [
+            "UK Hyundai HYSH2800E and Draper 30289 both list a 45 L bag, with 9.3 kg net and 9.4 kg catalogue weight respectively. Draper 30293 instead lists a 60 L box and 27.4 kg catalogue weight.",
+            "US Earthwise GS70015 lists a 1.2 bushel bin. Sun Joe CJ603E base package has a collection bag, with volume not stated on the selected source. No automatic conversion between nominal package labels or cross-market compatibility.",
+            "The WEN 41121-053 bag is sold separately for the existing US WEN 41121; it is not the complete chipper. Other host models are not established. UK Bosch and LawnMaster bag listings remain model-specific.",
+            "Check the exact model, regional product listing and manufacturer documentation, not generalized compatibility or performance."
+          ],
+          "reference": {
+            "label": "Draper 30289 official specifications",
+            "url": "https://www.drapertools.com/product/30289/230v-garden-shredder-2500w/"
           }
         }
       ],
@@ -109035,6 +109554,78 @@
           "sourceNote": "Exact manufacturer or regional product evidence. Exact UK Cleva manufacturer direct Buy Now and UK dispatch offer; official host accessories list https://www.cleva-uk.com/collections/fd2402-01-accessories. Local offer: https://www.cleva-uk.com/products/collection-bag-impact-shredder",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "LawnMaster 181006116 collection bag for FD2402-01 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "WEN 41121-053 collection bag for 41121",
+          "bestFor": "Exact manufacturer replacement collector for existing WEN 41121",
+          "pros": ["Original WEN part 41121-053","Manufacturer names 41121 as listed host","Collection bag only"],
+          "cons": ["Not a complete machine","No other host compatibility asserted; verify exact model"],
+          "verdict": "Exact manufacturer replacement collector for existing WEN 41121. Not a complete machine.",
+          "source": "https://wenproducts.com/collections/parts/products/41121-053-collection-bag",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker live Add to cart; contiguous US store, exact part and host listed. UK/US regional offer: https://wenproducts.com/collections/parts/products/41121-053-collection-bag",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "WEN 41121-053 collection bag for 41121 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Sun Joe CJ603E electric wood chipper with collection bag",
+          "bestFor": "US complete corded package with supplied bag and wheeled stand",
+          "pros": ["Exact CJ603E base package","Separate collection bag and wheeled stand included","Manufacturer lists 39 lb net weight and 6-inch wheels"],
+          "cons": ["Bag volume not specified in selected maker listing","No comparison of sound, cutting or throughput results"],
+          "verdict": "US complete corded package with supplied bag and wheeled stand. Bag volume not specified in selected maker listing.",
+          "source": "https://shopjoe.com/products/sun-joe-cj603e-electric-silent-wood-chipper-shredder-15-amp-1-6-inch",
+          "sourceNote": "Exact manufacturer or regional product evidence. Shop Joe official US store, base CJ603E variant Add to Cart; maker support https://support.shopjoe.com/hc/en-us/articles/51120978105748-CJ603E-Electric-Wood-Chipper-Shredder. UK/US regional offer: https://shopjoe.com/products/sun-joe-cj603e-electric-silent-wood-chipper-shredder-15-amp-1-6-inch",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sun Joe CJ603E electric wood chipper with collection bag US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Earthwise GS70015 electric wood chipper with collection bin",
+          "bestFor": "US corded complete unit with 1.2 bushel nominal rigid collector",
+          "pros": ["Exact model GS70015","1.2 bushel collection bin listed","Rear wheels"],
+          "cons": ["Compare nominal collector size, not actual load weight","No cross-market electrical or part compatibility asserted"],
+          "verdict": "US corded complete unit with 1.2 bushel nominal rigid collector. Compare nominal collector size, not actual load weight.",
+          "source": "https://americanlawnmower.com/products/gs70015",
+          "sourceNote": "Exact manufacturer or regional product evidence. American Lawn Mower brand owner US maker store Add to Bag and In Stock. UK/US regional offer: https://americanlawnmower.com/products/gs70015",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Earthwise GS70015 electric wood chipper with collection bin US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Hyundai HYSH2800E electric garden shredder",
+          "bestFor": "UK complete wheeled machine with 45L bag",
+          "pros": ["45 L collection bag supplied","Manufacturer net weight 9.3 kg","Maker lists 180 mm wheels and 10 m supplied cord"],
+          "cons": ["No claims about collection mass or noise","Compare exact package contents and storage dimensions"],
+          "verdict": "UK complete wheeled machine with 45L bag. No claims about collection mass or noise.",
+          "source": "https://hyundaipowerequipment.co.uk/products/hyundai-electric-garden-shredder-2800w-230v-45l-collection-hysh2800e",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK HIS model 38155203 in stock, Add To Basket, today. Maker stock varies; no claim. UK/US regional offer: https://www.hisltd.co.uk/ProductDetail/Hyundai-HYSH2800E-Electric-Garden-Shredder-2800W-230V-45L-Collection/5185fee4ae004efd8b352043219e1fc3",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Hyundai HYSH2800E electric garden shredder UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Draper 30289 electric garden shredder",
+          "bestFor": "UK complete machine with 45L bag and 9.4 kg listed weight",
+          "pros": ["45 L collection bag listed","Manufacturer declares 9.4 kg","Wheels and pull handle; maker lists 3 m supplied cord"],
+          "cons": ["Not a rigid collector box","Manufacturer weight is a catalogue figure, not handling or stability evidence"],
+          "verdict": "UK complete machine with 45L bag and 9.4 kg listed weight. Not a rigid collector box.",
+          "source": "https://www.drapertools.com/product/30289/230v-garden-shredder-2500w/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Toolstation exact maker ID 30289/AN041 in stock for supplier delivery, Add, age check 18 applies at this retailer. UK/US regional offer: https://www.toolstation.com/draper-2500w-rapid-garden-shredder/pAN041",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Draper 30289 electric garden shredder UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Draper 30293 electric garden shredder",
+          "bestFor": "UK steel-frame wheeled package with 60L collection box",
+          "pros": ["60 L rigid collection box listed","Manufacturer declares 27.4 kg","Wheeled steel frame and 3 m supplied cord"],
+          "cons": ["Heavier catalogue figure than 30289","No comparative noise claim or load claim"],
+          "verdict": "UK steel-frame wheeled package with 60L collection box. Heavier catalogue figure than 30289.",
+          "source": "https://www.drapertools.com/product/30293/230v-quiet-garden-shredder-2800w/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Red Box Tools UK exact SKU D30293 EAN 5059482115271 in stock and Add; retailer shipping weight field 29.2 kg differs from maker machine weight, use 27.4 kg as declared. UK/US regional offer: https://www.redboxtools.com/product/draper-30293-230v-quiet-garden-shredder-2800w/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Draper 30293 electric garden shredder UK",
           "marketOnly": "uk"
         }
       ],
