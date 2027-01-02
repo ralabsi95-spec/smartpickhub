@@ -83,3 +83,14 @@ test('new cable and stationery guides are discoverable without swallowing adjace
   ['Ethernet cable tester','ethernet-cable-testers-us-uk'],
  ])assert.equal(order(q)[0],slug,q);
 });
+
+test('new specific accessories remain discoverable apart from adjacent guides',()=>{
+ for(const [q,slug] of [
+  ['USB Bluetooth computer adapter','usb-bluetooth-computer-adapters-us-uk'],
+  ['optical audio cable','optical-audio-cables-us-uk'],
+  ['bookends','desk-shelf-bookends-us-uk'],
+  ['eyeglass storage case','eyeglass-storage-cases-us-uk'],
+  ['plant pot saucer','plant-pot-saucers-drip-trays-us-uk'],
+  ['desktop cable identification labels','desktop-cable-identification-labels-us-uk'],
+ ])assert.equal(order(q)[0],slug,q);
+});
