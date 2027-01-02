@@ -447,6 +447,19 @@ for (const file of htmlFiles) {
           }
         }
 
+        // A scoped hold can affect the sole stored market (e.g. Opal XPIO13SWSS).
+        // In that case neither purchase-button placement may link to Amazon,
+        // but the local-market alternatives anchor must remain (checked below).
+        if (regionalHolds.length && !usIdentifier && !ukIdentifier) {
+          const cardLinks = [...productSection.matchAll(/<a\b[^>]*>/gi)].map(match => {
+            try { return new URL(attr(match[0],'href').replace(/&amp;/g,'&').replace(/&#38;/g,'&')); }
+            catch { return null; }
+          });
+          if (cardLinks.some(url => url && ['www.amazon.com','www.amazon.co.uk','amazon.com','amazon.co.uk'].includes(url.hostname))) {
+            routeErrors.push('region-held sole-market card must expose no Amazon link: ' + product.name);
+          }
+        }
+
         for (const market of ['us','uk']) {
           const other = market === 'us' ? 'uk' : 'us';
           if (!eligibleMarketplaceIdentifier(product,market) && (eligibleMarketplaceIdentifier(product,other) || regionalHolds.some(hold => hold.market === market))) {

@@ -1,6 +1,21 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  'electric-countertop-griddles-us-uk': [
+    {model:'Presto 22-inch Electric Griddle 07061', decision:'US wide open plate with removable handles', detail:'The maker documents a nominal 22 × 11.5-inch cooking surface and slide-out tray; check complete footprint and exact storage arrangement.'},
+    {model:'Princess Table Chef Compact Black 103010 (01.103010.02.001)', decision:'Compact UK plate with detachable cleaning parts', detail:'The exact UK item lists a 33 × 25 cm plate and removable plate/tray dishwasher approval; never wash electrical components.'},
+    {model:'Duronic Teppanyaki Grill GP25', decision:'UK larger plate with separate warming tray', detail:'The manual distinguishes 47 × 26 cm cooking surface from 57 × 29 × 7.5 cm outside. The warming tray is not a second cooking zone.'}
+  ],
+  'electric-spice-nut-grinders-us-uk': [
+    {model:'Cuisinart SG21U (UK)', decision:'UK two matching removable bowls', detail:'The exact maker lists stainless bowls and storage lids; ingredient-specific batch limits matter. Do not infer general wet approval.'},
+    {model:'Quest 34170 (UK)', decision:'UK expressly documented wet/dry container choices', detail:'The named wet/dry product is documented with separate containers; follow exact ingredient and fill restrictions.'},
+    {model:'Hamilton Beach 80410G (US)', decision:'US dry spice and seed workflow', detail:'Maker lists dry flax and chia among ingredient examples and removable dishwasher-safe stainless bowl; no grind result claimed.'}
+  ],
+  'bread-dough-proofers-starter-warmers-us-uk': [
+    {model:'Brod & Taylor Folding Proofer FP-105 US / FP-205 UK', decision:'Warm dough in a folding chamber', detail:'Measure your bowl or pan against the documented rack dimensions. Choose exact US FP-105 or UK FP-205; it warms but does not actively cool.'},
+    {model:'Brod & Taylor Sourdough Home', decision:'A small starter jar with adjustable warming and cooling', detail:'The manufacturer lists 5–50°C settings and a compact interior; check jar dimensions. It is not a full dough chamber.'},
+    {model:'Sourhouse DoughBed', decision:'Mix and warm dough in a supplied glass bowl', detail:'The named set includes a USB warming mat and cork lid. Check batch size, counter footprint and local USB adapter; no guaranteed proof time.'}
+  ],
   'home-weather-stations-us-uk': [
     {model:'Ecowitt WS2910', decision:'US local display for the basic outdoor array', detail:'The documented US 915 MHz package pairs a 6.8-inch console with the WS69 array; select the exact local radio frequency.'},
     {model:'Ecowitt GW1201', decision:'UK gateway without an indoor screen', detail:'The UK 868 MHz GW1200 and WS69 package uses a gateway rather than a local display; verify current app, network and power requirements.'},
