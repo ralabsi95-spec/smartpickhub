@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 5238,
+    "productCount": 5256,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -22774,12 +22774,12 @@
       "title": "Indoor Hygrometers: UK and US Humidity Monitor Buying Guide",
       "category": "Home Comfort",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare simple room gauges, Bluetooth data loggers, and hub-connected temperature and humidity sensors by display, history, alerts, power and regional compatibility.",
+      "summary": "Compare 10 indoor humidity display/sensor models and one exact compatible gateway by local display, on-device storage, Bluetooth, named power and separate hub requirements.",
       "seoTitle": "Indoor Hygrometers UK & US: Displays, History and Alerts",
-      "seoDescription": "Choose a digital humidity meter for damp or dry rooms. Compare five indoor monitors for display, min/max, Bluetooth logging, CSV export and hub alerts.",
+      "seoDescription": "Compare UK/US indoor humidity monitors by local display, high/low alarms, Bluetooth history, local recording, power and exact compatible network gateway.",
       "introduction": "A humidity meter measures relative humidity and temperature; it does not add or remove water or diagnose mould. For a single room, a simple display with daily high/low readings can be enough. Choose a Bluetooth logger to review trends nearby, or a compatible hub-connected sensor if you need app alerts while away. This guide compares local UK and US purchase paths and model limitations from manufacturer documentation; no independent calibration tests were performed.",
       "buyingChecklist": [
         "Choose the measurement workflow before the connectivity. Local display and min/max memory can work without a phone; Bluetooth logging generally means your phone must be within range to sync; remote notifications generally need a connected and compatible hub.",
@@ -22878,6 +22878,114 @@
           "verdict": "Select T310 for an extra room if you already have a compatible hub and do not need to read the device itself. Use T315 or a local gauge where a visible number is more useful or hub availability is uncertain.",
           "source": "https://www.tp-link.com/uk/smart-home/smart-sensor/tapo-t310/v1.20/",
           "sourceNote": "TP-Link exact UK T310 source specifies ±3% RH, CR2450 and 868 MHz EU versus 922 MHz US variants; US: https://www.tp-link.com/us/smart-home/smart-sensor/tapo-t310/ . Official export support https://www.tp-link.com/us/support/faq/4048/ and connectivity caveats https://www.tp-link.com/us/support/faq/3450/ . No verified backup alert if Internet unavailable."
+        },
+        {
+          "name": "SwitchBot Meter Pro temperature and humidity display",
+          "bestFor": "Named local display, threshold and Bluetooth data options",
+          "pros": [
+            "92 × 79 × 25mm maker dimensions; two replaceable AA cells, local display",
+            "Maker lists 68 days local storage, Bluetooth and buzzer/display threshold alarm"
+          ],
+          "cons": [
+            "Remote viewing/alerts require compatible powered hub and internet; local storage not guaranteed remote backup",
+            "Not Meter Plus or Meter Pro CO2; no lab accuracy or health claim"
+          ],
+          "verdict": "Choose this exact Meter Pro if on-device information and Bluetooth history suit your room; decide separately whether an actual compatible hub is needed.",
+          "source": "https://us.switch-bot.com/products/switchbot-meter-pro",
+          "sourceNote": "Exact UK https://uk.switch-bot.com/products/switchbot-meter-pro; local maker storage, feature and power guidance; no paid app feature promotion.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "us_identifier": "SwitchBot Meter Pro temperature humidity display US",
+          "uk_identifier": "SwitchBot Meter Pro temperature humidity display UK"
+        },
+        {
+          "name": "AcuRite 01080M indoor humidity monitor with alarms (US)",
+          "bestFor": "US local display plus configurable high/low humidity alarm",
+          "pros": [
+            "Maker local display; programmable high/low humidity alarm and previous 24h/all-time high/low",
+            "H4 × W3.75 × D1.25in; 2 AAA alkaline not included"
+          ],
+          "cons": [
+            "No offsite app or weather use implied",
+            "No independent calibration or accuracy guarantee; check actual placement and battery"
+          ],
+          "verdict": "Compare this local-alarm model if you want a nearby threshold notification without assuming network or remote alert functionality.",
+          "source": "https://www.acurite.com/products/pro-accuracy-indoor-temperature-and-humidity-monitor-with-alarms",
+          "sourceNote": "Exact US 01080M manufacturer product specifications; no lab accuracy claim.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "us_identifier": "AcuRite 01080M humidity monitor alarm US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "AcuRite 00325A3 indoor digital thermometer hygrometer (US)",
+          "bestFor": "Simple US daily high/low local display",
+          "pros": [
+            "Manufacturer daily high/low readings and °F/°C display; H3 × W2.5 × D1.3in",
+            "Exact 00325/26/27 manual names one AA battery"
+          ],
+          "cons": [
+            "No specified app, remote storage or external gateway on this model",
+            "No independent calibration, mould or comfort guarantee"
+          ],
+          "verdict": "Choose if your intended task is to glance at room humidity and recent high/low readings locally rather than log remotely.",
+          "source": "https://www.acurite.com/products/indoor-digital-thermometer-hygrometer-with-temperature-and-humidity-gauge",
+          "sourceNote": "Exact US maker and model family manual https://support.acurite.com/hc/en-us/article_attachments/30091972944155#page=1.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "us_identifier": "AcuRite 00325A3 indoor thermometer hygrometer US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "SensorPush HT1 wireless Bluetooth temperature humidity sensor",
+          "bestFor": "Displayless BLE sensor with named onboard storage",
+          "pros": [
+            "Maker 40 × 40 × 16.5mm, CR2477 cell; no local display",
+            "Approximately 20 days onboard at default one-minute logging, sync on return to Bluetooth range per maker"
+          ],
+          "cons": [
+            "Remote viewing requires compatible gateway/internet; stored readings overwrite per maker limits",
+            "Do not treat coin-cell sensor as a medical, water/weather or independent calibrated instrument"
+          ],
+          "verdict": "Choose HT1 if displayless nearby history is sufficient, and compare onboard retention with actual planned sync interval; no offsite alert guarantee.",
+          "source": "https://www.sensorpush.com/products/p/ht1",
+          "sourceNote": "Maker exact retention https://support.sensorpush.com/hc/en-us/articles/360051554154-How-many-days-of-readings-can-the-sensor-store-And-what-happens-after-that, interval https://support.sensorpush.com/hc/en-us/articles/4404767876759-How-often-do-SensorPush-sensors-record-data, regional purchasing channels https://support.sensorpush.com/hc/en-us/articles/44875373993239-Where-can-I-buy-SensorPush-products-and-what-if-something-is-out-of-stock; no stock assurance.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "us_identifier": "SensorPush HT1 wireless humidity sensor US",
+          "uk_identifier": "SensorPush HT1 wireless humidity sensor UK"
+        },
+        {
+          "name": "SensorPush HT.w wireless Bluetooth temperature humidity sensor",
+          "bestFor": "Displayless BLE with larger stated local retention",
+          "pros": [
+            "Maker same basic 40 × 40 × 16.5mm, CR2477, named sealed membrane model",
+            "Approximately 45 days onboard at default one-minute logging; older records overwritten when full"
+          ],
+          "cons": [
+            "Sealed membrane does not prove suitability for every wet or outdoor placement",
+            "Remote viewing depends on gateway/internet; no lab accuracy or alert-backup guarantee"
+          ],
+          "verdict": "Compare HT.w when the maker’s longer stated local logging window suits your observation routine; check exact sensor limits and expected sync interval, not a guarantee of permanent storage.",
+          "source": "https://www.sensorpush.com/products/p/ht-w",
+          "sourceNote": "Exact maker retention https://support.sensorpush.com/hc/en-us/articles/360051554154-How-many-days-of-readings-can-the-sensor-store-And-what-happens-after-that, interval https://support.sensorpush.com/hc/en-us/articles/4404767876759-How-often-do-SensorPush-sensors-record-data, regional purchasing channels https://support.sensorpush.com/hc/en-us/articles/44875373993239-Where-can-I-buy-SensorPush-products-and-what-if-something-is-out-of-stock.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "us_identifier": "SensorPush HT.w wireless humidity sensor US",
+          "uk_identifier": "SensorPush HT.w wireless humidity sensor UK"
+        },
+        {
+          "name": "SensorPush G2 WiFi Gateway (US)",
+          "bestFor": "Separate network gateway for named compatible sensors",
+          "pros": [
+            "Maker names HT1, HT.w and HTP.xw compatible sensors within Bluetooth range",
+            "USB-C supplied adapter, 2.4GHz WiFi and internet; separate G2 from earlier G1"
+          ],
+          "cons": [
+            "Gateway is not a humidity sensor/display by itself; no Ethernet claim",
+            "No immediate offsite alert, data backup or offline/internet guarantee; exact UK current G2 package unconfirmed"
+          ],
+          "verdict": "Choose a separate G2 only if your documented compatible sensors require network access and your actual power/WiFi setup supports it; no guarantee of alarm delivery.",
+          "source": "https://www.sensorpush.com/products/p/g2-wifi-gateway",
+          "sourceNote": "Exact US maker G2 regional channel. Manufacturer explains G1→G2 https://support.sensorpush.com/hc/en-us/articles/44875373955735-The-G2-WiFi-Gateway-is-replacing-the-G1-Will-my-G1-keep-working; no unsupported amperage.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "us_identifier": "SensorPush G2 WiFi Gateway US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -22896,6 +23004,22 @@
         {
           "question": "Can one smart hub pair UK and US Tapo temperature sensors?",
           "answer": "Not necessarily. TP-Link lists regional Sub-1G bands, including EU/UK 868 MHz and US 922 MHz versions. Match the exact regional sensor and compatible hub. Bluetooth and cloud services also have range and connectivity limits; do not buy a meter as an emergency or guaranteed backup alarm."
+        }
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Local display, Bluetooth history or separate network gateway?",
+          "body": "AcuRite 00325A3 and 01080M show readings locally; 01080M adds named local threshold alarms. SwitchBot Meter Pro combines display with Bluetooth and maker-described local storage. SensorPush HT1 and HT.w are displayless BLE sensors; maker states about 20 and 45 days onboard respectively at the default one-minute interval, with older records overwritten when full. G2 is a separate compatible powered network gateway, not a sensor. Local recording is not proof of reliable offsite alerts without internet.",
+          "points": [
+            "Choose the actual need: immediate display, nearby history, or supported remote access with a compatible powered hub.",
+            "Compare stated local storage window and sync routine, not a permanent archive guarantee.",
+            "Keep coin cells away from children and follow maker battery guidance; readings do not diagnose mould or health risks."
+          ],
+          "reference": {
+            "label": "SensorPush maker onboard storage and overwrite limits",
+            "url": "https://support.sensorpush.com/hc/en-us/articles/360051554154-How-many-days-of-readings-can-the-sensor-store-And-what-happens-after-that"
+          }
         }
       ]
     },
@@ -72877,10 +73001,10 @@
       "title": "Stud Finders and Wall Scanners US: Edge, Width and Material Indicators",
       "category": "DIY & Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare US edge, full-width and material indicators while respecting detection limitations.",
+      "summary": "Compare six US stud finder and wall scanner models and one named carry case by display, material modes and conditional detection limits; no safety assurance.",
       "seoTitle": "Stud Finders and Wall Scanners US: Edge, Width and Material Indicators",
       "seoDescription": "Compare US edge, full-width and material indicators while respecting detection limitations.",
       "introduction": "Stud-finder displays differ: some indicate edges, others the approximate width of a detected object, while some scanners indicate material types. None guarantees a detected object is safe to drill into or that concealed services are absent.",
@@ -72917,6 +73041,19 @@
           "reference": {
             "label": "Bosch US GMS120-27",
             "url": "https://www.boschtools.com/us/en/products/gms120-27-0601081710"
+          }
+        },
+        {
+          "heading": "Detector display width versus radar mode and exact carry case",
+          "body": "Bosch US D-TECT120 documents selectable material modes with conditional depth limits; Franklin M210 indicates across a multi-sensor display. Franklin’s named 9-sensor case is a separate accessory, explicitly for M150/M155/X990/X995/M90, not M210. Compare actual wall material, exact detector mode and documentation, not an assurance about concealed services.",
+          "points": [
+            "Manufacturer conditional limits are not reliable predictions for every wall or depth.",
+            "No tool here proves electrical isolation, absence of gas/water/electrical services, or safe drilling clearance. Consult qualified tradesperson if uncertain.",
+            "Match exact detector body to storage accessory; no performance improvement claim."
+          ],
+          "reference": {
+            "label": "Bosch US D-TECT120 exact manual",
+            "url": "https://ocsmedia.boschtools.com/binary/manualsmedia/o143677v2_DTECT120_2610039435_0515.pdf#page=7"
           }
         }
       ],
@@ -72988,6 +73125,57 @@
           "source": "https://www.boschtools.com/us/en/products/gms120-27-0601081710",
           "sourceNote": "Exact manufacturer regional specification; conditional stated limits, not independently measured performance.",
           "availabilityNote": "Amazon US exact-model search, not a verified listing. Check exact version, seller, safety notices and availability."
+        },
+        {
+          "name": "Bosch D-TECT120 0601081311 radar wall scanner (US)",
+          "bestFor": "US radar scanner with named material modes and conditional depth",
+          "pros": [
+            "Maker US package four AA and hard case; drywall/universal/concrete modes",
+            "Manual concrete mode metal max120mm (100mm typical); drywall mode max60mm, conditional"
+          ],
+          "cons": [
+            "Material, depth and conditions alter results; not all hidden objects or wiring detectable",
+            "Never infer electrical isolation or absence of pipes; obtain qualified assessment if uncertain"
+          ],
+          "verdict": "Choose the exact detector if material-mode information is needed, not as a guarantee of safe drilling, object depth or concealed service absence.",
+          "source": "https://www.boschtools.com/us/en/products/d-tect120-0601081311",
+          "sourceNote": "Exact US regional model and manufacturer manual https://ocsmedia.boschtools.com/binary/manualsmedia/o143677v2_DTECT120_2610039435_0515.pdf#page=7. Conditional modes only.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "us_identifier": "Bosch D-TECT120 0601081311 radar wall scanner US"
+        },
+        {
+          "name": "Franklin Sensors ProSensor M210 stud finder (US)",
+          "bestFor": "US full-width indication with multiple sensors",
+          "pros": [
+            "Maker 13 physical sensors, 21-LED display and centre indicator",
+            "Bubble level and possible live-wire warning as documented"
+          ],
+          "cons": [
+            "Indicator is conditional and does not locate all wiring or prove electrical isolation",
+            "Do not infer material or drilling clearance from LED indication alone"
+          ],
+          "verdict": "Compare model display and supported sensor arrangement if full-width indication is useful; verify materials and seek qualified assessment if service routes are uncertain.",
+          "source": "https://franklinsensors.com/prosensor-m210-stud-finder/",
+          "sourceNote": "Exact manufacturer M210 product source.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "us_identifier": "Franklin Sensors ProSensor M210 stud finder US"
+        },
+        {
+          "name": "Franklin Sensors 9-sensor case for M150/M155/X990/X995/M90 (US)",
+          "bestFor": "Named storage case for listed detector models",
+          "pros": [
+            "Maker exact named compatible 9-sensor cases including M150/M155/X990/X995/M90",
+            "Separate storage case, no stud finder included"
+          ],
+          "cons": [
+            "Not claimed to fit M210 or other body sizes",
+            "No protection, shock or electrical safety guarantee"
+          ],
+          "verdict": "Select this case only for the exact listed detector; measure what is to be stored and do not infer detector performance from the case.",
+          "source": "https://franklinsensors.com/9-sensor-case/",
+          "sourceNote": "Exact maker named 9-sensor storage case; no guessed SKU/model.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "us_identifier": "Franklin Sensors M150 M155 X990 X995 M90 stud finder case US"
         }
       ],
       "faqs": [
@@ -73006,10 +73194,10 @@
       "title": "Wall Scanners UK: Metal Detectors and Stud Finders",
       "category": "DIY & Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare UK detectors by wall material, conditional depth and presentation.",
+      "summary": "Compare six UK wall scanner models and one exact compatible battery accessory by material modes, conditional depth, presentation and package; no safe drilling guarantee.",
       "seoTitle": "Wall Scanners UK: Metal Detectors and Stud Finders",
       "seoDescription": "Compare UK detectors by wall material, conditional depth and presentation.",
       "introduction": "Solid masonry, plasterboard and layered finishes behave differently. A detector with a metal mode may not offer wood detection, and a live-wire mode cannot prove electrical isolation. This is purchase guidance only.",
@@ -73046,6 +73234,19 @@
           "reference": {
             "label": "Bosch GMS UK detection limitations",
             "url": "https://www.bosch-professional.com/gb/en/detector-gms-120-27/"
+          }
+        },
+        {
+          "heading": "Conditional concrete depth and exact power accessory",
+          "body": "Bosch D-TECT200 C has documented material-specific conditional depths and views; Zircon A200 lists separate standard/deep stud and dedicated metal mode conditions. Bosch BA 1608M00C43 is an optional compatible GMS120-27 pack and not assumed to fit other models. None of these figures proves a service-free wall; use appropriate qualified support for any uncertainty.",
+          "points": [
+            "Check material conditions, exact manufacturer mode, package and instructions before selecting.",
+            "Live-wire indication is not an isolation check; no safe drilling claim.",
+            "No power accessory increases sensing depth, and no generic battery interchange or charging-in-use assumption."
+          ],
+          "reference": {
+            "label": "Bosch D-TECT200 C exact UK package and model specs",
+            "url": "https://www.bosch-professional.com/gb/en/products/wallscanner-d-tect-200-c-0601081608"
           }
         }
       ],
@@ -73117,6 +73318,57 @@
           "source": "https://gb.zircon.com/tools/studsensor-hd55/",
           "sourceNote": "Exact manufacturer regional specification; conditional stated limits, not independently measured performance.",
           "availabilityNote": "Amazon UK exact-model search, not a verified listing. Check exact version, seller, safety notices and availability."
+        },
+        {
+          "name": "Bosch D-TECT 200 C 0601081608 radar wall scanner (UK)",
+          "bestFor": "UK exact package with multiple views and material modes",
+          "pros": [
+            "Maker conditional dry concrete max200mm, early-age concrete60mm, other supported walls80mm and wooden substructure38mm",
+            "Four display views and screenshot export; exact 1608 package L-BOXX136, hand strap and USB-C"
+          ],
+          "cons": [
+            "12V or compatible separate AA adapter per model; battery/charger not listed in this exact package, verify seller bundle",
+            "Conditional maximum only; never proves absence of services or safe drilling/electrical isolation"
+          ],
+          "verdict": "Compare the documented views, package and actual material modes if you need reporting; depth figures are not assurances and qualified assessment is necessary when hidden services are uncertain.",
+          "source": "https://www.bosch-professional.com/gb/en/products/wallscanner-d-tect-200-c-0601081608",
+          "sourceNote": "Exact Bosch UK 0601081608 bundle and technical table; not generic alternate package.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "uk_identifier": "Bosch D-TECT 200 C 0601081608 wall scanner UK"
+        },
+        {
+          "name": "Zircon MultiScanner A200 wall scanner (UK)",
+          "bestFor": "UK named stud and metal modes",
+          "pros": [
+            "Maker centre/edge wood or metal stud indication conditional max19mm/38mm standard/deep",
+            "Dedicated metal mode conditional ferrous75mm and nonferrous38mm"
+          ],
+          "cons": [
+            "Depth depends on materials/conditions; no universal detection or exact clearance",
+            "Live-wire indication cannot establish electrical isolation or absence of services"
+          ],
+          "verdict": "Compare the exact A200 listed modes with the wall materials encountered; its indication is only one piece of information, never evidence that drilling is safe.",
+          "source": "https://gb.zircon.com/tools/multiscanner-a200/",
+          "sourceNote": "Exact UK maker MultiScanner A200 modes and limitations.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "uk_identifier": "Zircon MultiScanner A200 wall scanner UK"
+        },
+        {
+          "name": "Bosch BA 3.7V 1.0Ah A 1608M00C43 rechargeable pack (UK)",
+          "bestFor": "Exact optional GMS 120-27 compatible manufacturer power accessory",
+          "pros": [
+            "Maker explicitly names GMS120-27 compatibility, 3.7V 1Ah rechargeable pack with USB-C",
+            "Separate compatible accessory, not detector"
+          ],
+          "cons": [
+            "Check exact scanner and part compatibility/manual; no charging-in-use or runtime guarantee",
+            "Does not improve detection depth or electrical safety"
+          ],
+          "verdict": "Order only if your exact GMS120-27 maker compatibility list names this battery; follow the exact manufacturer charging guidance without modifying equipment.",
+          "source": "https://www.bosch-professional.com/gb/en/products/ba-3-7v-1-0ah-a-1608M00C43",
+          "sourceNote": "Exact UK Bosch maker accessory and compatible model; no other detector generation claim.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "uk_identifier": "Bosch BA 3.7V 1.0Ah A 1608M00C43 GMS 120-27 battery UK"
         }
       ],
       "faqs": [
@@ -78331,12 +78583,12 @@
       "title": "Solar Garden Lights US: Pathway, Patio and Motion Lighting",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five solar garden lighting options by intended location, output, panel placement and conditional runtime.",
+      "summary": "Compare six US solar garden light models and two exact compatible accessories by intended location, panel format, actual controls and conditional outdoor guidance.",
       "seoTitle": "Solar Garden Lights US: Pathway, Patio and Motion Lighting",
-      "seoDescription": "Compare five solar garden lighting options by intended location, output, panel placement and conditional runtime.",
+      "seoDescription": "Compare US solar garden pathway lights, spotlights, lantern and motion options by panel configuration, controls and exact compatible parts.",
       "introduction": "An exterior solar light can add ambient light without a nearby mains socket. Path accents and decorative strings serve a different purpose from motion flood lights. In US climates, seasonal daylight and shade vary considerably; do not rely on them as the only means of safe access or security.",
       "buyingChecklist": [
         "Choose between ambient path/post/string lights and directional motion lighting.",
@@ -78371,6 +78623,19 @@
           "reference": {
             "label": "Feit directional solar floodlight",
             "url": "https://www.feit.com/products/6-in-daylight-5000k-white-solar-single-head-motion-security-floodlight-s6-500-850-sol-wh"
+          }
+        },
+        {
+          "heading": "Tethered spotlight or exact compatible replacement module",
+          "body": "Feit SPOT/PANEL/SYNC/RP lists a separate panel and spotlight with supplied cord and named stakes. Brightech SLR-PNL-1W is a named complete replacement solar panel for selected standard 1W Ambience Pro models, not a wiring or battery conversion kit. Feit SYNC/REMOTE is a separately named outdoor OneSync controller, not a lamp. Use only maker-approved placement and exact model compatibility.",
+          "points": [
+            "Distinguish a directional spotlight from a decorative lantern or pathway light.",
+            "Check supplied component, cord and existing model compatibility; no splicing, battery alteration or electrical repair guidance.",
+            "Do not rely on solar lighting for necessary safe access or security; no actual runtime or light-output guarantee."
+          ],
+          "reference": {
+            "label": "Feit exact US two-piece OneSync spotlight",
+            "url": "https://www.feit.com/products/8-in-onesync-landscape-high-output-led-solar-spotlight-spot-panel-sync-rp"
           }
         }
       ],
@@ -78459,6 +78724,57 @@
           "us_identifier": "Brightech Ambience Pro Solar Non Hanging 1W 27 ft String Lights",
           "sourceNote": "Exact manufacturer product documentation, output/runtime conditional rather than tested.",
           "availabilityNote": "Amazon US exact-model search, not a verified direct listing. Confirm regional model and seller, safety notices, power/charging and availability."
+        },
+        {
+          "name": "Feit OneSync SPOT/PANEL/SYNC/RP solar spotlight (US)",
+          "bestFor": "US tethered spotlight with supplied separate panel",
+          "pros": [
+            "Maker separate solar panel and two ground stakes, supplied 10ft cord",
+            "Five named white shades and eight colours; maker wet-location rating, embedded battery"
+          ],
+          "cons": [
+            "No owner-replaceable battery assumption, weather guarantee or electrical modification",
+            "Actual runtime, output and location depend on conditions; not relied on for security or safe access"
+          ],
+          "verdict": "Compare this named tethered solar spotlight if a separate panel and specified supplied cord can fit the permitted placements; no brightness or runtime guarantee.",
+          "source": "https://www.feit.com/products/8-in-onesync-landscape-high-output-led-solar-spotlight-spot-panel-sync-rp",
+          "sourceNote": "Exact Feit US maker model; wet rating is maker claim and not an IP inference.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "us_identifier": "Feit OneSync SPOT PANEL SYNC RP tethered solar spotlight US"
+        },
+        {
+          "name": "Brightech SLR-PNL-1W Ambience Pro replacement solar panel (US)",
+          "bestFor": "Exact compatible factory connector complete replacement module",
+          "pros": [
+            "Maker names standard 1W Ambience Pro hanging/non-hanging compatibility and two-pin factory connector",
+            "Complete module with built-in battery and dusk switch, approx5.5 ×3.5in"
+          ],
+          "cons": [
+            "Not intended for 2W, remote variants or unrelated brands; no bulbs/clip/stake included",
+            "No wiring alteration, cell replacement, output or waterproof claim"
+          ],
+          "verdict": "Choose the exact maker replacement module only for named standard 1W Ambience Pro; verify connector and model, and never assume interchange across versions.",
+          "source": "https://brightech.com/products/ambience-pro-replacement-solar-panel",
+          "sourceNote": "Exact manufacturer named SLR-PNL-1W part and fit list.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "us_identifier": "Brightech SLR PNL 1W Ambience Pro replacement solar panel US"
+        },
+        {
+          "name": "Feit OneSync SYNC/REMOTE outdoor landscape remote (US)",
+          "bestFor": "Named compatible outdoor OneSync controller accessory",
+          "pros": [
+            "Maker six named groups/timer control, two AAA included and magnetic backplate",
+            "Separate controller for named outdoor OneSync family, not a lamp"
+          ],
+          "cons": [
+            "Do not infer support for indoor undercabinet or other product lines",
+            "No range, coverage, runtime or security guarantee"
+          ],
+          "verdict": "Select only if your existing outdoor OneSync model is explicitly compatible with the named remote; check group/support guidance in the exact maker listing.",
+          "source": "https://www.feit.com/products/onesync-landscape-handheld-remote-control-sync-remote",
+          "sourceNote": "Exact US maker named remote SKU; no universal controls claim.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "us_identifier": "Feit OneSync SYNC REMOTE outdoor landscape remote US"
         }
       ],
       "faqs": [
@@ -78481,12 +78797,12 @@
       "title": "Solar Garden Lights UK: Path Lights, Fence Posts and USB Charging",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five solar garden lighting options by intended location, output, panel placement and conditional runtime.",
+      "summary": "Compare eight UK solar garden light models by directional, post, pathway or ambient mounting/controls, maker rating and seasonal charge limitations.",
       "seoTitle": "Solar Garden Lights UK: Path Lights, Fence Posts and USB Charging",
-      "seoDescription": "Compare five solar garden lighting options by intended location, output, panel placement and conditional runtime.",
+      "seoDescription": "Compare UK solar garden lights by pathway, directional spotlight, wall/pillar and lantern options, actual controls and conditional solar charge.",
       "introduction": "Shorter UK winter days, shade and repeated motion activations can reduce solar charge. Compare separate panels or supplemental charging, physical fit and output before choosing. Path and fence accents, festoons and directional motion lights serve different purposes.",
       "buyingChecklist": [
         "Choose between ambient path/post/string lights and directional motion lighting.",
@@ -78521,6 +78837,19 @@
           "reference": {
             "label": "Shield Twin panel and motion documentation",
             "url": "https://www.thesolarcentre.co.uk/products/ShieldTwinSolarPIRLight-810-78.html"
+          }
+        },
+        {
+          "heading": "Spotlight, wall/pillar or ambient lantern as different purchase choices",
+          "body": "The UK Sunlit SC2338 is a named ground-stake spotlight, Guildford SC2224 has three maker-listed mounting choices and the Grosvenor SC2350 is a decorative hanging or hard-surface lantern. Their rating, footprint and controls differ, not a performance ranking. Actual sunlight and conditions vary across UK seasons.",
+          "points": [
+            "Check exact product’s allowed mounting and panel position in manufacturer guidance; no wiring modification.",
+            "Distinguish directional accent, post/wall ambient and hanging decorative choices.",
+            "Maker ratings do not guarantee weatherproofing, safe access, security or runtime."
+          ],
+          "reference": {
+            "label": "Solar Centre exact UK Sunlit spotlight",
+            "url": "https://www.thesolarcentre.co.uk/products/Sunlit_Solar_Spotlight-1220-83.html"
           }
         }
       ],
@@ -78609,6 +78938,57 @@
           "uk_identifier": "Solar Centre Edinburgh USB Solar Festoon Lights Set of 20 With Leaf Panel",
           "sourceNote": "Exact manufacturer product documentation, output/runtime conditional rather than tested.",
           "availabilityNote": "Amazon UK exact-model search, not a verified direct listing. Confirm regional model and seller, safety notices, power/charging and availability."
+        },
+        {
+          "name": "The Solar Centre Sunlit SC2338 solar spotlight (UK)",
+          "bestFor": "Exact UK ground-stake directional solar light",
+          "pros": [
+            "Maker names four LEDs, dual-white, ground stake and dusk sensor",
+            "Maker IP44 rating; no USB charging or remote listed"
+          ],
+          "cons": [
+            "Check intended positioning and maker instructions; not a waterproof or runtime promise",
+            "Maker says replaceable cell but exact specs differ; no battery substitute or repair guidance"
+          ],
+          "verdict": "Choose the named spotlight for directional decorative illumination only if the intended location and manufacturer requirements permit; no security or brightness result.",
+          "source": "https://www.thesolarcentre.co.uk/products/Sunlit_Solar_Spotlight-1220-83.html",
+          "sourceNote": "Exact UK maker SC2338 EAN5060188644637.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "uk_identifier": "Solar Centre Sunlit SC2338 solar spotlight UK"
+        },
+        {
+          "name": "The Solar Centre Guildford SC2224 wall garden pillar light (UK)",
+          "bestFor": "Exact UK 3-in-1 mounting format",
+          "pros": [
+            "Named wall/stake/pillar mounting choices, stake height51.8cm and width12.8cm",
+            "Warm white and dusk sensor; maker states replaceable battery, not USB or remote"
+          ],
+          "cons": [
+            "Check allowed mounting and compatible manufacturer instructions; no battery substitution advice",
+            "No weather, runtime, brightness, security or safe-access guarantee"
+          ],
+          "verdict": "Compare the listed wall/stake/pillar format if it suits the intended decorative location; choose the exact UK model and follow documented placement guidance.",
+          "source": "https://www.thesolarcentre.co.uk/products/Guildford_3_In_1_Solar_Wall_Garden_Pillar_Light-1176-7.html",
+          "sourceNote": "Exact UK maker SC2224 EAN5060188644224.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "uk_identifier": "Solar Centre Guildford SC2224 3 in 1 solar light UK"
+        },
+        {
+          "name": "The Solar Centre Grosvenor SC2350 solar lantern (UK)",
+          "bestFor": "Exact UK hanging or hard-surface ambient lantern",
+          "pros": [
+            "Maker H225 × W120 × D120mm, fixed2700K, hanging/hard-surface decorative format",
+            "Dusk sensor and stated IP54, no dim/USB/remote listed"
+          ],
+          "cons": [
+            "No waterproof, runtime or actual brightness guarantee",
+            "Do not rely on decorative lantern as necessary security or safe-access lighting"
+          ],
+          "verdict": "Consider this exact lantern if a named ambient format and footprint fit the intended location; compare supported placement and charge conditions rather than assumed output.",
+          "source": "https://www.thesolarcentre.co.uk/products/Grosvenor_Solar_Lantern-1240-90.html",
+          "sourceNote": "Exact UK maker SC2350 EAN5060188644750.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact model/part, local seller and manufacturer guidance.",
+          "uk_identifier": "Solar Centre Grosvenor SC2350 solar lantern UK"
         }
       ],
       "faqs": [
