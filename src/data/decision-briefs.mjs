@@ -1,6 +1,26 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "manual-dough-bench-bowl-scrapers-us-uk": [
+    {"model": "OXO Good Grips 73281 marked stainless steel bench scraper", "decision": "US — Stainless rectangular metal bench scraper with reference markings", "detail": "Maker specifies stainless steel and large soft handle; inch markings shown. Reference markings are not calibrated instruments or portion-weight measures."},
+    {"model": "Ateco 1303 compact flexible bowl scraper", "decision": "US — Small flexible plastic tool for curved mixing bowls and flat edges", "detail": "Maker identifies 5.25 × 3.5 inch scraper for bowl contents and flat surfaces. No handled steel blade or ruler markings."},
+    {"model": "Matfer Bourgeat Exoglass 112825 rigid straight dough scraper", "decision": "UK — Rigid non-metal composite straight-edge dough scraper with integrated grip", "detail": "Maker identifies straight rigid Exoglass 112825 with 11.5 × 8 cm nominal dimensions. Not a flexible bowl scraper; choose on intended curve or flat surface."},
+  ],
+  "manual-garden-soil-sieves-us-uk": [
+    {"model": "Garland G104 2 in 1 soil sieve 6 mm and 12 mm screens", "decision": "US & UK — Deep frame with two included interchangeable mesh panels", "detail": "6 and 12 mm nominal openings. One screen installed at a time; check included panels."},
+    {"model": "Draper 24626 adjustable garden soil sieve", "decision": "UK — Sliding upper mesh instead of separate removable panels", "detail": "Adjustable 3.7–10 mm stated mesh range. Check clearance for wide, shallow body."},
+    {"model": "Achla Designs CS-03 compost soil sifter 3/8 inch mesh", "decision": "US — Round galvanized steel mesh basket with handles", "detail": "3/8 inch square mesh. Fixed mesh; no second opening supplied."},
+  ],
+  "camera-viewfinder-eyecups-us-uk": [
+    {"model": "Canon ER-h eyecup 4896C001", "decision": "US & UK — Original replacement for the EOS R3 supplied eyecup", "detail": "Canon EOS R3 accessory list names ER-h. Not a replacement for every EOS R body."},
+    {"model": "Nikon DK-33 rubber eyecup", "decision": "US & UK — Original viewfinder eyecup for Nikon Z8/Z9", "detail": "US manufacturer part 27224; UK VOW00501. Not another name for DK-29."},
+    {"model": "Sony FDA-EP19 eyepiece cup", "decision": "US & UK — Original eyepiece cup for maker-listed Sony a7 IV and a7S III", "detail": "Sony compatibility table names ILCE-7M4 and ILCE-7SM3. Not FDA-EP18 for a7 III."},
+  ],
+  "manual-clipboards-writing-boards-us-uk": [
+    {"model": "Saunders Cruiser-Mate 21017 letter storage clipboard", "decision": "US — A top-opening letter writing board with separate internal storage compartments", "detail": "Manufacturer lists two storage compartments with a divider. More depth than a plain board; check carrying space."},
+    {"model": "Officemate 83099 23 × 26 in artist sketch board", "decision": "US — Larger flat artwork support with two clips, elastic band and carrying opening", "detail": "Maker specifies overall 23 × 26 in, dual latch clips and included band. Large footprint; exact paper support size depends on layout and is not inferred from board size."},
+    {"model": "Rapesco RMCA3001 landscape A3 hardboard clipboard", "decision": "UK — Open landscape board for larger A3 paper", "detail": "Manufacturer identifies A3 landscape hardboard format with glazed face. No foldover flap, attached stationery compartments or easel."},
+  ],
   "artist-paint-mixing-palettes-us-uk": [
     {"model": "Masterson Sta-Wet Handy Palette #857", "decision": "US — Compact lidded palette with included sponge and sheets for acrylic painting", "detail": "Maker lists overall 7 × 8.5 × 1 in. Specific compatible sheets and sponge are separate future purchases."},
     {"model": "New Wave Easy View grey acrylic handheld 11 × 16 in palette", "decision": "US — Solid grey handheld mixing surface with switchable thumb-hole gasket", "detail": "Maker specifies 11 × 16 × 0.13 in acrylic surface. Separate storage container is not included."},
