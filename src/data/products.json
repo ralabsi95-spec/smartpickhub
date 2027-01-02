@@ -7,7 +7,7 @@
   "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
   "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
   "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-  "productCount": 8754,
+  "productCount": 8796,
   "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
   "lastApproved": "2026-12-22"
  },
@@ -10162,6 +10162,15 @@
      "reference": {
       "label": "QNAP exact eight-bay NAS hardware",
       "url": "https://www.qnap.com/en-us/product/ts-832px/specs/hardware"
+     }
+    },
+    {
+     "heading": "Save the NAS expansion enclosure decision map",
+     "body": "Compare nominal drive bay counts and manufacturer-listed host receptacles; a matching connector does not establish compatibility. Check exact enclosure, supported host and drive lists. No installation, data, speed or performance outcome promised. Generic bay count drawings are not hardware dimensions.",
+     "points": ["US and UK QNAP TR-002: two nominal SATA positions, USB-C host receptacle, diskless external tower rather than standalone NAS. TL-D800C: eight nominal SATA positions, USB-C external tower; not TR-004.","UK QNAP TL-D400S: four nominal SATA positions, SFF-8088 host receptacle, maker lists QXP PCIe card in package. US offer not confirmed.","US and UK Synology DX517: five nominal SATA bays, eSATA; not DX525. Manufacturer Applied Models list names DS923+ and DS920+. Confirm exact host model."],
+     "reference": {
+      "url": "https://smartpickhub.net/resources/buyer-checklists/home-nas-storage-us-uk-checklist.png",
+      "label": "Open/save original checklist (PNG, 1000×1500)"
      }
     }
    ],
@@ -70207,12 +70216,12 @@
    "title": "Ice Coolers US: Hard Chests, Wheeled Coolers and Soft Totes",
    "category": "Travel Gear",
    "publishedAt": "2026-12-31",
-   "updatedAt": "2027-01-01",
+   "updatedAt": "2027-01-02",
    "publicationStatus": "published",
    "editorialStatus": "Approved for publication",
-   "summary": "Compare 11 US passive coolers by nominal capacity, exterior dimensions, loaded handling, hard or soft structure, drain and actual temperature checks.",
+   "summary": "Compare 14 US passive coolers by labelled capacity, exterior dimensions, rigid or soft structure, wheels and included baskets.",
    "seoTitle": "Ice Coolers US: Hard Chests, Wheeled Coolers and Soft Totes",
-   "seoDescription": "Compare US passive coolers and cool bags: size, hard or soft, shoulder strap or wheels, drain access and ice/food-space tradeoffs.",
+   "seoDescription": "Compare 14 US passive coolers by labelled capacity, dimensions, rigid or soft structure, carrying format and included components.",
    "introduction": "Passive insulated coolers need ice or cold packs and do not actively refrigerate. The right choice depends on the load, how you carry it, size and actual cold-food requirements. Advertised ice retention is conditional, not a safe-storage guarantee. These are specification-led comparisons, not results from hands-on testing.",
    "buyingChecklist": ["Measure internal dimensions for food containers plus enough ice or frozen packs.","Consider the filled weight and route: wheels are not useful on every surface.","Prechill contents, keep the cooler shaded and limit opening.","Use a thermometer to check perishable food temperatures; do not rely on an ice-retention claim.","Match the exact model and check current recall notices before buying or using a cooler."],
    "showDecisionSections": true,
@@ -70260,6 +70269,15 @@
      "reference": {
       "label": "US USDA food safety guidance",
       "url": "https://ask.fsis.usda.gov/article/What-is-the-Danger-Zone"
+     }
+    },
+    {
+     "heading": "Roadie model sizes, carry form and included basket",
+     "body": "The Roadie 8 and 15 use different exterior measurements and cans-only counts. Roadie 48 is a separate wheeled unit, supplied with one removable dry-goods basket.",
+     "points": ["Roadie 8: 12 cans, listed on cans-only basis, no basket in package.","Roadie 15: 22 cans, listed on cans-only basis, separate accessories.","Roadie 48: 76 cans, cans-only basis, one basket included.","No actual usable mixed-load capacity or vehicle fit inferred."],
+     "reference": {
+      "label": "YETI Roadie family maker comparison",
+      "url": "https://www.yeti.com/coolers/hard-coolers/roadie"
      }
     }
    ],
@@ -70384,6 +70402,39 @@
      "sourceNote": "Documented comparison basis: 21.3W × 16.1D × 18.3H in exterior; maker 50 cans without ice. ",
      "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
      "us_identifier": "YETI Roadie 32 wheeled cooler 10032450008 US"
+    },
+    {
+     "name": "YETI Roadie 8 10018000001 hard cooler",
+     "bestFor": "Lower-profile rigid carry-handle Roadie model",
+     "pros": ["Exterior 17.8 × 10.0 × 10.7 in (W × D × H)","Maker lists 12 cans, cans-only basis","Solid hard-plastic carry handle"],
+     "cons": ["Basket not included","Model label is not a verified volume conversion"],
+     "verdict": "Lower-profile rigid carry-handle Roadie model. Basket not included.",
+     "source": "https://www.yeti.com/coolers/hard-coolers/roadie/10018000001.html",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact white SKU URL with current US direct Add. Ace exact Mfr 10018000001 corroboration https://www.acehardware.com/departments/outdoor-living/coolers/hard-sided-coolers/8137512. No temperature or fit claims.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "YETI Roadie 8 10018000001 hard cooler US"
+    },
+    {
+     "name": "YETI Roadie 15 10033020002 hard cooler",
+     "bestFor": "Taller compact rigid carry-strap format",
+     "pros": ["Exterior 16.9 × 11.2 × 14.0 in (W × D × H)","Maker lists 22 cans, cans-only basis","13.6 × 7.5 × 10.6 in listed interior"],
+     "cons": ["Basket sold separately","No assumed compatibility with Roadie 8 accessories"],
+     "verdict": "Taller compact rigid carry-strap format. Basket sold separately.",
+     "source": "https://www.yeti.com/coolers/hard-coolers/roadie/10033020002.html",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact US official selected regional product URL, current Add to Bag. Distinct physical model, not 8/24 variant color. No litre conversion or bottle-fit promise.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "YETI Roadie 15 10033020002 hard cooler US"
+    },
+    {
+     "name": "YETI Roadie 48 10048420008 wheeled cooler",
+     "bestFor": "Larger separate wheeled model with supplied dry-goods basket",
+     "pros": ["Maker lists 76 cans, cans-only basis","Retractable handle and wheels","One removable dry-goods basket included"],
+     "cons": ["Different model from Roadie 32","No stability, carrying-load, or temperature result established"],
+     "verdict": "Larger separate wheeled model with supplied dry-goods basket. Different model from Roadie 32.",
+     "source": "https://www.yeti.com/coolers/hard-coolers/roadie/10048420008.html",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact royal blue SKU on US direct current Add to Bag; current Roadie family catalogue https://www.yeti.com/coolers/hard-coolers/roadie corroborates format and nominal can-only count.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "YETI Roadie 48 10048420008 wheeled cooler US"
     }
    ],
    "faqs": [
@@ -70410,12 +70461,12 @@
    "title": "Passive Cool Boxes UK: Compact, Wheeled and Family Sizes",
    "category": "Travel Gear",
    "publishedAt": "2026-12-31",
-   "updatedAt": "2027-01-01",
+   "updatedAt": "2027-01-02",
    "publicationStatus": "published",
    "editorialStatus": "Approved for publication",
-   "summary": "Compare 12 UK passive coolers by nominal capacity, exterior dimensions, loaded handling, hard or soft structure, drain and actual temperature checks.",
+   "summary": "Compare 16 UK passive cool boxes and cool bags by labelled capacity, exterior dimensions, rigid or soft structure, carrying format and physical compartments.",
    "seoTitle": "Passive Cool Boxes UK: Compact, Wheeled and Family Sizes",
-   "seoDescription": "Compare UK passive coolers and cool bags: size, hard or soft, shoulder strap or wheels, drain access and ice/food-space tradeoffs.",
+   "seoDescription": "Compare 16 UK passive cool boxes and cool bags by labelled capacity, dimensions, folding format, compartment and drain design.",
    "introduction": "Passive insulated coolers need ice or cold packs and do not actively refrigerate. The right choice depends on the load, how you carry it, size and actual cold-food requirements. Advertised ice retention is conditional, not a safe-storage guarantee. These are specification-led comparisons, not results from hands-on testing.",
    "buyingChecklist": ["Measure internal dimensions for food containers plus enough ice or frozen packs.","Consider the filled weight and route: wheels are not useful on every surface.","Prechill contents, keep the cooler shaded and limit opening.","Use a thermometer to check perishable food temperatures; do not rely on an ice-retention claim.","Match the exact model and check current recall notices before buying or using a cooler."],
    "showDecisionSections": true,
@@ -70454,6 +70505,15 @@
      "reference": {
       "label": "UK OPSS exact Igloo report",
       "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-igloo-90-quart-flip-and-tow-coolers-2502-0086"
+     }
+    },
+    {
+     "heading": "Rigid bodies or a soft format with folded dimensions",
+     "body": "The Fulmar 60 L and Quechua rigid 22 L and 32 L models have different labelled capacities. The 25 L Fresh 500 is a soft-sided model with a divider and published folded dimensions.",
+     "points": ["Fulmar 590150: 64 × 44 × 40 cm exterior.","Quechua 8912072: removable separation tray and drain plug.","Quechua 8970965: separate folded height of 21 cm, not a rigid box."],
+     "reference": {
+      "label": "Quechua Fresh 500 exact regional model",
+      "url": "https://www.decathlon.co.uk/p/25-litre-fresh-cooler-box-500-for-camping-keeps-cool-for-15-hours/310479/c193m8970965"
      }
     }
    ],
@@ -70589,6 +70649,50 @@
      "sourceNote": "Documented comparison basis: 14.3W × 10.7D × 12H in exterior; maker 24 cans without ice. ",
      "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
      "uk_identifier": "YETI Hopper Flip 12 soft cool bag UK"
+    },
+    {
+     "name": "Outwell Fulmar 60L 590150 passive cool box",
+     "bestFor": "Larger single 60-litre hard box in Fulmar family",
+     "pros": ["60 L maker labelled volume","64 × 44 × 40 cm (W × D × H)","Drain valve and four lid cup holders"],
+     "cons": ["Different single box from 30 L model","No temperature or load result established"],
+     "verdict": "Larger single 60-litre hard box in Fulmar family. Different single box from 30 L model.",
+     "source": "https://www.outwell.com/en-gb/ecommerce/accessories/cool-boxes-and-cool-bags/60-litre-cool-boxes/fulmar-60l",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact regional number 590150 direct UK Add; exact UK MGD 590150 In Stock/Add https://www.mgdonline.co.uk/products/outwell-fulmar-60-large-cool-box.php; Grasshopper https://www.grasshopperleisure.co.uk/outwell-fulmar-60l-coolbox-cooler-36954-p.asp. Conflicting empty weight/duration not used.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Outwell Fulmar 60L 590150 passive cool box UK"
+    },
+    {
+     "name": "Quechua rigid 22L camping cooler 8664400",
+     "bestFor": "22-litre rigid box with detachable lid",
+     "pros": ["22 L maker labelled inner volume","Removable lid","Single carry handle"],
+     "cons": ["Not the 32 L 500 box","Separate accessories not established"],
+     "verdict": "22-litre rigid box with detachable lid. Not the 32 L 500 box.",
+     "source": "https://www.decathlon.co.uk/p/rigid-camping-cooler-22-litres-stays-cool-for-5-hours/336830/c98c193c227m8664400",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact house-brand ID 8664400, UK direct GBP Add to basket. No claimed retention, waterproofing or fit.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Quechua rigid 22L camping cooler 8664400 UK"
+    },
+    {
+     "name": "Quechua 500 rigid 32L cooler box 8912072",
+     "bestFor": "Larger rigid box with removable internal separation tray",
+     "pros": ["32 L labelled inner volume","Removable separation tray","Drain plug and reversible lid"],
+     "cons": ["Not compact 22 L model","No cooling or leak result established"],
+     "verdict": "Larger rigid box with removable internal separation tray. Not compact 22 L model.",
+     "source": "https://www.decathlon.co.uk/p/32l-rigid-cooler-box-500-for-camping-isothermal-with-container-compartments/331679/c309c328m8912072",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact house-brand ID 8912072, UK direct GBP Add to basket. Distinct physical compartment, not 22 L color or alias.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Quechua 500 rigid 32L cooler box 8912072 UK"
+    },
+    {
+     "name": "Quechua Fresh 500 soft-sided 25L cooler 8970965",
+     "bestFor": "Foldable 25-litre soft-sided format with divider",
+     "pros": ["25 L maker labelled volume","Zip opening and internal divider","40 × 30 × 40 cm (W × D × H) unfolded; 40 × 30 × 21 cm folded"],
+     "cons": ["Not a rigid box","Do not assume waterproofing; maker detailed instructions say not waterproof despite conflicting summary specification"],
+     "verdict": "Foldable 25-litre soft-sided format with divider. Not a rigid box.",
+     "source": "https://www.decathlon.co.uk/p/25-litre-fresh-cooler-box-500-for-camping-keeps-cool-for-15-hours/310479/c193m8970965",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact house-brand ID 8970965, UK direct GBP Add to basket, physical dimensions and pack-away format only.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Quechua Fresh 500 soft-sided 25L cooler 8970965 UK"
     }
    ],
    "faqs": [
@@ -105178,12 +105282,12 @@
    "title": "USB Audio Interfaces US & UK: XLR, Recording and Streaming",
    "category": "Consumer Electronics",
    "publishedAt": "2027-01-01",
-   "updatedAt": "2027-01-01",
+   "updatedAt": "2027-01-02",
    "publicationStatus": "published",
    "editorialStatus": "Approved for publication",
-   "summary": "Compare standalone USB audio interfaces and live mixers by simultaneous XLR/line inputs, monitor and headphone routing, loopback, MIDI and host compatibility.",
+   "summary": "Compare 16 US and UK USB audio interfaces and live mixers by labelled XLR and line inputs, output connector types, headphone sockets, MIDI, physical controls and supplied packages.",
    "seoTitle": "Best USB Audio Interfaces US & UK: XLR, Guitar and Streaming",
-   "seoDescription": "Compare Scarlett, Audient, Yamaha, Roland and Volt by physical inputs, monitor/headphone channels, phantom power, loopback, MIDI and actual host drivers.",
+   "seoDescription": "Compare 16 USB audio interfaces and mixers in the US and UK by physical input and output sockets, channel count, MIDI, headphone controls and package.",
    "introduction": "A standalone USB audio interface converts microphone, instrument and line signals for a computer or supported device. A USB microphone already contains conversion hardware and is a different purchase. Choose by the number of simultaneous physical sources, route to speakers or headphones, live-mix features and exact operating-system/app support. Manufacturer numerical conversion claims are not independent recordings or measured performance.",
    "buyingChecklist": ["Count actual simultaneous microphones and line/instrument sources, not virtual loopback channels or marketing mixer totals.","Check compatible connector/input kind, supported microphone phantom power only where the microphone manufacturer permits it, and set monitoring levels safely.","Decide if individual recording tracks or a combined streaming mix, loopback or mix-minus routing are required.","Check actual independent headphone and main monitor outputs; dual headphone sockets may share one mix.","Verify OS/driver and application routing, exact USB data cable and bus/auxiliary power; check expansion and MIDI requirements separately."],
    "showDecisionSections": true,
@@ -105222,6 +105326,24 @@
      "reference": {
       "label": "Universal Audio Volt 2 Gen 2 exact hardware manual",
       "url": "https://help.uaudio.com/hc/en-us/articles/54020443101716-Volt-2-Gen-2-Hardware-Manual"
+     }
+    },
+    {
+     "heading": "Compare physical output sockets and duplicated pairs",
+     "body": "MOTU M2 and M4 provide RCA sockets corresponding to their quarter-inch outputs. These are duplicated signals, not extra independent output channels. M2 has two line output channels, M4 has four. M6 has four quarter-inch output sockets but no RCA duplicates.",
+     "points": ["M4 adds two dedicated rear line inputs to its two combo sockets; M6 adds a rear pair to four combo sockets.","The connector count is a purchasing comparison, not a promise about a host application or destination."],
+     "reference": {
+      "label": "MOTU M Series owner guide",
+      "url": "https://cdn-data.motu.com/manuals/usb-c-audio/M_Series_User_Guide.pdf#page=8"
+     }
+    },
+    {
+     "heading": "Two headphone sockets can share one level control",
+     "body": "SSL 2 MKII has two front headphone jacks with a shared mix and level. SSL 2+ MKII has two separately controlled headphone jacks, an additional pair of rear output sockets and traditional MIDI inputs and outputs.",
+     "points": ["SSL 2+ MKII is still a two-input-channel interface; the front instrument ports and rear combo ports are not four independent input channels.","TASCAM US-4x4HR has four XLR/TRS connector pairs and four input channels, compared with two combo jacks on its US-2x2HR. Two headphone sockets alone do not establish independent mix capability."],
+     "reference": {
+      "label": "SSL exact MKII model comparison table",
+      "url": "https://support.solidstatelogic.com/hc/en-gb/articles/19991374319773-SSL-2-MKII-User-Guide"
      }
     }
    ],
@@ -105333,6 +105455,90 @@
      "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://help.uaudio.com/hc/en-us/articles/54020443101716-Volt-2-Gen-2-Hardware-Manual.",
      "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
      "marketOnly": "us"
+    },
+    {
+     "name": "MOTU M2 USB-C audio interface",
+     "bestFor": "Two combo input channels with corresponding TRS and mirrored RCA output connectors",
+     "pros": ["Two XLR/TRS combo input sockets","Two quarter-inch line outputs and two corresponding RCA sockets","One headphone jack and separate MIDI input and output"],
+     "cons": ["The RCA outputs duplicate their corresponding line signals; not extra output channels","No additional rear line inputs like M4 or M6"],
+     "verdict": "Two combo input channels with corresponding TRS and mirrored RCA output connectors. The RCA outputs duplicate their corresponding line signals; not extra output channels.",
+     "source": "https://cdn-data.motu.com/manuals/usb-c-audio/M_Series_User_Guide.pdf#page=7",
+     "sourceNote": "Exact manufacturer or regional product evidence. Regional standalone new offers verified 2 Jan 2027: US https://www.sweetwater.com/store/detail/M2--motu-m2-2x2-usb-c-audio-interface ; UK https://www.thomann.co.uk/motu_m2.htm . M2/M4 maker press release confirms output labels https://s3.amazonaws.com/motu-www-data/marketing/motu_products/audio_interfaces/m-series/motu-m2-and-m4-pr.pdf#page=2 .",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "MOTU M2 USB-C audio interface US",
+     "uk_identifier": "MOTU M2 USB-C audio interface UK"
+    },
+    {
+     "name": "MOTU M4 USB-C audio interface",
+     "bestFor": "Two combo input channels plus separate rear line input pair",
+     "pros": ["Two front XLR/TRS combo inputs and two rear line inputs","Four quarter-inch output sockets with corresponding RCA outputs","Single headphone jack and MIDI input/output"],
+     "cons": ["RCA duplicates quarter-inch outputs, not four extra channels","Separate rear line pair is not a pair of additional XLR sockets"],
+     "verdict": "Two combo input channels plus separate rear line input pair. RCA duplicates quarter-inch outputs, not four extra channels.",
+     "source": "https://cdn-data.motu.com/manuals/usb-c-audio/M_Series_User_Guide.pdf#page=8",
+     "sourceNote": "Exact manufacturer or regional product evidence. Regional standalone new offers verified 2 Jan 2027: US https://www.sweetwater.com/store/detail/M4--motu-m4-4x4-usb-c-audio-interface ; UK https://www.thomann.co.uk/motu_m4.htm . Maker press release https://s3.amazonaws.com/motu-www-data/marketing/motu_products/audio_interfaces/m-series/motu-m2-and-m4-pr.pdf#page=2 and full current guide establish the input and RCA mirror topology.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "MOTU M4 USB-C audio interface US",
+     "uk_identifier": "MOTU M4 USB-C audio interface UK"
+    },
+    {
+     "name": "MOTU M6 USB-C audio interface",
+     "bestFor": "Four combo input channels plus rear line pair and two headphone sockets",
+     "pros": ["Four XLR/TRS combo sockets and two separate rear line inputs","Four quarter-inch output sockets, two headphone sockets with their own level controls","Manufacturer package lists USB-C to USB-A cable and external adapter"],
+     "cons": ["No mirrored RCA sockets like M2/M4","UK retailer short recommendation snippet incorrectly names two preamps; maker identifies four combo inputs"],
+     "verdict": "Four combo input channels plus rear line pair and two headphone sockets. No mirrored RCA sockets like M2/M4.",
+     "source": "https://cdn-data.motu.com/manuals/usb-c-audio/M_Series_User_Guide.pdf#page=9",
+     "sourceNote": "Exact manufacturer or regional product evidence. Regional standalone new offers verified 2 Jan 2027: US https://www.sweetwater.com/store/detail/M6--motu-m6-6x4-usb-c-audio-interface ; UK https://www.thomann.co.uk/motu_m6.htm . Maker guide package p10, connection drawings and hardware overview p9; no claim of a specific adapter plug in both markets.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "MOTU M6 USB-C audio interface US",
+     "uk_identifier": "MOTU M6 USB-C audio interface UK"
+    },
+    {
+     "name": "Solid State Logic SSL 2 MKII USB-C audio interface",
+     "bestFor": "Two headphone sockets with shared mix and level control",
+     "pros": ["Two rear XLR combo sockets and front instrument sockets","Two rear TRS output sockets","Two front parallel headphone jacks"],
+     "cons": ["Headphone outputs share mix and level; not independently controlled","No MIDI connectors or additional rear line outputs like SSL 2+ MKII"],
+     "verdict": "Two headphone sockets with shared mix and level control. Headphone outputs share mix and level; not independently controlled.",
+     "source": "https://www.solidstatelogic.com/products/ssl-2-mkii",
+     "sourceNote": "Exact manufacturer or regional product evidence. Regional standalone new offers verified 2 Jan 2027: US https://www.sweetwater.com/store/detail/SSL2mk2--solid-state-logic-ssl-2-mkii-2-by-2-usb-c-audio-interface ; UK https://www.thomann.co.uk/ssl_2_mkii.htm . Manufacturer comparison table https://support.solidstatelogic.com/hc/en-gb/articles/19991374319773-SSL-2-MKII-User-Guide confirms same headphone mix/levels and no MIDI.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Solid State Logic SSL 2 MKII USB-C audio interface US",
+     "uk_identifier": "Solid State Logic SSL 2 MKII USB-C audio interface UK"
+    },
+    {
+     "name": "Solid State Logic SSL 2 Plus MKII USB-C audio interface",
+     "bestFor": "Four rear TRS outputs and two separately controlled headphone sockets",
+     "pros": ["Two rear XLR combo inputs and two front instrument sockets","Four rear TRS outputs","Two front headphone jacks with separate level controls and 5-pin MIDI input/output"],
+     "cons": ["Front instrument sockets and rear combo sockets represent two input channels, not four","Not SSL 2 MKII or the earlier SSL 2+ MK I"],
+     "verdict": "Four rear TRS outputs and two separately controlled headphone sockets. Front instrument sockets and rear combo sockets represent two input channels, not four.",
+     "source": "https://www.solidstatelogic.com/products/ssl-2-plus-mkii",
+     "sourceNote": "Exact manufacturer or regional product evidence. Regional standalone new offers verified 2 Jan 2027: US https://www.sweetwater.com/store/detail/SSL2Pmk2--solid-state-logic-ssl-2-mkii-2-by-4-usb-c-audio-interface ; UK https://www.thomann.co.uk/ssl_2_mkii_601306.htm . Maker exact 2-in/4-out specification overrides Thomann misleading cross-recommendation 2x2 label.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Solid State Logic SSL 2 Plus MKII USB-C audio interface US",
+     "uk_identifier": "Solid State Logic SSL 2 Plus MKII USB-C audio interface UK"
+    },
+    {
+     "name": "TASCAM US-2x2HR USB audio interface",
+     "bestFor": "Two combo inputs, one headphone socket and traditional MIDI connectors",
+     "pros": ["Two XLR/TRS combo input jacks","Two rear TRS line outputs","One headphone socket and MIDI input/output"],
+     "cons": ["Not US-2x2 older generation","No four separate XLR/TRS pairs like 4x4HR"],
+     "verdict": "Two combo inputs, one headphone socket and traditional MIDI connectors. Not US-2x2 older generation.",
+     "source": "https://www.tascam.eu/en/us-2x2hr",
+     "sourceNote": "Exact manufacturer or regional product evidence. Regional standalone new offers verified 2 Jan 2027: US https://www.sweetwater.com/store/detail/US2x2HR--tascam-us-2x2hr-usb-audio-interface ; UK https://www.thomann.co.uk/tascam_us_2x2hr.htm . Manufacturer shared reference manual https://cf.tascam.com/wp-content/uploads/downloads/products/tascam/us-hr/us-2x2hr/e_us-2x2hr_us-4x4hr_rm_vb.pdf#page=3 confirms physical connector counts; optional adapter is not included.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "TASCAM US-2x2HR USB audio interface US",
+     "uk_identifier": "TASCAM US-2x2HR USB audio interface UK"
+    },
+    {
+     "name": "TASCAM US-4x4HR USB audio interface",
+     "bestFor": "Four separate XLR and TRS input connector pairs with two headphone sockets",
+     "pros": ["Four XLR sockets alongside four TRS sockets, arranged as four input channels","Four rear TRS line outputs","Two headphone jacks and MIDI input/output"],
+     "cons": ["Four XLR plus four TRS sockets are not eight separate input channels","Not the earlier US-4x4 model; do not infer independent headphone mix merely from count"],
+     "verdict": "Four separate XLR and TRS input connector pairs with two headphone sockets. Four XLR plus four TRS sockets are not eight separate input channels.",
+     "source": "https://www.tascam.eu/en/us-4x4hr",
+     "sourceNote": "Exact manufacturer or regional product evidence. Regional standalone new offers verified 2 Jan 2027: US https://www.sweetwater.com/store/detail/US4x4HR--tascam-us-4x4hr-usb-audio-interface ; UK https://www.thomann.co.uk/tascam_us_4x4hr.htm . Exact shared maker manual https://cf.tascam.com/wp-content/uploads/downloads/products/tascam/us-hr/us-2x2hr/e_us-2x2hr_us-4x4hr_rm_vb.pdf#page=3 distinguishes separate sockets from 2x2HR combo sockets; no power claims.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "TASCAM US-4x4HR USB audio interface US",
+     "uk_identifier": "TASCAM US-4x4HR USB audio interface UK"
     }
    ],
    "faqs": [
@@ -109705,12 +109911,12 @@
    "title": "Ice Cream Makers US & UK: Freezer Bowl, Compressor & Frozen Pint",
    "category": "Kitchen Appliances",
    "publishedAt": "2027-01-01",
-   "updatedAt": "2027-01-01",
+   "updatedAt": "2027-01-02",
    "publicationStatus": "published",
    "editorialStatus": "Approved for publication",
-   "summary": "Compare nine exact ice-cream makers by freezing workflow, batch volume, pre-frozen bowls or pints, built-in compressor, soft serve and compatible accessories.",
+   "summary": "Compare 16 exact ice cream maker models or regional families by documented physical method, nominal capacity, cabinet form, supplied parts and control labels.",
    "seoTitle": "Best Ice Cream Makers US & UK: Compressor vs Freezer Bowl vs CREAMi",
-   "seoDescription": "Compare Ninja CREAMi and Cuisinart ice-cream machines by freezing preparation, batch volume, compressor, soft-serve dispensing and exact regional models.",
+   "seoDescription": "Compare US and UK ice cream makers by compressor, freezer bowl, frozen tub, bucket, flat pan and dispensing formats, with exact regional model references.",
    "introduction": "Home frozen-dessert machines use different workflows. A freezer-bowl machine needs a bowl prepared in the freezer, a compressor chills its own churning container, and a frozen-pint processor needs a properly prepared frozen base first. Compare usable capacity, total preparation, compatible containers, cleaning and regional power rather than only the stated churn time.",
    "buyingChecklist": ["Choose pre-frozen bowl, built-in compressor or correctly prepared frozen pint processor.","Plan freezer shelf space and advance preparation; compare total preparation separately from churn/processing time.","Check actual serving volume, included model-compatible bowls/pints/paddles and regional variants.","Choose scoop or dedicated soft-serve dispensing only when specified.","Use food-safe ingredients and exact manufacturer steps; keep hands clear of moving components and do not process arbitrary frozen blocks."],
    "showDecisionSections": true,
@@ -109731,6 +109937,24 @@
      "reference": {
       "label": "FDA homemade ice cream food safety",
       "url": "https://www.fda.gov/food/buy-store-serve-safe-food/enjoying-homemade-ice-cream-without-risk-salmonella-infection"
+     }
+    },
+    {
+     "heading": "Equal labelled bowl capacity is not the same cabinet shape",
+     "body": "Whynter ICM-200LS and ICM-201SB both list 2.1 US qt unit capacity. The first has a lower 16.75 × 11.25 × 10.25 inch cabinet (W × D × H), while the latter is taller at 12.5 × 10.75 × 14.25 inches. Their bowl formats are separate manufacturer model families. Smart Scoop has distinct US Breville and UK Sage regional codes.",
+     "points": ["Compare exact cabinet dimensions and the maker’s separately stated surrounding space requirements.","Nominal unit capacity is not a guarantee of ingredient volume or output.","Avoid extrapolating bowl compatibility between models."],
+     "reference": {
+      "label": "Whynter exact upright model specification",
+      "url": "https://whynter.com/product/icm-201sb/"
+     }
+    },
+    {
+     "heading": "A flat pan, bucket, freezer bowl and dispensing cabinet are different purchases",
+     "body": "Whynter ICR-300SS is a flat-pan compressor model with two supplied spatulas. Hamilton Beach 68330N has an outer bucket and inner canister, with a separate ice-and-salt requirement. The UK Cool Combo ICECMB10U includes a separate frozen bowl and shaved-ice assembly. The Frost Fusion ICE201U instead has integrated cooling and a dispensing cabinet.",
+     "points": ["Compare the physical components and separately listed requirements.","A soft-serve label does not establish output texture, quantity, temperature or equivalence with a pre-frozen tub processor."],
+     "reference": {
+      "label": "Cuisinart UK Cool Combo exact package list",
+      "url": "https://www.cuisinart.co.uk/cuisinart-cool-combo-snow-cone-ice-cream-maker-1.4l-ICECMB10U.html"
      }
     }
    ],
@@ -109842,6 +110066,90 @@
      "sourceNote": "Official manufacturer exact regional model evidence.",
      "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
      "marketOnly": "uk"
+    },
+    {
+     "name": "Whynter ICM-200LS compressor ice cream maker",
+     "bestFor": "Lower-profile compressor bowl model",
+     "pros": ["Maker-listed 2.1 US qt unit capacity","Removable stainless steel bowl and LCD controls","Cabinet 16.75 W × 11.25 D × 10.25 H inches"],
+     "cons": ["Different cabinet form from ICM-201SB","No batch yield or required surrounding clearance inferred from capacity/dimensions"],
+     "verdict": "Lower-profile compressor bowl model. Different cabinet form from ICM-201SB.",
+     "source": "https://whynter.com/product/icm-200ls/",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact manufacturer ICM-200LS. Current Best Buy US named model, sold and shipped by Whynter with Add to cart: https://www.bestbuy.com/product/whynter-2-1-quart-compact-automatic-compressor-ice-cream-maker-stainless-steel/J3RP95Y3WJ. Independent Wellbots current Add to cart https://www.wellbots.com/products/whynter-2-1-quart-automatic-ice-cream-maker-with-built-in-compressor-icm-200ls; Home Depot current category exact model also listed. Manufacturer FAQ has mixed historical stock comments; no all-seller stock promise.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Whynter ICM-200LS compressor ice cream maker US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "Whynter ICM-201SB upright compressor ice cream maker",
+     "bestFor": "Taller upright compressor bowl cabinet",
+     "pros": ["Maker-listed 2.1 US qt unit capacity and removable stainless steel bowl","Cabinet 12.5 W × 10.75 D × 14.25 H inches","Listed physical LCD controls"],
+     "cons": ["Not a color variant of ICM-200LS; different cabinet and bowl arrangement","No surrounding clearance or interchangeable-bowl assumption"],
+     "verdict": "Taller upright compressor bowl cabinet. Not a color variant of ICM-200LS; different cabinet and bowl arrangement.",
+     "source": "https://whynter.com/product/icm-201sb/",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact manufacturer ICM-201SB. Lowe’s US exact Add to Cart https://www.lowes.com/pd/Whynter-ICM-201SB-2-1-Quart-Capacity-Upright-Automatic-Compressor-Ice-Cream-Maker-with-Stainless-Steel-Bowl/5018556687 and Home Depot exact model current category. Best Buy seller https://www.bestbuy.com/product/whynter-2-1-quart-upright-ice-cream-maker-black/J3RT49SYZ4 corroborates order and manufacturer Q&A states bowls are distinct.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Whynter ICM-201SB upright compressor ice cream maker US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "Whynter ICR-300SS rolled ice cream flat-pan maker",
+     "bestFor": "Compressor flat-pan format rather than a mixing bowl",
+     "pros": ["Stainless steel pan and integrated compressor","Two stainless steel spatulas included","Cabinet 14.25 W × 10.7 D × 9.6 H inches"],
+     "cons": ["Not a bowl-and-paddle churner or frozen-pint processor","No batch quantity or pan result inferred"],
+     "verdict": "Compressor flat-pan format rather than a mixing bowl. Not a bowl-and-paddle churner or frozen-pint processor.",
+     "source": "https://whynter.com/product/whynter-icr-300ss-rolled-ice-cream-maker-frozen-pan-roller/",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact manufacturer ICR-300SS. Current Lowe’s US exact model Add to cart https://www.lowes.com/pd/Whynter-ICR-300SS-Portable-Instant-Automatic-Compressor-Ice-Cream-Maker-Frozen-Pan-Roller/8785433 and manufacturer-sold regional Best Buy page https://www.bestbuy.com/product/whynter-icr-300ss-portable-instant-automatic-compressor-ice-cream-maker-frozen-pan-roller-stainless-steel/J3RT49SS29; Home Depot category corroborated. Omit nominal pan capacity versus working quantity.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Whynter ICR-300SS rolled ice cream flat-pan maker US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "Breville Smart Scoop BCI600XL US / Sage Smart Scoop BCI600UK",
+     "bestFor": "Regional compressor model family with removable bowl and control dial",
+     "pros": ["Maker-listed removable bowl and paddle","Manual and automatic control labels with display","Separate regional model identifiers BCI600XL US and BCI600UK UK"],
+     "cons": ["Confirm the exact regional model and package rather than treating suffixes as interchangeable","Capacity not compared because published regional labels are not equivalent"],
+     "verdict": "Regional compressor model family with removable bowl and control dial. Confirm the exact regional model and package rather than treating suffixes as interchangeable.",
+     "source": "https://www.breville.com/en-us/product/bci600?sku=BCI600XL",
+     "sourceNote": "Exact manufacturer or regional product evidence. Both exact region maker pages today Add to Cart in USD/GBP; US https://www.breville.com/en-us/product/bci600?sku=BCI600XL and UK https://www.sageappliances.com/en-gb/product/bci600?sku=BCI600UK. Compressor documentation https://assets.breville.com/BCI600/BCI600_USCM_IB_M23_LR.pdf#page=8 and UK https://www.sageappliances.com/content/dam/sage/uk/en/assets/miscellaneous/instruction-manual/ice-cream/BCI600-instruction-manual.pdf#page=6. One paired commercial family record, two region-specific paths.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Breville Smart Scoop BCI600XL ice cream maker US",
+     "uk_identifier": "Sage Smart Scoop BCI600UK ice cream maker UK"
+    },
+    {
+     "name": "Cuisinart ICECMB10U Cool Combo snow cone and ice cream maker",
+     "bestFor": "Freezer-bowl and separate shaved-ice assembly package",
+     "pros": ["1.4 L maker-labelled freezer bowl","Separate two-part crushing assembly and feed-chute lid","Mixing paddle, ingredient funnel and ice-cube tray with lid listed"],
+     "cons": ["Not a compressor bowl machine","Distinct package modes; no processing advice or output quantity inferred"],
+     "verdict": "Freezer-bowl and separate shaved-ice assembly package. Not a compressor bowl machine.",
+     "source": "https://www.cuisinart.co.uk/cuisinart-cool-combo-snow-cone-ice-cream-maker-1.4l-ICECMB10U.html",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact ICECMB10U manufacturer UK direct today Add to Cart GBP. Manufacturer box list explicitly identifies distinct bowl and separate crushing assembly.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Cuisinart ICECMB10U Cool Combo snow cone and ice cream maker UK",
+     "marketOnly": "uk"
+    },
+    {
+     "name": "Cuisinart ICE201U Frost Fusion soft serve and frozen drinks maker",
+     "bestFor": "Integrated-cooling dispenser cabinet rather than detachable churn bowl",
+     "pros": ["Maker-labelled 1.6 L capacity","Front dispensing format and six function labels","Removable components listed by maker"],
+     "cons": ["Not Ninja CREAMi pre-frozen tub format","No hold time, output quantity or texture result implied"],
+     "verdict": "Integrated-cooling dispenser cabinet rather than detachable churn bowl. Not Ninja CREAMi pre-frozen tub format.",
+     "source": "https://www.cuisinart.co.uk/cuisinart-frost-fusion---frozen-drinks-and-soft-serve-in-1-ICE201U.html",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact ICE201U manufacturer UK direct current Add to Cart GBP; Lakeland current exact named product corroborates https://www.lakeland.co.uk/products/cuisinart-frost-fusion-6-in-1-soft-serve-ice-cream-and-frozen-dessert-maker. Avoid seller/promotional temperature, time and keep-cool claims.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Cuisinart ICE201U Frost Fusion soft serve and frozen drinks maker UK",
+     "marketOnly": "uk"
+    },
+    {
+     "name": "Hamilton Beach 68330N 4-quart bucket ice cream maker",
+     "bestFor": "Bucket-and-canister format with separate ice and salt requirement",
+     "pros": ["Manufacturer-labelled 4 US qt capacity","Outer bucket and inner canister architecture","Motorised unit rather than a hand-crank model"],
+     "cons": ["Not a built-in compressor or sealed freezer-bowl format","Manufacturer direct stock not established; US Target regional offer, exclusions apply"],
+     "verdict": "Bucket-and-canister format with separate ice and salt requirement. Not a built-in compressor or sealed freezer-bowl format.",
+     "source": "https://hamiltonbeach.com/4-quart-ice-cream-maker-68330n",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact Hamilton Beach 68330N maker product. Current exact Target US heading/model and UPC 040094683307 In Stock/Add to cart https://www.target.com/p/-/A-92614962. Target highlights erroneous 1.5 qt copy and other spec conflicts; use manufacturer exact 4 qt label only. Target excludes Alaska/Hawaii and other specified territories. Manufacturer category currently OOS, Walmart OOS; do not infer all-seller stock.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Hamilton Beach 68330N 4 quart bucket ice cream maker US",
+     "marketOnly": "us"
     }
    ],
    "faqs": [
@@ -116579,12 +116887,12 @@
    "title": "Film and Slide Negative Scanners US & UK: 35mm, Batch Scan and Standalone Digitizers",
    "category": "Electronics",
    "publishedAt": "2027-01-01",
-   "updatedAt": "2027-01-01",
+   "updatedAt": "2027-01-02",
    "publicationStatus": "published",
    "editorialStatus": "Approved for publication",
-   "summary": "Compare ten film and slide digitizers by supported negative format, optical versus interpolated output, IR channel, batch workflow, standalone display and software.",
+   "summary": "Compare 17 film and slide scanner and accessory records by listed film/slide gauge, holder package, physical feeder, standalone display and exact replacement holders.",
    "seoTitle": "Best Film Slide & Negative Scanners US & UK: 35mm, Batch and Standalone",
-   "seoDescription": "Compare Plustek, Kodak and Magnasonic exact film/slide scanner models for film gauges, optical versus interpolated output, IR, software, batch scanning and SD card.",
+   "seoDescription": "Compare US and UK Plustek, Kodak, Pacific Image and Reflecta film and slide scanner records by format, film holder, physical feeder, display and replacement holder.",
    "introduction": "A film scanner is different from a paper document scanner. First identify the film gauge and frame size and whether it is a still slide or moving film reel. Dedicated computer scanners can offer specified optical resolution and scanning software, while standalone digitizers use a screen, a sensor and a card workflow. Interpolated output megapixels are not additional captured detail.",
    "buyingChecklist": ["Identify film type, gauge, frame and mounted slide format; confirm holder.","Compare stated optical resolution and native sensor output separately from interpolation.","Decide if computer software, standalone SD card or batch advance suits your archive.","Verify OS, supported license, IR suitability for the exact film and storage needs.","Retain original negatives and independent backups; no guaranteed restoration or accuracy."],
    "showDecisionSections": true,
@@ -116605,6 +116913,33 @@
      "reference": {
       "label": "Plustek 135i Ai official holder information",
       "url": "https://plustek.com/us/products/film-photo-scanners/opticfilm-135i-ai/"
+     }
+    },
+    {
+     "heading": "135 roll feeder and medium-format holder distinctions",
+     "body": "US Pacific Image XA Plus lists 135 roll/strip feeder hardware. A different medium-format 120 holder category is not implied by a 135 feeder; check the exact manufacturer format and holder list.",
+     "points": ["Compare the actual original format and manufacturer-listed holder.","A 135 feeder description does not establish a 120 film format.","No image quality, transfer speed or data outcome is promised."],
+     "reference": {
+      "label": "Pacific Image PrimeFilm XA Plus manufacturer",
+      "url": "https://www.scanace.com/product/film-scanners/primefilm-xa-plus"
+     }
+    },
+    {
+     "heading": "A screen-size choice is not a film-size choice",
+     "body": "The UK Reflecta x44 has a 7-inch display and standard 135 holders. The 3in1 has a 2.4-inch display and named print holders as well as 35mm holders.",
+     "points": ["x44: optional 110/126 holder is not included with standard pack.","3in1: maker lists 9 × 13, 10 × 15 and 13 × 18 cm print formats."],
+     "reference": {
+      "label": "Reflecta x44 manufacturer",
+      "url": "https://reflecta.de/en/pc-independent/639-reflecta-x44-scan.html"
+     }
+    },
+    {
+     "heading": "Separate the scanner edition from its holder pack",
+     "body": "Plustek 8300i Ai and 9000i Ai are distinct 35mm models. The separately listed negative-and-slide holder set has two physical holders and no scanner body.",
+     "points": ["Compare the Ai Studio and target package separately from the current model name.","The US holder set is listed as 27-A11-A220; UK seller lists the one-negative/one-slide pack for 8100 and 8200i models.","Use only personally owned or authorized photographic material; no copyright-copying or device compatibility claim is made."],
+     "reference": {
+      "label": "Plustek manufacturer accessories",
+      "url": "https://plustek.com/us/buy-parts-and-accessories.php"
      }
     }
    ],
@@ -116728,6 +117063,90 @@
      "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://support.magnasonic.com/s/fs71.",
      "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
      "marketOnly": "us"
+    },
+    {
+     "name": "Pacific Image PrimeFilm XA Plus 35mm film scanner",
+     "bestFor": "35mm roll and strip feeder with mounted-slide format",
+     "pros": ["Manufacturer lists 135 film rolls and strips","Named automatic film feeder hardware; maker specifies up to 40 frames for uncut roll","Mounted 135 slide format also listed"],
+     "cons": ["Not a 120 film holder model","No throughput or film-handling outcome promised"],
+     "verdict": "35mm roll and strip feeder with mounted-slide format. Not a 120 film holder model.",
+     "source": "https://www.scanace.com/product/film-scanners/primefilm-xa-plus",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact current B&H MFR PRIMEFILM XA PLUS https://www.bhphotovideo.com/c/product/1731752-REG/plustek_primefilm_xa_plus_scanner.html/reviews ; despite old URL slug manufacturer clearly Pacific Image.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Pacific Image PrimeFilm XA Plus 35mm film scanner US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "Plustek OpticFilm 8300i Ai OF8300IAI film scanner",
+     "bestFor": "35mm film scanner Ai Studio package rather than SE edition",
+     "pros": ["Maker names 35mm film and mounted slides","SilverFast Ai Studio 9 and QuickScan Plus software package listed","IT8 calibration target listed in regional package; exact count differs by listing"],
+     "cons": ["Not existing 8300i SE or 8200i Ai package","No calibration accuracy or device compatibility result promised"],
+     "verdict": "35mm film scanner Ai Studio package rather than SE edition. Not existing 8300i SE or 8200i Ai package.",
+     "source": "https://plustek.com/us/products/film-photo-scanners/opticfilm-8300i-ai/index.php",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact B&H OF8300IAI in stock https://www.bhphotovideo.com/c/product/1930444-REG/plustek_of8300iai_optic_film_8300i_ai_scanner.html/overview ; manufacturer detailed package https://plustek.com/au/products/film-photo-scanners/opticfilm-8300i-ai/index.php . UK no exact current offer, hold.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Plustek OpticFilm 8300i Ai OF8300IAI film scanner US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "Plustek OpticFilm 9000i Ai OF9000i Ai film scanner",
+     "bestFor": "Separate current 35mm hardware model with maker-labelled five-element lens module",
+     "pros": ["Dedicated 35mm model","Manufacturer-labelled five-element lens module","SilverFast Ai Studio and IT8 target in listed package"],
+     "cons": ["Not the 8300i Ai model","No lens quality, alignment accuracy or software compatibility outcome established"],
+     "verdict": "Separate current 35mm hardware model with maker-labelled five-element lens module. Not the 8300i Ai model.",
+     "source": "https://plustek.com/us/products/film-photo-scanners/opticfilm-9000i-ai/",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact Best Buy model OF9000i Ai sold and shipped by Plustek eStore current Add to cart https://www.bestbuy.com/product/sku/12517865 . New exact model, not another color or edition of 8300i.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Plustek OpticFilm 9000i Ai OF9000i Ai film scanner US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "Kodak Mini RODFD20 digital film and slide scanner",
+     "bestFor": "Compact 2.4-inch display film digitizer with named supplied format adapters",
+     "pros": ["Maker 2.4-inch LCD display and internal 128 MB nominal memory","135, 110 and 126 film formats listed","Super 8 and monochrome film listed as image format labels"],
+     "cons": ["Not RODFS35 SCANZA or a motion-picture reel transfer model","Do not infer support for additional media or image results"],
+     "verdict": "Compact 2.4-inch display film digitizer with named supplied format adapters. Not RODFS35 SCANZA or a motion-picture reel transfer model.",
+     "source": "https://www.kodakphotoplus.com/products/kodak-mini-digital-film-slide-scanner",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact RODFD20 B&H current in stock https://www.bhphotovideo.com/c/product/1495784-REG/kodak_rodfd20_mini_digital_film_scanner.html/overview ; no verified UK seller retained.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Kodak Mini RODFD20 digital film and slide scanner US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "Reflecta x44-Scan 64540 7-inch film scanner",
+     "bestFor": "Standalone 7-inch display model with standard 35mm film and slide holders",
+     "pros": ["Maker 7-inch IPS display","35mm film strip and 5 × 5 cm mounted-slide holders in box","110/126 holders are optional separately listed accessories"],
+     "cons": ["Not the x66 medium-format body","No file compatibility or scan output claim"],
+     "verdict": "Standalone 7-inch display model with standard 35mm film and slide holders. Not the x66 medium-format body.",
+     "source": "https://reflecta.de/en/pc-independent/639-reflecta-x44-scan.html",
+     "sourceNote": "Exact manufacturer or regional product evidence. Official manufacturer exact 64540 datasheet https://reflecta.de/en/attachment/786-64540datasheetx44-scanenpdf#page=1 ; UK exact NetworkDistri SKU 64540 current 30 stock https://www.networkdistri.co.uk/product/reflecta-x44scan-diascanner-negativscanner-4920-x-3280--filmslide-scanner-n21 .",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Reflecta x44-Scan 64540 7-inch film scanner UK",
+     "marketOnly": "uk"
+    },
+    {
+     "name": "Reflecta 3in1 64220 film slide and photo print scanner",
+     "bestFor": "Separate print holder package alongside conventional 35mm holders",
+     "pros": ["35mm film and 5 × 5 cm mounted-slide holders","Maker-listed print holders for 9 × 13, 10 × 15 and 13 × 18 cm","2.4-inch display and SD card slot"],
+     "cons": ["Not x44 or x66 body or medium-format holder","Retailer power-plug and resolution descriptions conflict; neither adopted"],
+     "verdict": "Separate print holder package alongside conventional 35mm holders. Not x44 or x66 body or medium-format holder.",
+     "source": "https://reflecta.de/en/pc-independent/27-reflecta-3in1-scanner-for-film-slides-and-prints.html",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact UK Harrison Cameras EAN 4005039642203 current new four stock https://harrisoncameras.co.uk/products/reflecta-3-in-1-scanner-scan-photo-negatives-and-slides-839167 ; exact maker item 64220.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Reflecta 3in1 64220 film slide and photo print scanner UK",
+     "marketOnly": "uk"
+    },
+    {
+     "name": "Plustek 35mm negative and mounted-slide holder set",
+     "bestFor": "Separate two-holder owner accessory package for named OpticFilm hosts",
+     "pros": ["One holder for film strip, one for mounted slides","US exact retailer lists six 35mm negative frames and four mounted slides","Manufacturer names OpticFilm 8100 and 8200i family in holder listing"],
+     "cons": ["Not a scanner or a 120-format holder","Check exact host and regional pack before purchase"],
+     "verdict": "Separate two-holder owner accessory package for named OpticFilm hosts. Not a scanner or a 120-format holder.",
+     "source": "https://plustek.com/us/buy-parts-and-accessories.php",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact B&H 27-A11-A220 current in stock https://www.bhphotovideo.com/c/product/925570-REG/plustek_27_a11_a220_35_mm_negative_holder.html/reviews ; UK maker https://plustek.com/gbr/buy-parts-and-accessories.php and Bristol Cameras current genuine UK new stock exact one-negative/one-slide set SKU 6590 for 8100/8200i SE/8200i Ai https://www.bristolcameras.co.uk/product/plustek-film-slide-holder-set-for-8100-8200i-se-8200i-ai/ . UK seller code not assumed identical to US maker code.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Plustek 27-A11-A220 35mm negative and mounted slide holder set US",
+     "uk_identifier": "Plustek OpticFilm 8100 8200i 35mm negative and mounted slide holder set UK"
     }
    ],
    "faqs": [
@@ -121702,12 +122121,12 @@
    "title": "Best Desktop Document Holders US & UK: Copyholders, In-Line Trays and Writing Surfaces",
    "category": "Home Office & Productivity",
    "publishedAt": "2027-01-01",
-   "updatedAt": "2027-01-01",
+   "updatedAt": "2027-01-02",
    "publicationStatus": "published",
    "editorialStatus": "Approved for publication",
-   "summary": "Compare nine paper document holders by mounting, size, sheet or weight capacity, viewing angle and pull-out writing surface.",
+   "summary": "Compare 16 US and UK desktop document holders by freestanding or mounted form, in-line tray, line-guide design, paper format and separate writing surfaces.",
    "seoTitle": "Best Desktop Document Holders US & UK: Copyholders, In-Line Trays and Writing Surfaces",
-   "seoDescription": "Choose a desktop copyholder or in-line document tray by A4, letter or A3 fit, stated capacity, height, writing access and actual desk clearance.",
+   "seoDescription": "Compare 16 US and UK desktop copyholders, in-line document trays and writing slopes by paper format, angle settings, line guide and platform design.",
    "introduction": "A desktop document holder keeps reference sheets, reports or books near the screen. Choose upright beside-screen or lower in-line placement by reading and writing tasks. OSHA guidance recommends placing papers near the screen’s height and distance where practical and selecting a stable holder suited to the document; no product guarantees a health or productivity outcome. Measure the whole workstation before choosing.",
    "buyingChecklist": ["Measure letter, legal, A4 or A3 paper, actual report thickness, or book/folder weight; use the maker rating where provided.","Choose upright sheet clip, adjustable in-line tray, fixed angled tray or sliding writing surface based on tasks.","Compare total depth and extension, monitor stand and keyboard clearance, height and angle adjustment.","Check maker-approved mounting surface or base; do not put unsupported weight on display bezels.","Arrange document near screen where appropriate, with suitable lighting and a stable surface."],
    "showDecisionSections": true,
@@ -121737,6 +122156,24 @@
      "reference": {
       "label": "BakkerElkhuizen FlexDesk 630 US",
       "url": "https://www.bakkerelkhuizen.com/en-us/flexdesk-630/"
+     }
+    },
+    {
+     "heading": "Compare a removable line guide with a memo-board surface",
+     "body": "Fellowes 21106 has an easel back and a top or side track for a separate line guide and paper holder. Office Suites 8033201 combines a copyholder, dry-erase board and clipboard. US 11053 is a metal copyholder with adjustable tilt and a removable magnetic line guide. These are different physical choices rather than claims about comfort or typing.",
+     "points": ["Check which paper format the exact regional model documentation names. US Letter or Legal and UK A4 or A3 descriptions are not interchangeable.","Consider whether you need the separate writing surface or simply a visible line guide."],
+     "reference": {
+      "label": "Fellowes maker document-holder catalogue",
+      "url": "https://apps.fellowes.com/Flipbooks/workspace2017/files/assets/basic-html/page30.html"
+     }
+    },
+    {
+     "heading": "Compare sliding writing slopes with discrete-position supports",
+     "body": "UK Easy Glide 8210001 includes a sliding front platform and removable accessory tray. Hana LT 8055701 has a sliding platform, magnetic ruler and concealed compartment. Clarity 9731301 is instead a clear acrylic in-line support with six discrete side positions. US 8039401 is an adjustable in-line copyholder with separate upper and lower sections.",
+     "points": ["Compare external dimensions in the exact current SKU documentation, including any extended platform dimension.","A writing slope is not the same product as a freestanding memo board or a fixed-angle sheet tray."],
+     "reference": {
+      "label": "Fellowes exact Clarity 9731301 manufacturer diagram",
+      "url": "https://assets.fellowes.com/manuals/9731301_Clarity_DocumentSupport_411537_070219.pdf#page=1"
      }
     }
    ],
@@ -121847,6 +122284,90 @@
      "sourceNote": "Exact manufacturer or regional product evidence. ",
      "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
      "uk_identifier": "Kensington Flex Clip Copyholder 62081 UK",
+     "marketOnly": "uk"
+    },
+    {
+     "name": "Fellowes 21106 Workstation document holder",
+     "bestFor": "Freestanding non-magnetic easel and removable line guide on a track",
+     "pros": ["Top or side rail for the guide and paper holder","Fold-flat easel back","Non-magnetic copyholder"],
+     "cons": ["No dry-erase board specified","Regional paper format labels differ"],
+     "verdict": "Freestanding non-magnetic easel and removable line guide on a track. No dry-erase board specified.",
+     "source": "https://apps.fellowes.com/Flipbooks/workspace2017/files/assets/basic-html/page31.html",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact OfficeCrave 21106 available and Add https://www.officecrave.com/fellowes-21106.html ; UK exact HuntOffice 21106 A4, UK warehouse and Add https://www.huntoffice.co.uk/fellowes-workstation-copyholder-easel-capacity-10mm-with-line-guide-a4-black-ref-21106-178077 ; maker UK resource https://www.fellowes.com/uk/en/catalog/workspace-ergonomics/resources/pg/downloads . US maker Letter, UK seller A4; no capacity claim or universal sheet fit.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Fellowes 21106 Workstation document holder US",
+     "uk_identifier": "Fellowes 21106 Workstation document holder UK"
+    },
+    {
+     "name": "Fellowes 8033201 Office Suites desktop copyholder",
+     "bestFor": "Freestanding copyholder with dry-erase memo board and clipboard form",
+     "pros": ["Three-in-one document holder, memo board and clipboard","Maker states tilt adjustment up to 45 degrees","Moveable line guide"],
+     "cons": ["Not an in-line writing tray","Regional paper format labels differ"],
+     "verdict": "Freestanding copyholder with dry-erase memo board and clipboard form. Not an in-line writing tray.",
+     "source": "https://apps.fellowes.com/Flipbooks/workspace2017/files/assets/basic-html/page30.html",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact OfficeCrave 8033201 in stock and Add https://www.officecrave.com/fellowes-8033201.html ; UK Paperstone exact 8033201 in stock and Add https://www.paperstone.co.uk/computer-accessories/stands-risers-arms/copyholders/fellowes-8033201-office-suites-desktop-copy-holder/p-247775 ; maker UK sell sheet https://www.officestationery.co.uk/documents/103842-GJQ23854J.pdf#page=2 . Regional labels letter/legal vs A4/A3; dimensions conflict between seller and maker so omitted.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Fellowes 8033201 Office Suites desktop copyholder US",
+     "uk_identifier": "Fellowes 8033201 Office Suites desktop copyholder UK"
+    },
+    {
+     "name": "Fellowes 8039401 Professional Series in-line document holder",
+     "bestFor": "In-line document holder with adjustable upper and lower sections",
+     "pros": ["Maker labels six incline choices from 25 to 75 degrees","Upper and lower paper-support sections","In-line format with weighted base"],
+     "cons": ["Not a desktop memo board","Check dimensions for your own setup"],
+     "verdict": "In-line document holder with adjustable upper and lower sections. Not a desktop memo board.",
+     "source": "https://apps.fellowes.com/Flipbooks/workspace2017/files/assets/basic-html/page30.html",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact OfficeCrave FEL8039401 today In Stock and Add https://www.officecrave.com/fellowes-8039401.html ; manufacturer labels Letter/Legal. No sheet or base weight capacity or stability assertion.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Fellowes 8039401 Professional Series in-line document holder US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "Fellowes 11053 metal copyholder",
+     "bestFor": "Metal desktop copyholder with tilt and removable magnetic line guide",
+     "pros": ["Metal body","Adjustable tilt","Letter paper format label"],
+     "cons": ["Not a writing tray","Compare magnetic guide with a separate clip design"],
+     "verdict": "Metal desktop copyholder with tilt and removable magnetic line guide. Not a writing tray.",
+     "source": "https://apps.fellowes.com/Flipbooks/workspace2017/files/assets/basic-html/page31.html",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact OnTimeSupplies FEL11053 in stock and Add recent crawl https://www.ontimesupplies.com/fel11053-metal-copyholder-200-sheet-capacity-steel-black.html ; maker brochure confirms metal, tilt and Letter. Staples mentions 250 sheets vs maker 200; omit all capacity. Removable magnetic line guide documented in current seller and exact manufacturer catalogue image/description.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Fellowes 11053 metal copyholder US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "Fellowes 8210001 Easy Glide writing document slope",
+     "bestFor": "Sliding writing slope with removable under-platform accessory tray",
+     "pros": ["Sliding front platform","Six discrete angle settings; source numeric endpoints differ","Removable accessory tray"],
+     "cons": ["Larger in-line format than an easel","Compare nominal desk footprint and nearby devices"],
+     "verdict": "Sliding writing slope with removable under-platform accessory tray. Larger in-line format than an easel.",
+     "source": "https://cdn3.evostore.io/documents/fellowes/easyglide_document_slope_brochure.pdf#page=2",
+     "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer-branded exact 8210001 brochure; manufacturer exact family manual https://dgduupz79pcvd.cloudfront.net/documents/fellowes/8210001_manual.pdf ; UK Monkey Office 8210001 exact current Add and next business day https://www.monkeyoffice.co.uk/product/fellowes-easy-glide-writing-and-document-slope-black-8210001/ot9072 ; seller material and maker revision dimensions conflict, omit both.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Fellowes 8210001 Easy Glide writing document slope UK",
+     "marketOnly": "uk"
+    },
+    {
+     "name": "Fellowes 8055701 Hana LT writing slope",
+     "bestFor": "Writing slope with magnetic ruler and concealed accessory compartment",
+     "pros": ["Five height and angle settings per exact maker sheet","Magnetic line guide","Sliding platform and concealed storage"],
+     "cons": ["Not a fold-flat easel","Check the exact package and regional product code"],
+     "verdict": "Writing slope with magnetic ruler and concealed accessory compartment. Not a fold-flat easel.",
+     "source": "https://cdn-s1.lyreco.com/staticswebshop/sds/ENIR/4726497.pdf#page=1",
+     "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer-branded 8055701 exact sheet plus current manufacturer Hana LT range https://www.fellowes.com/uk/en/catalog/workspace-ergonomics/collections/pg/hana-lt and exact black SKU https://www.fellowes.com/uk/en/catalog/workspace-ergonomics/ergonomic-accessories/details/document-holders/UK-8055701 ; UK OfficeStationery exact 8055701 current indicated in stock, five-day lead https://www.officestationery.co.uk/product/fellowes-8055701-hana-writing-slope-black-31576j-GJQ31576J/ ; Currys OOS not used. Maker family 2025 brochure lists six height and angle settings but exact 8055701 sheet and exact seller specify five; no unsupported warranty or load.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Fellowes 8055701 Hana LT writing slope UK",
+     "marketOnly": "uk"
+    },
+    {
+     "name": "Fellowes 9731301 Clarity document support",
+     "bestFor": "Clear acrylic in-line support with six discrete side positions",
+     "pros": ["Clear acrylic platform","Six discrete side positions shown in the manufacturer diagram","UK A4 and A3 format labels"],
+     "cons": ["Not a sliding writing slope","Compare side support geometry with other in-line designs"],
+     "verdict": "Clear acrylic in-line support with six discrete side positions. Not a sliding writing slope.",
+     "source": "https://assets.fellowes.com/manuals/9731301_Clarity_DocumentSupport_411537_070219.pdf#page=1",
+     "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer exact 9731301 manual and brochure https://cdn.fellowes.com/assets/repositories/templates/r01/fellowes.com/production/nl/nl/catalog/workspace-ergonomics/collections/_includes/docs/breyta-2025/ErgoRangeBrochure.pdf#page=29 ; UK exact Paperstone 9731301 current Add and in stock https://www.paperstone.co.uk/computer-accessories/stands-risers-arms/copyholders/fellowes-9731301-clarity-document-support/p-248668 . UK seller identifies acrylic and A4/A3. No load or stability claim.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Fellowes 9731301 Clarity document support UK",
      "marketOnly": "uk"
     }
    ],
@@ -128734,9 +129255,9 @@
    "updatedAt": "2027-01-02",
    "publicationStatus": "published",
    "editorialStatus": "Approved for publication",
-   "summary": "Compare nine sourced projection screens by actual viewing area, aspect ratio, mounting and storage, projector throw geometry and temporary outdoor restrictions.",
+   "summary": "Compare 16 documented US and UK projection screens by nominal diagonal, actual viewing area, aspect ratio, tabletop, floor, fixed-frame or pull-down body and factory package.",
    "seoTitle": "Projector Screens US & UK: Size, Mount and UST Compatibility",
-   "seoDescription": "Compare nine documented US and UK projector screens: manual, fixed frame, tripod, floor pull-up, UST and portable event choices. Match room and projector geometry.",
+   "seoDescription": "Compare US and UK projector screens by viewing area, aspect ratio, nominal diagonal, portable or fixed body and maker-labelled case dimensions.",
    "introduction": "A projector is a light source; a projection screen defines the usable surface, room layout and mounting choice. Begin with the actual viewing width and aspect ratio, then choose the screen’s material, supported throw geometry and whether it must stay mounted or pack away. Do not use a similarly named screen as a replacement without verifying the exact local model. This is a research-led comparison of manufacturer documentation, not hands-on image or stability tests.",
    "buyingChecklist": ["Match actual projector native aspect ratio, throw geometry and manufacturer screen compatibility before buying.","Compare visible area, black border, total assembled frame, case length and support footprint separately.","Check appropriate installation support and clear floor area; follow manual and exact regional model instructions.","For occasional outside use only choose a documented outdoor model and follow the wind/weather limits.","Verify exact local product, retailer, current listing, warranty and any included parts."],
    "showDecisionSections": true,
@@ -128775,6 +129296,24 @@
      "reference": {
       "label": "Elite Yard Master 2 exact usage limits",
       "url": "https://elitescreens.com/products/yard-master-2-series/"
+     }
+    },
+    {
+     "heading": "Separate the visible screen and storage or casing dimensions",
+     "body": "Epson ES1000 is a one-piece tabletop format labelled for a 50-inch image. Elite Screens M71XWS1 is a 71-inch square 1:1 manual format, while M94UWX is nominal 94-inch 16:10.",
+     "points": ["Nominal diagonal, viewing width/height and external case length are different dimensions.","Manufacturer dimension-table values are approximate, not clearance or fit measurements.","No optical quality or performance claim follows from aspect ratio."],
+     "reference": {
+      "label": "Elite exact dimension table",
+      "url": "https://www.elitescreens.com/wp-content/uploads/manual_dims_mm.pdf#page=1"
+     }
+    },
+    {
+     "heading": "UK fixed frame, motorised wall/ceiling and portable floor formats",
+     "body": "Sapphire SEWS200RWSF-ATR is a nominal 92-inch infrared-remote electric format, while SEWS300BWSF-A is 136-inch and RF remote. SFL200WSFP is a 92-inch portable pull-up case with 16:9 viewing area, and SFSC266-SB is a 120-inch fixed-frame format with 15 mm bezel.",
+     "points": ["The 16:9 portable and 16:10 floor examples are distinct aspect ratios.","Compare documented package dimensions and visible area without inferring suitability or mounting method.","Remote type is a factory package detail, not control compatibility or operation advice."],
+     "reference": {
+      "label": "Sapphire exact 92-inch portable dimensions",
+      "url": "https://www.sapphireav.com/products/sapphire-portable-pull-up-92-projection-screen-2030-x-1145-value-range-approx"
      }
     }
    ],
@@ -128885,6 +129424,90 @@
      "sourceNote": "Exact manufacturer or regional product evidence. UK official exact SKU and local seller https://www.jp-uk.co.uk/projector-screens/rapidfold-fastfold/sapphire-av-rapidfold-sffs305fr-wsf-front-projector-screen.html and https://www.projectors.co.uk/sapphire-rapid-fold-front-304x171cm-screen-16-9-137-inch-sffs305fr-wsf/.",
      "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
      "uk_identifier": "Sapphire SFFS305FR-WSF rapidfold front projector screen UK",
+     "marketOnly": "uk"
+    },
+    {
+     "name": "Epson ES1000 V12H002S4Y tabletop projection screen",
+     "bestFor": "One-piece tabletop screen labelled for up to 50-inch diagonal image",
+     "pros": ["Manufacturer model V12H002S4Y","One-piece tabletop format","Maker-listed image diagonal up to 50 inches"],
+     "cons": ["Not a freestanding floor pull-up or fixed wall frame","Outer case size not claimed as viewing area"],
+     "verdict": "One-piece tabletop screen labelled for up to 50-inch diagonal image. Not a freestanding floor pull-up or fixed wall frame.",
+     "source": "https://epson.com/en/Accessories/Projector-Accessories/ES1000-Ultra-Portable-Tabletop-Projection-Screen/p/V12H002S4Y",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact US Epson maker and exact US B&H current In Stock/Add https://www.bhphotovideo.com/c/product/754299-REG/Epson_V12H002S4Y_ES1000_Ultra_Portable_Tabletop.html/specs . B&H 45.35×34.5-inch heading is not asserted as usable viewing area; use exact maker nominal 50-inch image.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Epson ES1000 V12H002S4Y tabletop projection screen US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "Elite Screens M71XWS1 Manual Series 71-inch square screen",
+     "bestFor": "Nominal square 1:1 manual pull-down screen rather than widescreen",
+     "pros": ["Manufacturer nominal 71-inch diagonal, 1:1","Maker nominal viewing width and height each 1275 mm","Maker nominal case length 1432 mm; manual wall/ceiling mount category"],
+     "cons": ["Not the UK square tripod format or US Manual B M100H","Maker table measurements are approximate, not physical clearance guarantees"],
+     "verdict": "Nominal square 1:1 manual pull-down screen rather than widescreen. Not the UK square tripod format or US Manual B M100H.",
+     "source": "https://www.elitescreens.com/wp-content/uploads/manual_dims_mm.pdf#page=1",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact maker dimension-table SKU and model family https://shop.elitescreens.com/products/elite-screens-manual-series ; US B&H exact product active supplier stock and 3–7 business-day estimated dispatch https://www.bhphotovideo.com/c/product/617236-REG/Elite_M71XWS1_M71XWS1_Manual_Series_Projection.html corroborated https://aeonfly.com/products/m71xws1 . Maker table says measurements approximate; precise unit conversion not asserted.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Elite Screens M71XWS1 Manual Series 71-inch square screen US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "Elite Screens M94UWX Manual Series 94-inch 16:10 screen",
+     "bestFor": "Nominal 16:10 manual pull-down rather than the existing 16:9 Manual B",
+     "pros": ["Manufacturer nominal 94-inch diagonal and 16:10 format","Maker nominal viewing area 2025 × 1265 mm","Maker nominal case length 2166 mm; manual wall/ceiling mount category"],
+     "cons": ["Not 1:1 M71XWS1 or 16:9 M100H","Maker table measurements are approximate; seller rounded dimensions not converted"],
+     "verdict": "Nominal 16:10 manual pull-down rather than the existing 16:9 Manual B. Not 1:1 M71XWS1 or 16:9 M100H.",
+     "source": "https://www.elitescreens.com/wp-content/uploads/manual_dims_mm.pdf#page=1",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact maker dimension table and Manual Series product family https://shop.elitescreens.com/products/elite-screens-manual-series ; exact US B&H current In Stock at category item M94UWX https://www.bhphotovideo.com/c/buy/manual-wall-celing-screens/ci/25434 and model page https://www.bhphotovideo.com/c/product/622032-REG/Elite_M94UWX_M94UWX_Manual_Series_Projection.html . No projection or placement compatibility asserted.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Elite Screens M94UWX Manual Series 94-inch 16:10 screen US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "Sapphire Mayfair SEWS200RWSF-ATR 92-inch infrared electric screen",
+     "bestFor": "Motorised 16:9 screen package with separate infrared handheld remote",
+     "pros": ["Nominal 92-inch 16:9 screen","Maker-listed viewing area 2030 × 1145 mm","Maker-listed approximate casing 2278 × 112 × 112 mm including brackets; IR remote"],
+     "cons": ["Retailer dimensions vary; maker figures are approximate","Different motorised body from SWS200WSF-ASR2 manual screen"],
+     "verdict": "Motorised 16:9 screen package with separate infrared handheld remote. Retailer dimensions vary; maker figures are approximate.",
+     "source": "https://www.sapphireav.com/products/sapphire-electric-169-projector-screen-2030x1145mm-trigger",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact maker SEWS200RWSF-ATR in stock, UK holiday notice says orders processed from 4 January; current UK exact Just Projectors https://www.projectors.co.uk/sapphire-projector-screen-16-9-92-inch-sews200rwsf-atr/ and Cherrywood exact https://www.cherrywood-av.co.uk/sapphire-av-sews200rwsf-atr-projection-screen-2-34-m-92-16-9.html show in stock. Richer Sounds lists different viewing width and casing without bracket basis; no retailer dimensions incorporated.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Sapphire Mayfair SEWS200RWSF-ATR 92-inch infrared electric screen UK",
+     "marketOnly": "uk"
+    },
+    {
+     "name": "Sapphire Mayfair SEWS300BWSF-A 136-inch radio-frequency electric screen",
+     "bestFor": "Large nominal 16:9 motorised screen package with radio-frequency remote",
+     "pros": ["Nominal 136-inch 16:9 screen","Maker-listed 3010 × 1693 mm viewing area","Approximate maker casing 3326 × 145 × 141 mm including brackets; RF remote"],
+     "cons": ["Different size and remote format from infrared SEWS200RWSF-ATR","Retail descriptions disagree on weight and alternate casing dimensions; weight omitted"],
+     "verdict": "Large nominal 16:9 motorised screen package with radio-frequency remote. Different size and remote format from infrared SEWS200RWSF-ATR.",
+     "source": "https://www.sapphireav.com/products/sapphire-electric-screen-radio-frequency-viewing-area-3010mm-x-1693mm-approx-cas",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact maker SEWS300BWSF-A and regional UK Ivojo current In Stock https://www.ivojo.co.uk/projection-screen.php?pid=Sapphire_SEWS300BWSF-A ; exact Cherrywood active and corroborated maker approximate casing and viewing dimensions https://www.cherrywood-av.co.uk/sapphire-av-sews300bwsf-a-projection-screen-3-45-m-136-16-9.html . No electrical controls, fit, power or operation advice.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Sapphire Mayfair SEWS300BWSF-A 136-inch radio-frequency electric screen UK",
+     "marketOnly": "uk"
+    },
+    {
+     "name": "Sapphire SFL200WSFP Value 92-inch 16:9 portable pull-up screen",
+     "bestFor": "16:9 floor pull-up screen with separate case-length measurement",
+     "pros": ["Nominal 92-inch diagonal, 16:9 format","Maker-listed viewing area 2030 × 1145 mm","Approximate case 2192 × 83 × 61 mm; black case and carry handle"],
+     "cons": ["Distinct from existing SFL200WSF10 16:10 floor model","One retailer lists different viewing dimensions; maker nominal dimensions retained"],
+     "verdict": "16:9 floor pull-up screen with separate case-length measurement. Distinct from existing SFL200WSF10 16:10 floor model.",
+     "source": "https://www.sapphireav.com/products/sapphire-portable-pull-up-92-projection-screen-2030-x-1145-value-range-approx",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact UK Sapphire SKU SFL200WSFP current maker stock, UK Purple Cat stock https://www.purple-cat.co.uk/sapphire-portable-pull-up-92-projection-screen-2030-x-1145-value-range.html and Cherrywood in stock https://www.cherrywood-av.co.uk/sapphire-av-sfl200wsfp-projection-screen-2-34-m-92-16-9.html match nominal view dimensions. Projectorpoint alternate size listing not used.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Sapphire SFL200WSFP Value 92-inch 16:9 portable pull-up screen UK",
+     "marketOnly": "uk"
+    },
+    {
+     "name": "Sapphire SFSC266-SB 120-inch 15 mm slim-bezel fixed frame screen",
+     "bestFor": "Fixed front-projection frame with nominal 15 mm bezel",
+     "pros": ["Maker nominal 120-inch 16:9 format","Maker-listed viewing area 2656 × 1494 mm","15 mm black aluminium frame"],
+     "cons": ["Not electric, pull-up or foldable","Other seller rounds diagonal to 121 inches; use manufacturer nominal size"],
+     "verdict": "Fixed front-projection frame with nominal 15 mm bezel. Not electric, pull-up or foldable.",
+     "source": "https://www.sapphireav.com/products/sapphire-slim-bezel-fixed-frame-screen-viewing-area-2656-x-1494mm-16-9-format",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact UK manufacturer SFSC266-SB lists 6 in stock plus exact Projectorpoint current stock and Add https://www.projectorpoint.co.uk/sapphire-fixed-frame-sfsc266-sb and UK Cherrywood stock https://www.cherrywood-av.co.uk/sapphire-av-sfsc266-sb-projection-screen-3-07-m-121-16-9-sfsc266-sb.html . Manufacturer nominal 120-inch label retained; optical/fabric performance not asserted.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Sapphire SFSC266-SB 120-inch 15 mm slim-bezel fixed frame screen UK",
      "marketOnly": "uk"
     }
    ],
