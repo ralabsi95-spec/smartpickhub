@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 7209,
+    "productCount": 7255,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -137264,12 +137264,12 @@
       "title": "Memory Card Readers US & UK: SD, microSD and CFexpress",
       "category": "Storage & Backup",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare USB-A and USB-C SD, microSD, CFexpress Type A/B and documented XQD readers by card protocol, host link, slots and real transfer limits.",
+      "summary": "Compare 18 documented US and UK memory-card readers by native card format, slots, host links and compatibility limits, including SD, microSD, CompactFlash, CFast, CFexpress A/B and documented XQD.",
       "seoTitle": "Best Memory Card Readers US & UK: SD, microSD & CFexpress",
-      "seoDescription": "Choose a standalone SD, microSD or CFexpress card reader by UHS-I/II, Type A/B, USB-A/C or USB4, exact media compatibility and backup workflow.",
+      "seoDescription": "Compare 18 US/UK memory card readers by SD, microSD, CompactFlash, CFast, CFexpress and documented XQD support, slot layout and host interface.",
       "introduction": "A card reader is a small but consequential purchase for photographers, action-camera owners and anyone moving files from removable media. Buy the reader that matches the physical card and its protocol first, then the actual host port and destination drive. A connector that fits does not guarantee a compatible card or full transfer rate. This comparison is based on manufacturer specifications, not hands-on measured transfer speeds.",
       "buyingChecklist": [
         "Read the card label: full SD vs microSD; UHS-I/II; CFexpress Type A or B. Do not assume physical resemblance to XQD means protocol compatibility.",
@@ -137326,6 +137326,19 @@
           "reference": {
             "label": "CompactFlash Association technical standards",
             "url": "https://compactflash.org/compactflash-association-announces-cfexpress-4.0-logical-and-physical-specifications/"
+          }
+        },
+        {
+          "heading": "Match the physical card format and host before comparing interface labels",
+          "body": "The US ProGrade PG02 has one CFast 2.0 and one SD slot; PG08 instead has two full-size SD slots. Delkin DDREADER-54 handles CFexpress Type B but explicitly excludes XQD. PGM12 and the UK Angelbird PKT are Type A designs with different host interface descriptions. Apple MW653 has one SD slot with listed USB-C Apple hosts. UK Transcend RDF8K2 and StarTech FCREADMICRO3V2 include CompactFlash and SD/microSD slots; SDMSDRWU3AC instead provides two slots and direct USB-A/USB-C connectors.",
+          "points": [
+            "CFast, CompactFlash, CFexpress Type A/B and XQD are distinct; do not infer compatibility from a similar name or physical connector.",
+            "Check the exact reader, card, operating system, host data capability and supplied cable. A USB-C connector or USB generation is not an actual transfer result.",
+            "The reader does not establish that a damaged or unreadable card can be accessed. No recovery, recording, protection or transfer performance guarantee."
+          ],
+          "reference": {
+            "label": "ProGrade exact PG02 card format",
+            "url": "https://shop.progradedigital.com/collections/card-and-readers/products/cfast-sd-uhs-ii-dual-slot-memory-card-reader-usb-3-2-pg02"
           }
         }
       ],
@@ -137491,6 +137504,168 @@
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: US regional model only.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
           "marketOnly": "us"
+        },
+        {
+          "name": "Delkin DDREADER-54 CFexpress Type B card reader",
+          "bestFor": "Single Type B slot without a second card format",
+          "pros": [
+            "Maker lists one CFexpress Type B slot and USB-C 3.2 interface",
+            "Local exact model lists separate USB-A and USB-C cables"
+          ],
+          "cons": [
+            "Maker expressly excludes XQD, CFast and CompactFlash",
+            "No SD or microSD slot; host interface label is not measured transfer speed"
+          ],
+          "verdict": "Choose only for a documented Type B requirement; XQD users need an expressly compatible model.",
+          "source": "https://shopdelkin.com/products/usb-3-2-cfexpress-type-b-memory-card-reader",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact manufacturer DDREADER-54 direct Add to cart; exact local B&H https://www.bhphotovideo.com/c/product/1551387-REG/delkin_devices_ddreader_54_usb_3_1_gen_2.html/overview add to cart.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Delkin DDREADER-54 CFexpress Type B card reader US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "ProGrade Digital PG02 CFast and SD card reader",
+          "bestFor": "One CFast 2.0 and one full-size SD slot",
+          "pros": [
+            "Maker specifies CFast 2.0 and UHS-II SDXC dual slots",
+            "USB-C USB 3.2 Gen 2 host connection and two distinct card formats"
+          ],
+          "cons": [
+            "CFast is not CFexpress or CompactFlash; no other slot stated",
+            "No guarantee of transfer speed or file access"
+          ],
+          "verdict": "Choose when CFast 2.0 and SD must both be represented by documented slots.",
+          "source": "https://shop.progradedigital.com/collections/card-and-readers/products/cfast-sd-uhs-ii-dual-slot-memory-card-reader-usb-3-2-pg02",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact PG02 maker product (new, not refurb); exact US retailer SKU PGRWCFASDANA https://www.bhphotovideo.com/c/product/1395929-REG/prograde_digital_pgrwcfasdana_sdxc_uhs_ii_cfast_2_0_dual_slot.html/ask-question and Samys https://www.samys.com/p/CFast-Readers/PGRWCFASDANA/Prograde-Digital-Dual-Slot-CFast-2.0--UHS-II-SDXC-USB-3.1-Gen-2-Type-C-Card-Reader/204082.html in stock. Manufacturer generic page unavailable; exact independent Filmtools PGRWCFASDANA https://www.filmtools.com/prograde-digital-dual-slot-cfast-2-0-uhs-ii-sdxc-usb-3-1-gen-2-type-c-card-reader-pgrwcfasdana.html corroborates current order, no stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ProGrade Digital PG02 CFast and SD card reader US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "ProGrade Digital PG08 dual SD UHS-II card reader",
+          "bestFor": "Two full-size SD slots rather than mixed card formats",
+          "pros": [
+            "Maker specifies two full-size SD UHS-II slots and SDHC/SDXC UHS-I support",
+            "USB-C USB 3.2 Gen 2 detachable connection"
+          ],
+          "cons": [
+            "No native microSD, CFast or CFexpress slot",
+            "No per-slot transfer guarantee from the interface label"
+          ],
+          "verdict": "Choose if you need two full-size SD positions rather than one SD and a different format.",
+          "source": "https://shop.progradedigital.com/products/sd-uhs-ii-dual-slot-card-reader-usb-3-2-pg08",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact PG08 maker, US exact PGRWSDHCXCANA B&H https://www.bhphotovideo.com/c/product/1450886-REG/prograde_digital_pgrwsdhcxcana_pgd_sdxc_uhs_ii_usb.html/overview and Dodd exact PG08 https://doddcamera.com/pgd19100 add-to-cart.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ProGrade Digital PG08 dual SD UHS-II card reader US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "ProGrade Digital PGM12 CFexpress Type A mobile reader",
+          "bestFor": "Single Type A slot in mobile-oriented housing",
+          "pros": [
+            "Maker supports CFexpress 2.0 and 4.0 Type A cards",
+            "USB-C USB 3.2 Gen 2 connection and magnetic mounting base"
+          ],
+          "cons": [
+            "Not a Type B or SD reader; no native second slot",
+            "Check the exact device and operating system list; no external recording, resolution, frame rate or transfer guarantee"
+          ],
+          "verdict": "Choose if the compact single Type A design is the intended card and connection.",
+          "source": "https://shop.progradedigital.com/products/cfexpress-a-single-slot-mobile-card-reader-pgm12",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact PGM12 maker and local B&H PGRWCFXTAMANA https://www.bhphotovideo.com/c/product/1884930-REG/prograde_digital_pgrwcfxtamana_pgm12_cfexpress_type_a.html/write-a-review add to cart.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ProGrade Digital PGM12 CFexpress Type A mobile reader US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Apple USB-C to SD card reader MW653",
+          "bestFor": "Single full-size SD slot with Apple-listed device compatibility",
+          "pros": [
+            "Maker supports UHS-II SD and backward-compatible other SD cards and adapters",
+            "Built-in USB-C cable; exact maker lists compatible Mac, iPad and iPhone models"
+          ],
+          "cons": [
+            "No Lightning connector, native microSD or CFexpress slot",
+            "Check exact Apple device compatibility listing; no external recording or file-access guarantee"
+          ],
+          "verdict": "Choose if the exact Apple-listed USB-C device and full-size SD are the intended pair.",
+          "source": "https://www.apple.com/shop/product/mw653am/a/usb-c-to-sd-card-reader",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US MW653AM/A maker and B&H https://www.bhphotovideo.com/c/product/1838658-REG/apple_mw653am_a_usb_c_to_sd_card.html in stock. Exact UK MW653ZM/A maker https://www.apple.com/uk/shop/product/mw653zm/a/usb-c-to-sd-card-reader direct Add to Bag and local Jigsaw24 https://store.jigsaw24.com/products/apple-usb-c-to-sd-card-reader-mw653zma add to cart. Older MUFG2 or Lightning reader not treated as same SKU.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Apple MW653AM/A USB-C to SD card reader US",
+          "uk_identifier": "Apple MW653ZM/A USB-C to SD card reader UK"
+        },
+        {
+          "name": "Transcend RDF8 TS-RDF8K2 memory card reader",
+          "bestFor": "Three card formats with USB-A host cable",
+          "pros": [
+            "UK maker lists SD and microSD UHS-I plus CompactFlash Type I/UDMA7",
+            "Micro-USB reader connection with supplied USB-A host cable"
+          ],
+          "cons": [
+            "No CFast or CFexpress slot; maker support describes UHS-II cards limited to UHS-I operation",
+            "No promise of simultaneous transfer or software recovery"
+          ],
+          "verdict": "Choose for the stated legacy CompactFlash and USB-A cable format; check card protocol.",
+          "source": "https://uk.transcend-info.com/Products/No-331",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK manufacturer exact TS-RDF8K2 black; local Ballicom https://www.ballicom.co.uk/ts-rdf8k2-transcend-rdf8k2.p1443424.html exact available and add-to-cart, IT supplies https://www.it-supplies.co.uk/transcend-rdf8-card-reader-black.html. Exact maker support https://us.transcend-info.com/support/product/card-reader-accessory/rdf8.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Transcend RDF8 TS-RDF8K2 memory card reader UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "StarTech FCREADMICRO3V2 three-slot memory card reader",
+          "bestFor": "Three slots with attached USB-C lead and integrated USB-A adapter",
+          "pros": [
+            "Maker lists SD, microSD and CompactFlash slots; SD UHS-I",
+            "Attached 30 cm USB-C cable with integrated USB-A adapter; maker lists CompactFlash II"
+          ],
+          "cons": [
+            "Do not confuse CompactFlash with CFast or CFexpress",
+            "Different from original FCREADMICRO3 which lists Memory Stick; no data protection guarantee"
+          ],
+          "verdict": "Choose when the three stated formats and attached dual-host arrangement are needed.",
+          "source": "https://www.startech.com/en-gb/products/fcreadmicro3v2",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker UK V2 and Gotraka https://www.gotraka.com/products/startechcom-fcreadmicro3v2-card-reader-usb-32-gen-1-31-gen-1-type-c-grey local in stock. Maker data sheet https://media.startech.com/cms/pdfs/fcreadmicro3v2_datasheet.pdf.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "StarTech FCREADMICRO3V2 three-slot memory card reader UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "StarTech SDMSDRWU3AC SD microSD card reader",
+          "bestFor": "Two direct host connectors and two native card slots",
+          "pros": [
+            "Maker lists SD/MMC and microSD slots, UHS-I",
+            "USB-C and USB-A plugs at opposite ends with caps"
+          ],
+          "cons": [
+            "Maker states SD slot does not support SD mechanical write-protection switch",
+            "No CompactFlash, CFast or CFexpress slot"
+          ],
+          "verdict": "Choose if compact dual host connectors are wanted, without a CompactFlash slot.",
+          "source": "https://www.startech.com/en-gb/products/sdmsdrwu3ac",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK maker and active local Comms Express https://www.comms-express.co.uk/products/startech-sdmsdrwu3ac-sd-microsd-card-reader-usb-c-usb-a/ and Farnell https://uk.farnell.com/startech/sdmsdrwu3ac/usb-3-0-memory-card-reader-usb/dp/3765012 in stock.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "StarTech SDMSDRWU3AC SD microSD card reader UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Angelbird PKT CFXACRPKT CFexpress Type A reader",
+          "bestFor": "Single CFexpress Type A slot and USB 3.2 Gen 2x2 interface",
+          "pros": [
+            "Maker specifies Type A and USB-C USB 3.2 Gen 2x2 host interface",
+            "Named PKT cap and supplied USB-C cable"
+          ],
+          "cons": [
+            "Not the separately sold SD or Type B PKT reader",
+            "Thunderbolt-shaped host ports do not establish native Thunderbolt protocol or transfer speed; confirm the host compatibility"
+          ],
+          "verdict": "Choose if Type A and the specified Gen 2x2 interface are the documented hardware requirement.",
+          "source": "https://www.angelbird.com/prod/cfexpress-a-card-reader-pkt-3434/?preselect=CFXACRPKT",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker CFXACRPKT; local Wex AB-CFXACRPKT https://www.wexphotovideo.com/angelbird-card-reader-pkt-cfexpress-a-3212809/ limited stock; 3D Broadcast https://3dbroadcastsales.com/products/angelbird-ab-cfxacrpkt-card-reader-pkt-cfexpress-a in stock.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Angelbird PKT CFXACRPKT CFexpress Type A reader UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -155058,12 +155233,12 @@
       "title": "Best Portable Travel Clotheslines US & UK: Peg-Free, Camping and Hotel Laundry",
       "category": "Travel",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare nine compact travel laundry lines by verified spans, sliding beads or peg-free elastic designs, hook, suction and loop attachment, tension adjustment and packing size.",
+      "summary": "Compare sixteen US and UK portable travel laundry lines and exact attachment packages, including peg-free braid, built-in pegs, loops, hooks, suction and manual roll-up kits.",
       "seoTitle": "Best Portable Travel Clotheslines US & UK: Peg-Free, Camping and Hotel Laundry",
-      "seoDescription": "Compare portable travel clotheslines for hotel and camping laundry: peg-free cords, sliding beads, suction cups, hooks, actual span and packed size.",
+      "seoDescription": "Compare 16 US and UK portable travel washing lines by listed span, peg-free elastic, built-in or supplied clips, hooks, suction, loops and packing format.",
       "introduction": "A travel washing line is distinct from a freestanding drying rack. Start with a permitted space and suitable anchors, then choose a cord whose documented span and garment attachment style match the laundry you intend to hang. Stretch length is not a weight rating, and a suction cup is not guaranteed to grip every surface. We compare exact US and UK options using maker and regional product information, not independent drying tests.",
       "buyingChecklist": [
         "Confirm accommodation or campsite permits the line and that both anchors are appropriate; do not use plumbing, fragile fixtures, walkways or exits.",
@@ -155110,6 +155285,30 @@
           "reference": {
             "label": "COCOON model and care",
             "url": "https://www.cocoon.at/us/products/travel-clothesline"
+          }
+        },
+        {
+          "heading": "US peg-free braid and attachment packages",
+          "body": "Travelon 12426-500 is a 60-inch listed braided line with suction cups. Flexo-Line Extra Large is a natural latex triple braid with nylon loops and nominal seven-foot stretch; Going In Style’s exact red-loop kit instead includes a carabiner and carry pouch.",
+          "points": [
+            "Check actual allowable anchors and mounting format; never use plumbing or fragile fixtures.",
+            "Natural rubber/latex, supplied clips and different relaxed/extended measurements are purchase distinctions, not load, grip or drying guarantees."
+          ],
+          "reference": {
+            "label": "Travelon exact US 12426-500 line specification",
+            "url": "https://www.travelonbags.com/shop/packables-and-packing/laundry-packing-accessories/travel-clothes-line/12426.html"
+          }
+        },
+        {
+          "heading": "UK compact elastic options and roll-up peg kits",
+          "body": "Easy Camp 680254 Bedstraw lists 185–300cm, carabiners and suction cups; Trekmates states 160cm and extends over 200cm, with plastic end clips. GEEZY CY8954690 uses an 8m manual roll-up line and six clips, while Wiltec 65937 lists up to 10m with 20 pegs and 10 fastening buckles. The earlier Wiltec UK listing had a conflicting 8m bullet; confirm actual line length.",
+          "points": [
+            "Compare relaxed, stretched and nominal lengths rather than treating them as equivalent to usable hanging space.",
+            "Keep cords and small parts out of children’s reach. Avoid overstretching and sudden release; never use a line for safety, lifting, climbing or any improvised use. Remove after supervised laundry and follow exact maker care."
+          ],
+          "reference": {
+            "label": "Easy Camp Bedstraw exact UK dimensions and attachment types",
+            "url": "https://www.easycamp.com/en-gb/webshop/camping-accessories/other-accessories/bedstraw-elastic-washing-line"
           }
         }
       ],
@@ -155275,6 +155474,132 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "Onewind Lightweight Travel Clothesline for Camping US",
           "uk_identifier": "Onewind Lightweight Travel Clothesline for Camping UK"
+        },
+        {
+          "name": "Travelon 12426-500 Travel Clothes Line",
+          "bestFor": "Braided elastic with suction cups rather than clip hooks",
+          "pros": [
+            "Manufacturer states 60-inch line length, braided elastic for peg-free attachment",
+            "Large suction cups at ends; black 12426-500"
+          ],
+          "cons": [
+            "Maker does not distinguish relaxed versus maximum stretch for its 60-inch figure",
+            "Suction only on suitable permitted surfaces; no adhesion guarantee"
+          ],
+          "verdict": "Compare this specific shorter suction-cup line if a clip-on system is unsuitable. Use for supervised laundry only, with permission and suitable anchors. Keep children away, avoid paths/exits/plumbing/fragile fixtures, inspect the cord and remove after use.",
+          "source": "https://www.travelonbags.com/shop/packables-and-packing/laundry-packing-accessories/travel-clothes-line/12426.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker US 12426-500 In Stock/Add Shopping Bag; AAA Club Alliance exact TSP-12426-500 https://shop.cluballiance.aaa.com/collections/travelon-packing-accessories/products/travel-clothes-line-black Add to Cart; Hour Loop https://hourloop.com/products/travelon-12426-500 exact in stock indexed.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a verified direct listing, seller, stock or price. Check the actual supplied version and instructions.",
+          "us_identifier": "Travelon 12426-500 suction cup travel clothesline US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Flexo-Line Traveller’s Clothesline Extra Large",
+          "bestFor": "Triple natural-latex braid and nylon loops, nominal seven-foot stretch",
+          "pros": [
+            "Manufacturer describes three latex strands and nylon end loops",
+            "US retailer describes Extra Large model stretching up to seven feet, no separate pegs"
+          ],
+          "cons": [
+            "Check natural latex restrictions and product care; store away from heat/light and prolonged stretch",
+            "No reliable unstretched length stated here; span does not establish load rating"
+          ],
+          "verdict": "Choose this braided-loop format if no suction cup or integrated clothespins are wanted. Use for supervised laundry only, with permission and suitable anchors. Keep children away, avoid paths/exits/plumbing/fragile fixtures, inspect the cord and remove after use.",
+          "source": "https://flexo-line.com/product/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer exact product and material/care https://flexo-line.com/faq/ plus history https://flexo-line.com/about/; Red Oxx US exact Extra Large https://www.redoxx.com/products/flexo-line-travel-clothesline current Add to Cart. Retailer wording up to/over seven feet inconsistent; use nominal seven-foot stretch, no exact max promise or load claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a verified direct listing, seller, stock or price. Check the actual supplied version and instructions.",
+          "us_identifier": "Flexo-Line Extra Large seven foot braided travel clothesline US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Going In Style Travel Laundry Clothesline Kit with Carabiner",
+          "bestFor": "Exact laundry-line accessory package with red end loops and supplied carabiner",
+          "pros": [
+            "Own-brand kit lists stretch up to 7 ft; rubber braid, no separate garment pegs",
+            "Red loops, red carabiner and 3×5-inch travel pouch specifically listed"
+          ],
+          "cons": [
+            "Same braided design family may exist in other kits; not claimed as different core from all similar OEM cords",
+            "Use supplied clip only for laundry anchors, not climbing or safety; check rubber sensitivity"
+          ],
+          "verdict": "Consider this exact package if a supplied carabiner and small carry pouch are important. Use for supervised laundry only, with permission and suitable anchors. Keep children away, avoid paths/exits/plumbing/fragile fixtures, inspect the cord and remove after use.",
+          "source": "https://www.goinginstyle.net/travel-accessories/p/going-in-style-travel-laundry-clothesline-kit-with-carabiner",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact own-brand US seller in California active category https://www.goinginstyle.net/travel-accessories/ lists carabiner kit without sold-out status; distinct from blue-loop ties/strap kit and sold-out soap bundles. No independent seller claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a verified direct listing, seller, stock or price. Check the actual supplied version and instructions.",
+          "us_identifier": "Going In Style travel laundry clothesline carabiner kit US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Easy Camp Bedstraw 680254 Elastic Washing Line",
+          "bestFor": "Peg-free elastic with two attachment types",
+          "pros": [
+            "Exact maker 185–300cm stated adjustable length and twist-grip cord",
+            "Carabiners and suction cups; 33g and 6×6×3cm packed"
+          ],
+          "cons": [
+            "Not older white 680139; verify exact black SKU",
+            "Suction and clip anchoring require suitable permitted points; no bathtub or anchor fit guarantee"
+          ],
+          "verdict": "Compare its compact pack and attachment alternatives with a clip-only bungee. Use for supervised laundry only, with permission and suitable anchors. Keep children away, avoid paths/exits/plumbing/fragile fixtures, inspect the cord and remove after use.",
+          "source": "https://www.easycamp.com/en-gb/webshop/camping-accessories/other-accessories/bedstraw-elastic-washing-line",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker 680254 EAN5709388154071 UK GBP in stock; exact Aztec Leisure https://www.aztecleisure.co.uk/products/easy-camp-elastic-washing-line-185-300cm-adjustable Add to cart exact MPN/EAN. Older 680139 listing excluded.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a verified direct listing, seller, stock or price. Check the actual supplied version and instructions.",
+          "uk_identifier": "Easy Camp Bedstraw 680254 elastic washing line UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Trekmates Washing Line TM-008086",
+          "bestFor": "Short bungee line with plastic end clips and no supplied pegs",
+          "pros": [
+            "Maker states 160cm bungee line, extends over 200cm; weight 30g",
+            "Plastic end clips and twist strand garment attachment"
+          ],
+          "cons": [
+            "No exact maximum beyond maker “over 200cm”; avoid overstretch",
+            "Maker warns of strangulation and small parts/choking risk: keep away from children"
+          ],
+          "verdict": "Compare this plastic-clip format with suction-cup or separate peg systems. Use for supervised laundry only, with permission and suitable anchors. Keep children away, avoid paths/exits/plumbing/fragile fixtures, inspect the cord and remove after use.",
+          "source": "https://www.trekmates.co.uk/products/washing-line",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker exact Washing Line and safety/length; Robins of Oakthorpe UK https://robinsofoakthorpe.co.uk/products/trekmates-washing-line exact supplier code TM-008086 active Add to cart, current description verifies; Debenhams exact https://www.debenhams.com/product/trekmates-stretch-bungee-peg-free-camping-washing-line_p-7187b0a8-a812-4fe7-9fc0-a2de318e8def corroborates.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a verified direct listing, seller, stock or price. Check the actual supplied version and instructions.",
+          "uk_identifier": "Trekmates TM-008086 plastic clip washing line UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "GEEZY CY8954690 8m roll-up travel clothesline",
+          "bestFor": "Manual turn-wheel housing and six supplied garment clips",
+          "pros": [
+            "Brand owner specifies 8m nylon line and manual winding wheel",
+            "6 garment clips, 2 end hooks, housing 8×4.5×10cm and 150g product weight"
+          ],
+          "cons": [
+            "Retailer automated fields use implausible units; rely on maker 8m/150g, verify actual product",
+            "Do not treat cord length as a capacity rating or automatic retraction claim"
+          ],
+          "verdict": "Consider this manual roll-up housing when separate garment clips and storage format matter. Use for supervised laundry only, with permission and suitable anchors. Keep children away, avoid paths/exits/plumbing/fragile fixtures, inspect the cord and remove after use.",
+          "source": "https://themagictoyshop.co.uk/products/travel-clothes-line",
+          "sourceNote": "Exact manufacturer or regional product evidence. Brand owner GEEZY / The Magic Toy Shop Group https://themagictoyshop.net/; exact CY8954690 EAN5061002266165 maker/owner active Add to cart. UK B&Q https://www.diy.com/departments/geezy-travel-washing-line-compact-retractable-laundry-line-for-caravan-camping-home/5061002266165_BQ.prd brand-owner marketplace offer Add to basket, narrative correct while automated fields erroneous.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a verified direct listing, seller, stock or price. Check the actual supplied version and instructions.",
+          "uk_identifier": "GEEZY CY8954690 8m roll up travel clothesline UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Wiltec 65937 10m retractable travel clothesline",
+          "bestFor": "Long roll-up PP line with supplied pegs and fastening buckles",
+          "pros": [
+            "Maker lists up to 10m line, ABS housing and PP cord",
+            "20 pegs, 10 fastening buckles and carry bag in exact current UK listing"
+          ],
+          "cons": [
+            "Earlier UK bullet stated 8m; current title/body and maker say 10m; confirm actual supplied length",
+            "Follow manufacturer safety and cord limits; no load rating or wind performance inferred, not for lifting or climbing"
+          ],
+          "verdict": "Compare the longer stated roll-up format and larger peg package against the shorter GEEZY line. Use for supervised laundry only, with permission and suitable anchors. Keep children away, avoid paths/exits/plumbing/fragile fixtures, inspect the cord and remove after use.",
+          "source": "https://www.wiltec.de/en/wiltec-retractable-washing-line-black-10-m-camping-clothesline-with-20-pegs-outdoor-drying-line-up-to-75-kg-travel-washing-line-with-pegs-and-storage-bag/65937",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact manufacturer 65937 EAN4251548169353; B&Q UK current https://www.diy.com/departments/wiltec-extendable-clothes-line-black-10m-travel-clothes-line-clothes-rope-camping/4251548169353_BQ.prd brand-owner marketplace sold/shipped by Wiltec Add to basket, current title and body 10m/20pegs/10buckles. Prior listing bullet 8m inconsistent, no guaranteed length or capacity.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a verified direct listing, seller, stock or price. Check the actual supplied version and instructions.",
+          "uk_identifier": "Wiltec 65937 10m retractable travel washing line UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -158121,12 +158446,12 @@
       "title": "Best Under-Desk Cable Management US & UK: Clamp Trays, J Channels and Sleeves",
       "category": "Home Office",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eleven under-desk cable organisers by clamp versus approved screw mounting, actual desk thickness, tray dimensions, rated load, open basket or mesh, and standing desk movement clearance.",
+      "summary": "Compare 19 under-desk cable organisers by mounting format, documented tray dimensions, mechanical load rating, access style and vertical cable routes.",
       "seoTitle": "Best Under-Desk Cable Management US & UK: Clamp Trays, J Channels and Sleeves",
-      "seoDescription": "Choose under-desk cable trays, clamp baskets, mesh and cable spines by compatible desk thickness, tray size, load rating and movement/ventilation clearance.",
+      "seoDescription": "Compare 19 US and UK under-desk cable organisers by clamp, screw or magnetic mounting, basket dimensions, opening clearance and modular spine layout.",
       "introduction": "A cable tray is a physical organizer, not an electrical distribution or surge-protection device. Begin with your desk material, edge shape and underside braces, then measure the actual space, adapter size, cord routing and connector access. Compare no-drill clamps with manufacturer-approved mounted baskets. For adjustable desks allow complete movement and avoid pinch points; follow the desk and organizer manuals.",
       "buyingChecklist": [
         "Measure desk edge thickness, underside braces, clamp/fastener approval and full sit/stand movement range.",
@@ -158174,6 +158499,19 @@
           "reference": {
             "label": "StarTech cable spine specifications",
             "url": "https://www.startech.com/en-us/products/cmvbmod"
+          }
+        },
+        {
+          "heading": "Choose the mounting form and physical envelope",
+          "body": "VIVO CM6L-B is a rigid clamp tray, while AC16F-S is a screw-mounted fabric tray and ACMB20-S is a hinged enclosure. The Duronic CMH1 and CMH2 are fixed wire trays with different mounting choices. Dellonda DH276 has 435 and 730 mm stated width endpoints and DH275 is a vertical magnetic spine.",
+          "points": [
+            "Check the actual desk material, edge thickness and under-desk geometry against the manufacturer limits before buying.",
+            "Compare the complete outer and opening dimensions and the intended cable route rather than treating nominal tray size as usable internal space.",
+            "No organizer mechanical rating establishes electrical protection, thermal performance, or compatibility with every desk or cable. Follow equipment and furniture manufacturer instructions."
+          ],
+          "reference": {
+            "label": "VIVO exact 19-inch hinged box and clearance figures",
+            "url": "https://vivo-us.com/collections/cable-management/products/desk-acmb20-s"
           }
         }
       ],
@@ -158375,6 +158713,150 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "VIVO DESK-AC16-2C Extra Deep Cable Management Tray 2 Pack US",
           "marketOnly": "us"
+        },
+        {
+          "name": "VIVO DESK-CM6L-B 17-Inch Clamp-on Steel Cable Tray",
+          "bestFor": "Rigid steel tray with accessible edge-clamp mounting",
+          "pros": [
+            "17 × 6 × 5.8 in tray; 8.8 in including clamps.",
+            "Desk thickness range 0.2–2 in, manufacturer lists 11 lb tray load rating."
+          ],
+          "cons": [
+            "Check compatible desk edge and frame clearance; clamp range is not universal fit.",
+            "Weight rating is mechanical only; follow the desk and organizer instructions."
+          ],
+          "verdict": "Choose the steel clamp layout if desk-edge access and documented overall height suit your workspace.",
+          "source": "https://vivo-us.com/collections/cable-management/products/desk-cm6l-b",
+          "sourceNote": "Exact manufacturer or regional product evidence. Direct US maker in stock; Walmart exact one-pack model. Do not count two-pack as separate model. Current regional seller evidence: https://www.walmart.com/ip/5230855404",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "VIVO DESK-CM6L-B 17-Inch Clamp-on Steel Cable Tray US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "VIVO DESK-AC16F-S 16-Inch Screw-Mount Fabric Cable Tray",
+          "bestFor": "Fold-down fabric tray without edge clamp",
+          "pros": [
+            "15.7 × 5.5 × 5 in fabric tray.",
+            "Manufacturer lists 0.75 in minimum desktop thickness, two bracket heights and detachable side access."
+          ],
+          "cons": [
+            "Requires compatible desktop material and permitted screw mounting.",
+            "Fabric layout is not the existing AC16F-C clamp variant. No thermal or protective rating inferred."
+          ],
+          "verdict": "Choose the screw-mounted fabric format if clamps would interfere with other desk-edge accessories and the desk permits it.",
+          "source": "https://vivo-us.com/collections/accessories/products/desk-ac16f-s",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US maker SKU in stock Add to cart; retailer exact SKU distinct from existing AC16F-C. Current regional seller evidence: https://business.walmart.com/ip/VIVO-16-Black-Screw-on-Fabric-Cable-Power-Strip-Management-Tray-with-Easy-Fold-Down-Access/19953551939",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "VIVO DESK-AC16F-S 16-Inch Screw-Mount Fabric Cable Tray US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "VIVO DESK-ACMB20-S 19-Inch Flip-Open Cable Management Box",
+          "bestFor": "Hinged under-desk cable organizer with documented internal and opening clearance",
+          "pros": [
+            "19.4 × 6.6 × 4.9 in exterior and 15.6 × 6.5 × 3.9 in inside.",
+            "Stated 7.2 in opening height clearance and 2.8 in extension from desk when open."
+          ],
+          "cons": [
+            "Requires maker-approved screw mounting on compatible wood/MDF/particle board at least 0.6 in thick.",
+            "Enclosure geometry does not establish electrical, temperature, liquid or child-safety protection. Only use with components explicitly permitted by their own instructions."
+          ],
+          "verdict": "Choose this model for physical access to the contained cable space if the desk permits mounting and opening clearance is available.",
+          "source": "https://vivo-us.com/collections/cable-management/products/desk-acmb20-s",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact 19-inch black model maker direct in stock and Add to cart; NewEggBusiness exact part number listed. Not 35-inch or clamp variant. Current regional seller evidence: https://www.neweggbusiness.com/p/9B-38Y-006M-00050?Item=9siv0bwkyu1254&nm_mc=9siv0bwkyu1254",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "VIVO DESK-ACMB20-S 19-Inch Flip-Open Cable Management Box US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "VIVO DESK-AC01P-B Clamp-on Vertebrae Cable Management Kit",
+          "bestFor": "Vertical modular cable route with clamp or approved screw mounting",
+          "pros": [
+            "4 ft listed vertebrae length; 5 in base diameter.",
+            "Four-way entry, 0.4–2 in clamp thickness range; optional screw mount at least 1 in desktop thickness."
+          ],
+          "cons": [
+            "Vertical spine is not a horizontal tray; check desk geometry through its travel.",
+            "No fixed cable load or movement guarantee; maker posts California Proposition 65 warning."
+          ],
+          "verdict": "Choose this spine if the intended cable route is desk-to-floor rather than a horizontal storage basket.",
+          "source": "https://vivo-us.com/products/desk-ac01p-b",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker US exact Black SKU in stock and current direct Add to cart. Exact physical structure, not the existing StarTech screw-only spine. Current regional seller evidence: https://vivo-us.com/products/desk-ac01p-b",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "VIVO DESK-AC01P-B Clamp-on Vertebrae Cable Management Kit US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Duronic CMH1 Under Desk Screw-Mount Wire Cable Tray",
+          "bestFor": "Fixed open steel shelf with screw mounting",
+          "pros": [
+            "Maker text nominal 43 × 15 × 11 cm; open wire construction.",
+            "Manufacturer lists 5 kg mechanical load rating."
+          ],
+          "cons": [
+            "Maker diagram gives 43 × 16 × 11.5 cm; allow larger envelope and confirm actual size.",
+            "Requires compatible desk material and maker-approved screw mounting; desk warranty conditions may differ."
+          ],
+          "verdict": "Choose the screw mount if the desk allows it and a desk-edge clamp would interfere.",
+          "source": "https://duronic.com/products/duronic-under-desk-cable-management-cmh1-cable-duct-for-computer-desk-cable-organiser-tray-for-wire-management-cable-channel-rack-black",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK direct maker exact CMH1 black current GBP Add to cart. Maker text and image dimensions differ, both disclosed. Current regional seller evidence: https://duronic.com/products/duronic-under-desk-cable-management-cmh1-cable-duct-for-computer-desk-cable-organiser-tray-for-wire-management-cable-channel-rack-black",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Duronic CMH1 Under Desk Screw-Mount Wire Cable Tray UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Duronic CMH2 Clamp-on Open Wire Cable Tray",
+          "bestFor": "40 cm fixed wire shelf with edge-clamp mounting",
+          "pros": [
+            "Maker lists 40 × 16 × 17 cm, steel construction.",
+            "Manufacturer diagrams list clamp thickness 0.2–1.2 in; nominal mechanical rating 10 kg."
+          ],
+          "cons": [
+            "Check actual desk edge and clamp interference before purchase.",
+            "Rating does not establish suitability of desk, cables or any electrical equipment."
+          ],
+          "verdict": "Choose the CMH2 if screw mounting is not permitted and the documented clamp range fits the desk edge.",
+          "source": "https://duronic.com/products/duronic-under-desk-cable-management-cmh2-no-drill-cable-duct-for-computer-desk-with-clamp-organiser-tray-for-wire-management-cable-channel-rack-1",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK maker direct CMH2 GBP Add to cart with diagram thickness range. Do not infer from CMH1 dimensions. Current regional seller evidence: https://duronic.com/products/duronic-under-desk-cable-management-cmh2-no-drill-cable-duct-for-computer-desk-with-clamp-organiser-tray-for-wire-management-cable-channel-rack-1",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Duronic CMH2 Clamp-on Open Wire Cable Tray UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Dellonda DH276 Extendable Clamp-on Cable Management Tray",
+          "bestFor": "Shorter extendable rail spanning nominal 435–730 mm",
+          "pros": [
+            "Maker states 435/730 × 130 × 190 mm W×D×H.",
+            "Clamp fitting format and 5 kg rated mechanical load."
+          ],
+          "cons": [
+            "Desk clamp thickness range not stated on this product page; obtain before purchase.",
+            "Listing specifies 435/730 mm width endpoints, not intermediate detent positions or universal fit."
+          ],
+          "verdict": "Choose this shorter extendable tray if the documented endpoints and actual clamp requirements are suitable.",
+          "source": "https://www.dellonda.co.uk/products/extendable-cable-management-tray-black",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker direct in stock and exact UK OCL reseller in stock. Maker dimensions mm; reseller uses equivalent cm, not the erroneous Sealey mm typo. Current regional seller evidence: https://ocldirect.co.uk/sealey-dellonda-extendable-cable-management-tray-435-730-x-130-x-190-black-dh276/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Dellonda DH276 Extendable Clamp-on Cable Management Tray UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Dellonda DH275 Magnetic 1.3m Modular Cable Management Spine",
+          "bestFor": "Magnetic upper attachment and weighted base for vertical route",
+          "pros": [
+            "Four entryways, modular sections and weighted base.",
+            "UK reseller exact DH275 nominal 1.3 m; magnetic attachment format."
+          ],
+          "cons": [
+            "Confirm compatible magnetic attachment surface; no universal desk material fit.",
+            "No guaranteed holding force, desk-travel clearance or cable load rating."
+          ],
+          "verdict": "Choose DH275 if compatible magnetic attachment is specifically wanted instead of a screw or edge clamp.",
+          "source": "https://www.dellonda.co.uk/products/flexible-cable-management-system-magnetic-1-3m",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker in stock and direct Add to cart, exact DD Thomas DH275 in stock; also official Sealey identification confirms length https://www.sealey.co.uk/dellonda-flexible-cable-management-system-magnetic-1-3m-dh275/. Not DH274 clamp spine. Current regional seller evidence: https://ddthomas.co.uk/product/dellonda-flexible-cable-management-system-magnetic-1-3m/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Dellonda DH275 Magnetic 1.3m Modular Cable Management Spine UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -164265,12 +164747,12 @@
       "title": "Desktop Book & Cookbook Stands US & UK: Page Support, Lip and Angle",
       "category": "Home Office & Productivity",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare nine ordinary printed-book stands by folding or fixed frame, shelf/lip size, page retention design, adjustment and wipe-clean care.",
+      "summary": "Compare 16 documented US and UK desktop and cookbook stand options by base, rear support settings, page retention, dimensions, folding and care.",
       "seoTitle": "Desktop Book & Cookbook Stands US & UK: Page Support, Lip and Angle",
-      "seoDescription": "Compare book and cookbook stands from Tripar, Fox Run, KitchenCraft and Relaxdays. Measure actual open-book size, lip depth, page chains or clips and angle.",
+      "seoDescription": "Compare 16 US and UK desktop and cookbook stands by base, page clips, weighted cords, front panels, tilt settings and exact dimensions.",
       "introduction": "A printed-book holder supports an open book for reading or following a recipe. Unlike a tablet clamp or a loose-document holder, it must account for the actual spine thickness, opened width and page position. Choose a fixed or folding frame and decide whether you need page chains, clips or a plain support.",
       "buyingChecklist": [
         "Measure the book closed and open, including spine thickness and page spread.",
@@ -164319,6 +164801,32 @@
           "reference": {
             "label": "KitchenCraft Natural Elements UK product",
             "url": "https://uk.lifetimebrandseurope.com/kitchencraft-natural-elements-acacia-wood-cookbook-tablet-stand/"
+          }
+        },
+        {
+          "heading": "Compare how the pages are contacted",
+          "body": "US Yamazaki Tosca 2737 has a sliding front bar, Lipper 8815 has a transparent acrylic panel, and Fellowes BookLift 21100 uses two adjustable page clips. UK Robert Welch SIGBR2347V has a movable transparent arm and separate thin-sheet magnets.",
+          "points": [
+            "Compare the locations of contact points with your book spine and page margins.",
+            "Measure the book and the actual shelf surface separately.",
+            "No holder guarantees fit or stability for every physical book."
+          ],
+          "reference": {
+            "label": "Robert Welch manufacturer specification",
+            "url": "https://www.robertwelch.com/products/signature-cookbook-tablet-stand"
+          }
+        },
+        {
+          "heading": "Distinguish a folding storage size from an opened footprint",
+          "body": "US BergHOFF 2211835 and Fellowes 21100 offer multiple rear settings and folding storage. UK IF Brilliant Reading Rest 47002 folds flat and lists a product/pack size; IKEA VIVALLA instead lists fixed countertop dimensions. Robert Welch disassembles into two pieces.",
+          "points": [
+            "Compare actual in-use depth and height as well as folded storage dimensions.",
+            "Do not treat pack sizes as the space needed on a worktop.",
+            "Check the exact regional model rather than assuming similar branded stands have identical dimensions."
+          ],
+          "reference": {
+            "label": "IKEA UK VIVALLA measurements",
+            "url": "https://www.ikea.com/gb/en/p/vivalla-tablet-stand-bamboo-veneer-10401484/"
           }
         }
       ],
@@ -164483,6 +164991,132 @@
           "sourceNote": "Exact manufacturer or regional product evidence. ",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Relaxdays 10048477 height adjustable book stand UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Yamazaki Tosca 2737 cookbook stand",
+          "bestFor": "Open steel and wood frame with sliding front support",
+          "pros": [
+            "Maker lists 7.28 × 7.68 × 7.87 in external dimensions and 8.25 in front bar.",
+            "Separate sliding lower section and front lip; steel and wood construction."
+          ],
+          "cons": [
+            "Maker lists 4.4 lb load limit; this is not a tested stability or book-fit claim.",
+            "Check the book dimensions, spine and required page clearance."
+          ],
+          "verdict": "Choose the sliding-support format when the narrow open frame and visible front bar suit your reading surface.",
+          "source": "https://theyamazakihome.com/collections/all/products/tosca-tablet-and-cookbook-stand",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US seller: https://www.akardesign.com/products/yamazaki-white-tosca-cookbook-stand (matching barcode 4903208027373, cart); https://tarzianwest.com/collections/homekeeping/products/tosca-cookbook-stand (recent stocked offer). Regional offer checked 2027-01-02; no confirmed Amazon listing or stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Yamazaki Tosca 2737 cookbook stand US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Lipper International 8815 bamboo acrylic cookbook holder",
+          "bestFor": "Adjustable bamboo back and transparent front panel",
+          "pros": [
+            "Maker lists bamboo, acrylic and adjustable backing.",
+            "Maker external measurements 12.5 W × 8.5 D × 7.5 H in; matching Gygi listing."
+          ],
+          "cons": [
+            "Some seller dimensions differ; verify the actual setup footprint.",
+            "Transparent acrylic panel is not a spill or liquid-protection guarantee; follow maker care guidance."
+          ],
+          "verdict": "Choose for the visible front panel and adjustable back, rather than a completely open stand.",
+          "source": "https://www.lipperinternational.com/products/bamboo-acrylic-recipe-book-holder/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US seller: https://gygi.com/products/bamboo-acrylic-cookbook-holder (LIP-8815 exact add to cart); https://www.acehardware.com/departments/home-and-decor/kitchen-utensils-and-gadgets/miscellaneous-kitchen-utensils-and-gadgets/9012893 (Mfr 8815). Regional offer checked 2027-01-02; no confirmed Amazon listing or stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Lipper International 8815 bamboo acrylic cookbook holder US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "BergHOFF 2211835 bamboo book holder",
+          "bestFor": "Five rear support settings and flat-folding bamboo body",
+          "pros": [
+            "Maker describes five position adjustment and bamboo construction.",
+            "Maker names 10.25 in size; local retailer Zola lists 13 × 10.25 × 0.75 in product dimensions."
+          ],
+          "cons": [
+            "The listed slim dimensions are not the opened footprint; confirm space at the chosen setting.",
+            "No ergonomic, health or universal book-fit conclusion."
+          ],
+          "verdict": "Choose when several rear positions and folding storage are more useful than a fixed frame.",
+          "source": "https://www.shopberghoff.com/products/2211835",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US seller: https://www.belk.com/p/--berghoff-bamboo-adjustable-cookbook-holder-10.25/81005782211835.html (exact style 2211835 indexed in stock); https://www.zola.com/shop/product/berghoff_bamboo_cookbook_holder (Add to cart, stated dimensions). Regional offer checked 2027-01-02; no confirmed Amazon listing or stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "BergHOFF 2211835 bamboo book holder US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Fellowes BookLift 21100 platinum book stand",
+          "bestFor": "Easel-like plastic book support with twin adjustable page clips",
+          "pros": [
+            "Maker catalogue specifies nine settings and two adjustable clips.",
+            "Exact retailer Quill lists 9.63 H × 11.63 W × 6 D in and flat-folding base."
+          ],
+          "cons": [
+            "Do not infer independent height versus tilt movement from the nine settings.",
+            "Dimensions refer to the stand, not every book shape; verify actual page and ledge geometry."
+          ],
+          "verdict": "Choose for movable page clips and a folding rear support when comparing bound reference books.",
+          "source": "https://apps.fellowes.com/Flipbooks/workspace2017/files/assets/basic-html/page31.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US seller: https://www.usaofficemachines.com/fel21100-booklift-adjustable-desktop-copyholder-plastic-platinum-by-fellowes-mfg-co.html (exact 21100 in stock); https://www.quill.com/fellowes-booklift-plastic-copy-holder-platinum-21100/cbs/129384.html (dimensions); current maker warranty catalogue https://cdn.fellowes.com/assets/repositories/templates/r01/fellowes.com/production/us/en/content/business-products/resources/_includes/doc/warranty-terms/Fellowes%20Inc.%20Business%20Products%20Warranty%20Schedule_USA_7.2025.pdf#page=1. Regional offer checked 2027-01-02; no confirmed Amazon listing or stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Fellowes BookLift 21100 platinum book stand US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Robert Welch Signature SIGBR2347V cookbook stand",
+          "bestFor": "Two-piece stainless-steel format with movable clear arm and paper magnets",
+          "pros": [
+            "Maker specifies stainless steel with ABS base, 206 H × 280 W × 180 L mm.",
+            "Clear arm and two separate movable magnets for thin printed sheets; stand disassembles for storage."
+          ],
+          "cons": [
+            "No universal book fit or stability promise; compare the spine and ledge.",
+            "Check the exact maker guidance for magnets and care; do not assume compatibility with every nearby object."
+          ],
+          "verdict": "Choose when a removable assembly, movable front arm and loose-sheet magnets are preferred.",
+          "source": "https://www.robertwelch.com/products/signature-cookbook-tablet-stand",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller: https://www.hartsofstur.com/robert-welch-signature-cook-book-stand-sigbr2347v.html (exact in stock); https://aolcookshop.co.uk/collections/robert-welch/products/robert-welch-signature-cook-book-tablet-stand (MPN and availability). Regional offer checked 2027-01-02; no confirmed Amazon listing or stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Robert Welch Signature SIGBR2347V cookbook stand UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "IF Brilliant Reading Rest 47002 teal green",
+          "bestFor": "Fold-flat slotted support panel with front ledge and movable page arms",
+          "pros": [
+            "Maker range 470 identifies exact teal 47002; fold-flat construction and cable cut-outs.",
+            "Maker catalogue lists product/pack 34 × 2 × 24 cm, and silicone feet."
+          ],
+          "cons": [
+            "Product/pack figure is not an opened footprint or internal book capacity.",
+            "No comfort, fit or stability claim; check page-arm placement and actual ledge."
+          ],
+          "verdict": "Choose for flat storage and a panel with cut-outs rather than clear front screen or weighted cords.",
+          "source": "https://www.ifplc.com/products/brilliant-reading-rest/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller: https://shop.bl.uk/products/brilliant-reading-rest-in-teal (British Library exact barcode 5035393470029, recent Add to basket); maker catalogue https://exhibitorsearch.messefrankfurt.com/images/original/document_downloads/10000001202601/458335/1763984491648_4067437422.pdf#page=43. Regional offer checked 2027-01-02; no confirmed Amazon listing or stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "IF Brilliant Reading Rest 47002 teal green UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "IKEA VIVALLA 104.014.84 bamboo veneer cookbook stand",
+          "bestFor": "Fixed curved lip stand for counter or named optional rail format",
+          "pros": [
+            "Maker lists bamboo veneer and clear acrylic lacquer.",
+            "UK article dimensions 26 W × 16 D × 15.5 H cm."
+          ],
+          "cons": [
+            "No separate adjustable page clip or angle settings described.",
+            "Wall rails are not included; compare exact regional article and maker documentation; no fit guarantee."
+          ],
+          "verdict": "Choose if the simpler fixed lip and countertop form are preferred over multiple folding settings.",
+          "source": "https://www.ikea.com/gb/en/p/vivalla-tablet-stand-bamboo-veneer-10401484/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller: Exact IKEA UK retail catalogue above, article 104.014.84 currently priced; local availability postcode-dependent. Regional offer checked 2027-01-02; no confirmed Amazon listing or stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "IKEA VIVALLA 104.014.84 bamboo veneer cookbook stand UK",
           "marketOnly": "uk"
         }
       ],
@@ -175188,9 +175822,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight documented exterior camera lens and filter cleaning tools by contact type, surface compatibility and package contents.",
+      "summary": "Compare sixteen documented US and UK exterior camera lens and filter cleaning choices by pen tip size, brush width, manual blowers, attached cloths, disposable tissues and kit contents.",
       "seoTitle": "Camera Lens Cleaning Tools US & UK: Blowers, Pens and Kits",
-      "seoDescription": "Compare manual lens blowers, concave or flat pen tips, dedicated microfibre cloths and exterior lens or filter cleaning kits.",
+      "seoDescription": "Compare 16 US and UK exterior camera lens cleaning tools: pen tip sizes, standalone brushes, manual blowers, microfiber cloths, tissues and kits.",
       "introduction": "For ordinary camera equipment, distinguish loose particles on accessible outer glass from marks that may require a contact tool approved by the lens maker. Different coatings and filter materials have different care instructions. Our choices compare documented product features, not hands-on cleaning performance or scratch prevention. This guide covers external lens and photographic filter surfaces only; internal sensors, mirrors, disassembly and repair are out of scope.",
       "buyingChecklist": [
         "Check the exact lens or filter maker’s cleaning instructions; not every coating permits fluid, wipes or a pen.",
@@ -175344,6 +175978,150 @@
           "availabilityNote": "Regional tagged Amazon exact-model search only; not a confirmed direct listing, seller, stock or price. Verify the package and lens/filter compatibility.",
           "marketOnly": "uk",
           "uk_identifier": "LEE Filters ClearLEE Filter Cleaning Kit (SGL-CLCK retailer code) camera lens exterior cleaning"
+        },
+        {
+          "name": "LensPen MiniPro Black Series LN MINIPRO",
+          "bestFor": "Mid-size pen tip for smaller exterior optics.",
+          "pros": [
+            "Maker 8 mm round tip and 9.5 cm pen length",
+            "Retractable dust brush and non-liquid cleaning element"
+          ],
+          "cons": [
+            "No guarantee of surface or coating compatibility; consult exact optical equipment manual",
+            "Never use on sensors, mirrors or internal elements"
+          ],
+          "verdict": "Choose the 8 mm tip if consistent with the equipment maker’s approved exterior tool dimensions.",
+          "source": "https://lenspen.com/products/minipro-black",
+          "sourceNote": "Exact manufacturer or regional product evidence. US B&H https://www.bhphotovideo.com/c/product/1032493-REG/lenspen_nmp_1c_minipro_compact_lens_cleaner.html exact LN MINIPRO in stock, authorized dealer.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "LensPen MiniPro Black Series LN MINIPRO US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "LensPen MicroPro Black Series LN MICROPRO",
+          "bestFor": "Smallest listed LensPen tip for compact exterior optics.",
+          "pros": [
+            "Maker 4 mm tip and 9.5 cm pen length",
+            "Retractable brush and separate non-liquid cleaning element"
+          ],
+          "cons": [
+            "Do not infer suitability from aperture size alone; check equipment instructions",
+            "Never use on sensors, mirrors or internal elements"
+          ],
+          "verdict": "Choose the 4 mm rather than 8 mm or full-size pen only if the exact exterior optic calls for a smaller approved contact tool.",
+          "source": "https://lenspen.com/products/micropro-black",
+          "sourceNote": "Exact manufacturer or regional product evidence. US B&H https://www.bhphotovideo.com/c/product/1047135-REG/lenspen_nmcp_1c_micro_pro.html/overview exact LN MICROPRO in stock.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "LensPen MicroPro Black Series LN MICROPRO US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Kinetronics StaticWisk SW-030 1.25in Brush",
+          "bestFor": "Separate specialist brush without a pen pad or blower.",
+          "pros": [
+            "Maker width 30 mm / 1.25 in nominal",
+            "Handheld brush format with no powered mechanism"
+          ],
+          "cons": [
+            "No measured dust or static performance claim; use only if equipment maker permits",
+            "Keep contaminants away from the brush; no sensor, mirror or internal cleaning"
+          ],
+          "verdict": "Choose the standalone brush when you do not need a separate cleaning pad or air bulb.",
+          "source": "https://kinetronics.com/product/hand-held-anti-static-brush-1-25/",
+          "sourceNote": "Exact manufacturer or regional product evidence. US B&H https://www.bhphotovideo.com/c/product/26192-REG/Kinetronics_KSSW030_Model_30_Plastic_Handle.html exact KSSW030 in stock; maker SW-030.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Kinetronics StaticWisk SW-030 1.25in Brush US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Spudz Classic Medium 6in Microfiber Lens Cloth and Pouch",
+          "bestFor": "Cloth attached to an open-bottom clip-on pouch rather than a loose cloth.",
+          "pros": [
+            "Medium nominal 6 × 6 in cloth per maker brochure",
+            "Machine-washable cloth according to maker; attached neoprene pouch and clip"
+          ],
+          "cons": [
+            "Pouch is not sealed and does not establish absence of contamination",
+            "Check equipment care instructions; no blanket scratch-free claim"
+          ],
+          "verdict": "Choose the attached pouch design for storage access, not as a guarantee the cloth remains free of debris.",
+          "source": "https://alpineproducts.com/products/spudz-classic-microfiber",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker medium dimensions https://www.alpinepromo.com/product/spudz-classic-microfiber-lens-cleaner/; US Kenmore Camera https://kenmorecamera.com/spudz-6x6-microfiber-cloth/ exact open-bottom Classic Add to cart; US B&H exact medium Classic RipTide SPFD01-G56 https://www.bhphotovideo.com/c/product/1832328-REG/spudz_spfd01_g56_micro_fiber_cleaning_cloth.html.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Spudz Classic Medium 6in Microfiber Lens Cloth and Pouch US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Hahnel 1002 108.0 5-in-1 Camera and Lens Cleaning Kit",
+          "bestFor": "Multi-tool pack with separately listed brush, blower, swabs, tissue booklet and cloth.",
+          "pros": [
+            "Maker lists five components including polyester cloth",
+            "No listed separate cleaning liquid in exact five-part package"
+          ],
+          "cons": [
+            "Do not assume listed swabs suit camera sensors or focusing screens",
+            "Do not substitute household cleaners or infer surface compatibility"
+          ],
+          "verdict": "Choose this package when you want its varied physical components together; keep it to maker-approved exterior care.",
+          "source": "https://www.hahnel.ie/irish-shop/5_in_1_cleaning/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Bristol Cameras https://www.bristolcameras.co.uk/product/hahnel-5-in-1-cleaning-kit/ exact 1002 108.0 available from stock; UK London Camera Exchange https://www.lcegroup.co.uk/New/Hahnel-5-in-1-Cleaning-Kit_69953.html in stock and explicitly excludes sensors/focusing screens.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Hahnel 1002 108.0 5-in-1 Camera and Lens Cleaning Kit UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "VSGO V-B01E Tumbler Filter Air Blower",
+          "bestFor": "Hand bulb with tumbler base and filter inlet rather than basic squeeze blower.",
+          "pros": [
+            "Silicone body and separate one-way air channel",
+            "Weighted standing design and built-in filter described by maker/seller"
+          ],
+          "cons": [
+            "Filter is not a measured particle-removal or scratch-prevention guarantee",
+            "No use on sensors, mirrors or inside camera or lens; avoid nozzle contact"
+          ],
+          "verdict": "Choose the weighted-base and filter design if storage orientation and intake format matter, not for unverified airflow superiority.",
+          "source": "https://vsgotech.com/products/tumbler-camera-air-blower",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK Carmarthen Cameras https://carmarthencameras.com/products/vsgo-tumbler-filter-air-blower SKU/EAN 6939818801582, MPN V-B01E in stock Add to cart; exact maker SKU V-B01E.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "VSGO V-B01E Tumbler Filter Air Blower UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Filmsticks FLENSTISSUE50 Lens Cleaning Tissue Booklet",
+          "bestFor": "Single-use 50-sheet paper booklet instead of reusable cloth.",
+          "pros": [
+            "50 wood-pulp sheets; sheet size 15 × 10 cm",
+            "Booklet format, no bottled fluid listed in this pack"
+          ],
+          "cons": [
+            "Tissue alone does not establish whether the optic permits dry or other cleaning; consult exact manual",
+            "Single-use format; do not reuse contaminated tissue"
+          ],
+          "verdict": "Choose this replenishable paper format only if the equipment manufacturer permits it for the intended exterior surface.",
+          "source": "https://www.filmsticks.co.uk/filmsticks-shop-online/expendables-by-filmsticks/cleaning-expendables/lens-cleaning-tissue-booklet-50-sheets/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Wex https://www.wexphotovideo.com/filmsticks-lens-tissue-disposable-pack-50-sheets-3176480/ in stock; exact UK CVP model FLENSTISSUE50 https://cvp.com/product/filmsticks-lens-cleaning-tissue-flenstissue50.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Filmsticks FLENSTISSUE50 Lens Cleaning Tissue Booklet UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Hama 005604 Lens Pen",
+          "bestFor": "Pen with retractable brush and separate nominal 13 mm non-fluid tip.",
+          "pros": [
+            "Maker lists 12.5 cm length and non-fluid element",
+            "Retractable brush and separate cleaning tip"
+          ],
+          "cons": [
+            "Manufacturer excludes camera mirrors; also exclude sensors and internal surfaces",
+            "Check actual lens maker compatibility before any contact"
+          ],
+          "verdict": "Choose the UK standalone pen if its nominal tip and brush match the approved exterior tool, without assuming coating safety.",
+          "source": "https://uk.hama.com/005604/hama-lens-pen",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK Flash Centre https://theflashcentre.com/collections/hama/products/hama-lens-cleaning-pen MPN 005604 in stock; retailer specifies nominal 13 mm.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Hama 005604 Lens Pen UK",
+          "marketOnly": "uk"
         }
       ],
       "decisionSections": [
@@ -175381,6 +176159,32 @@
           "reference": {
             "label": "ZEISS photography accessory documentation",
             "url": "https://www.zeiss.co.uk/photonics-and-optics/photography/products/accessories.html"
+          }
+        },
+        {
+          "heading": "US compact pen sizes, standalone brush and attached cloth",
+          "body": "MiniPro and MicroPro list 8 mm and 4 mm nominal tips respectively; the original full-size LensPen already in the guide lists 12 mm. StaticWisk SW-030 is a separate 30 mm brush. Spudz Classic Medium packages a reusable cloth attached to an open-bottom clip-on pouch.",
+          "points": [
+            "Compare nominal tip or brush width against the equipment maker’s permitted tools, not lens filter thread size.",
+            "Keep tools separate, inspect for contamination and follow the exact equipment instructions.",
+            "Never use these general exterior tools on a camera sensor, mirror, focusing screen or internal optical surfaces."
+          ],
+          "reference": {
+            "label": "LensPen MiniPro exact size",
+            "url": "https://lenspen.com/products/minipro-black"
+          }
+        },
+        {
+          "heading": "UK multi-tool kits, disposable tissues and standing blower",
+          "body": "Hahnel lists a blower, brush, swabs, lens tissue booklet and polyester cloth. Filmsticks FLENSTISSUE50 is a separate 50-sheet 15 × 10 cm tissue booklet. VSGO V-B01E has a tumbler base and integrated filter; Hama 005604 supplies a brush and separate non-fluid pen tip.",
+          "points": [
+            "Buy by listed component format and replenishment needs, not broad cleaning-effectiveness claims.",
+            "Check exact lens or filter care instructions before using any contact tool; seek professional service for internal contamination.",
+            "Do not use compressed canned air, household cleaners or improvised solutions on the equipment."
+          ],
+          "reference": {
+            "label": "Hahnel exact five components",
+            "url": "https://www.hahnel.ie/irish-shop/5_in_1_cleaning/"
           }
         }
       ],
@@ -178710,16 +179514,16 @@
     },
     {
       "slug": "usb-ethernet-adapters-us-uk",
-      "title": "USB to Ethernet Adapters US & UK: USB-A, USB-C and 1–5GbE",
+      "title": "USB to Ethernet Adapters US & UK: USB-A, USB-C and 100Mbps–5GbE",
       "category": "Laptop Docks & Connectivity",
       "publishedAt": "2027-01-02",
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight exact single-port wired USB Ethernet adapters for compatible US and UK hosts: connector type, nominal 1/2.5/5GbE link class, cable format and documented compatibility.",
-      "seoTitle": "USB to Ethernet Adapters US & UK: USB-A, USB-C and 1–5GbE",
-      "seoDescription": "Compare eight single-port USB Ethernet adapters by native USB-A or USB-C, connector options, nominal 1/2.5/5GbE link classes, cable reach and host requirements.",
-      "introduction": "A dedicated USB Ethernet adapter adds one wired Ethernet port to an otherwise compatible computer or supported device; it is not a multiport dock, network switch, router, test instrument or access-control device. This comparison covers ordinary authorized personal network connections and manufacturer-listed hardware specifications, not independently tested network throughput. Select the exact host connector, supported data interface, operating system, cable format and intended network link class. Do not infer access, security, real-world speed or compatibility from a USB connector shape. Product sources are manufacturer and independent regional catalogue evidence rather than hands-on testing.",
+      "summary": "Compare 15 exact single-Ethernet-port USB adapters for compatible US and UK hosts: connector type, nominal 100Mbps to 5GbE link class, cable format, optional charging and compatibility.",
+      "seoTitle": "USB to Ethernet Adapters US & UK: USB-A, USB-C and 100Mbps–5GbE",
+      "seoDescription": "Compare 16 US and UK USB Ethernet adapters: USB-A or USB-C, nominal 100Mbps–5GbE link classes, folding or detachable cables and optional PD charging.",
+      "introduction": "A dedicated USB Ethernet adapter adds one wired Ethernet port to a compatible host; some also have a separate power-only charging input. Choose by the actual USB connector, supported USB interface, operating-system documentation and local Ethernet link class. A 10/100Mbps adapter is a different choice from a Gigabit or multigigabit model. Compare attached, folding, detachable and cableless designs, and only choose a charging-input model if the host and its power supply support the required PD operation. This comparison uses manufacturer and regional seller evidence, not hands-on testing, and covers ordinary authorized personal networking. No actual throughput, security, access or charging outcome is guaranteed.",
       "buyingChecklist": [
         "Identify native USB-A or USB-C host connector and supported USB data interface.",
         "Compare the adapter’s nominal Ethernet link class against the compatible local network equipment.",
@@ -178787,6 +179591,66 @@
           "reference": {
             "label": "StarTech UK US2GC30 single Ethernet interface",
             "url": "https://www.startech.com/en-gb/products/us2gc30"
+          }
+        },
+        {
+          "heading": "Plugable USBC-E2500 vs USBC-E2500PD Ethernet adapter",
+          "body": "USB-A/C hybrid without charging versus native USB-C with PD charging input. Check the actual host connector and operating system before purchase.",
+          "points": [
+            "Nominal link ratings do not guarantee network throughput.",
+            "Use only authorized network connections."
+          ],
+          "reference": {
+            "label": "Manufacturer comparison first model",
+            "url": "https://plugable.com/products/usbc-e2500pd"
+          }
+        },
+        {
+          "heading": "StarTech US1GC30B2 vs USB31000S2 Ethernet adapter",
+          "body": "Both 30 cm attached leads, native Type-C versus native Type-A. Check the actual host connector and operating system before purchase.",
+          "points": [
+            "Nominal link ratings do not guarantee network throughput.",
+            "Use only authorized network connections."
+          ],
+          "reference": {
+            "label": "Manufacturer comparison first model",
+            "url": "https://www.startech.com/en-us/products/us1gc30b2"
+          }
+        },
+        {
+          "heading": "TP-Link UE300 vs UE300C Ethernet adapter",
+          "body": "Folding design with USB-A versus USB-C host connector. Check the actual host connector and operating system before purchase.",
+          "points": [
+            "Nominal link ratings do not guarantee network throughput.",
+            "Use only authorized network connections."
+          ],
+          "reference": {
+            "label": "Manufacturer comparison first model",
+            "url": "https://www.tp-link.com/uk/home-networking/computer-accessory/ue300/"
+          }
+        },
+        {
+          "heading": "TP-Link UE302C vs UE300C Ethernet adapter",
+          "body": "Native USB-C 2.5GbE model versus nominal Gigabit model. Check the actual host connector and operating system before purchase.",
+          "points": [
+            "Nominal link ratings do not guarantee network throughput.",
+            "Use only authorized network connections."
+          ],
+          "reference": {
+            "label": "Manufacturer comparison first model",
+            "url": "https://www.tp-link.com/uk/home-networking/usb-ethernet-adapter/ue302c/"
+          }
+        },
+        {
+          "heading": "Belkin INC019btBK vs StarTech US1GC30DB Ethernet adapter",
+          "body": "USB-C Gigabit with power-only input and lead versus cableless single Ethernet format. Check the actual host connector and operating system before purchase.",
+          "points": [
+            "Nominal link ratings do not guarantee network throughput.",
+            "Use only authorized network connections."
+          ],
+          "reference": {
+            "label": "Manufacturer comparison first model",
+            "url": "https://www.belkin.com/uk/p/usb-c-to-ethernet-charge-adapter-100w/INC019btBK.html"
           }
         }
       ],
@@ -178933,6 +179797,132 @@
           "sourceNote": "Exact maker documentation and matching independent UK regional retailer: https://cpc.farnell.com/startech/us2gc30/usb-c-gigabit-ethernet-adapter/dp/CS35629. CPC exact US2GC30 and UK Scan https://www.scan.co.uk/products/startechcom-usb-30-type-c-to-25-gigabit-ethernet-adapter-male-to-female-25gbe-tb3-compatible-windows corroborate; RS old listing no longer stocks, no general stock claim.",
           "availabilityNote": "Exact tagged local Amazon model search, not a verified direct listing or current stock, price or actual compatibility. Check model and regional seller before buying.",
           "uk_identifier": "StarTech US2GC30 USB-C 2.5GbE Ethernet Adapter UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "TRENDnet TU2-ET100 USB-A 10/100 Ethernet adapter",
+          "bestFor": "USB 2.0 host and nominal Fast Ethernet rather than Gigabit",
+          "pros": [
+            "One USB-A host connector and one 10/100Mbps Ethernet port.",
+            "USB 2.0 bus-powered format."
+          ],
+          "cons": [
+            "No nominal Gigabit link class.",
+            "Model family has multiple revisions; check exact package and current OS support."
+          ],
+          "verdict": "Choose only for a compatible host and a documented 10/100Mbps network requirement; no measured throughput claim.",
+          "source": "https://www.trendnet.com/products/product-detail?prod=295_TU2-ET100",
+          "sourceNote": "Exact manufacturer or regional product evidence. Matched regional seller: https://www.bhphotovideo.com/c/product/505413-REG/Trendnet_TU2_ET100_TU2_ET100_USB_2_0_to.html (US in stock; seller does not specify revision).",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "TRENDnet TU2-ET100 USB-A 10/100 Ethernet adapter US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "StarTech US1GC30B2 USB-C Gigabit Ethernet adapter",
+          "bestFor": "Native USB-C with documented 30 cm lead",
+          "pros": [
+            "One RJ45 with 10/100/1000Mbps nominal classes; USB 3.2 Gen 1 Type-C.",
+            "Attached 30 cm (11.8 in) cable and ASIX AX88179A chipset."
+          ],
+          "cons": [
+            "Compare host connector position and current OS support.",
+            "No charging input or additional data ports specified."
+          ],
+          "verdict": "Compare the existing USB-A USB31000S2 with this native USB-C 30 cm alternative.",
+          "source": "https://www.startech.com/en-us/products/us1gc30b2",
+          "sourceNote": "Exact manufacturer or regional product evidence. Matched regional seller: https://www.cdw.com/product/startech-usb-c-to-ethernet-adapter-usb-3.0-gigabit-network-adapter-usb-gb/7055513 (US Add To Cart; exact MPN).",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech US1GC30B2 USB-C Gigabit Ethernet adapter US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Plugable USBC-E2500PD USB-C 2.5GbE and charging adapter",
+          "bestFor": "One Ethernet port with optional separate USB-C charging input",
+          "pros": [
+            "Nominal 2.5GbE RJ45 and manufacturer-rated up to 100W USB-C PD pass-through.",
+            "Bus-powered Ethernet does not require separate charger."
+          ],
+          "cons": [
+            "Charging supply and cable are not included.",
+            "Actual charging depends on compatible PD host, supply and cable; no USB-A host option."
+          ],
+          "verdict": "Choose instead of USBC-E2500 if the separate charging input matters and native USB-C is appropriate. Charging input is not a USB data hub.",
+          "source": "https://plugable.com/products/usbc-e2500pd",
+          "sourceNote": "Exact manufacturer or regional product evidence. Matched regional seller: https://www.connection.com/product/plugable-plugable-usb-c-ethernet-adapte/usbc-e2500pd/41795090 (US in stock; exact model).",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Plugable USBC-E2500PD USB-C 2.5GbE and charging adapter US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "TP-Link UE300 USB-A Gigabit Ethernet adapter",
+          "bestFor": "Compact folding USB-A Gigabit adapter rather than USB-C UE300C",
+          "pros": [
+            "USB 3.0 Type-A and nominal 10/100/1000Mbps RJ45.",
+            "Folding attached cable arrangement."
+          ],
+          "cons": [
+            "Verify host connector and exact hardware revision.",
+            "Do not inherit the UE306 console-dock compatibility statement."
+          ],
+          "verdict": "Choose the USB-A folding format rather than the similar UE300C USB-C variant.",
+          "source": "https://www.tp-link.com/uk/home-networking/computer-accessory/ue300/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Matched regional seller: https://www.currys.co.uk/products/tplink-ue300-usb-3.0-to-gigabit-ethernet-universal-adapter-10148411.html (UK delivery available).",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "TP-Link UE300 USB-A Gigabit Ethernet adapter UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "TP-Link UE302C USB-C 2.5GbE Ethernet adapter",
+          "bestFor": "Manufacturer-listed iOS/iPadOS and Chrome OS scope at nominal 2.5GbE",
+          "pros": [
+            "Native USB 3.0 Type-C and one nominal 2.5GbE RJ45 port.",
+            "Maker includes iOS/iPadOS 13.3 and later and Chrome OS kernel 5.13 and later in its documented scope."
+          ],
+          "cons": [
+            "Actual target device must support the required USB features and OS; verify current model revision.",
+            "No measured throughput or universal mobile compatibility."
+          ],
+          "verdict": "Check the documented device and OS scope before choosing rather than assuming USB-C alone establishes support.",
+          "source": "https://www.tp-link.com/uk/home-networking/usb-ethernet-adapter/ue302c/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Matched regional seller: https://www.scan.co.uk/products/tp-link-ue302c-ethernet-network-adapter-usb-type-c-to-25-gigabit-25gbe-port-plug-and-play-universal (UK order listing); https://neponline.co.uk/products/tp-link-ue302c-usb-c-to-2-5-gigabit-ethernet-adapter-windows-mac-chrome-linux-compatible (UK retailer stock listing).",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "TP-Link UE302C USB-C 2.5GbE Ethernet adapter UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "StarTech US1GC30DB cableless USB-C Gigabit Ethernet adapter",
+          "bestFor": "Direct plug-in design without an attached USB lead",
+          "pros": [
+            "Native USB-C USB 3.0; single nominal 10/100/1000Mbps RJ45.",
+            "Cableless body with Realtek RTL8153 chipset."
+          ],
+          "cons": [
+            "Check surrounding clearance and physical port orientation.",
+            "Direct-plug design is not a claim of reduced strain; manufacturer store stock may differ from retailer."
+          ],
+          "verdict": "Choose only if direct mounting suits the actual host dimensions; compare cabled alternatives where positioning matters.",
+          "source": "https://www.startech.com/en-gb/products/us1gc30db",
+          "sourceNote": "Exact manufacturer or regional product evidence. Matched regional seller: https://cpc.farnell.com/startech/us1gc30db/usb-c-to-gigabit-ethernet-adapter/dp/CS31864 (UK retailer Add to Basket and stock observed).",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "StarTech US1GC30DB cableless USB-C Gigabit Ethernet adapter UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Belkin INC019btBK USB-C Gigabit Ethernet and charging adapter",
+          "bestFor": "Single Gigabit port with separate USB-C PD charging input",
+          "pros": [
+            "Nominal 10/100/1000Mbps Ethernet; maker rates PD pass-through up to 100W.",
+            "Maker lists 13.1 cm attached host lead."
+          ],
+          "cons": [
+            "Separate charger not included.",
+            "Actual pass-through varies with equipment; maker example is up to 53W using a recommended 65W supply."
+          ],
+          "verdict": "Compare this 1GbE charging option with dedicated non-charging adapters; power-only input is not another data port.",
+          "source": "https://www.belkin.com/uk/p/usb-c-to-ethernet-charge-adapter-100w/INC019btBK.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Matched regional seller: https://it-me-up.co.uk/en-gb/product/belkin-usb-c-ethernet-adapter-100w-pd (UK exact INC019BTBK in-stock order); manufacturer support https://www.belkin.com/uk/support-article/?articleNum=336675. Exact active UK Currys Business https://business.currys.co.uk/catalogue/mobiles/mobile-phone-accessories/usb-c-to-ethernet-charge-ada/N571992W corroborates.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Belkin INC019btBK USB-C Gigabit Ethernet and charging adapter UK",
           "marketOnly": "uk"
         }
       ],
